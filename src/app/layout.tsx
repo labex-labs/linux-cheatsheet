@@ -35,7 +35,7 @@ export const metadata: Metadata = {
     siteName: "LabEx",
     images: [
       {
-        url: "/open-graph.png",
+        url: "https://cdn.jsdelivr.net/gh/labex-labs/files@master/images/linux-commands-open-graph.png",
         width: 1200,
         height: 630,
         alt: "Linux Commands Cheat Sheet",
@@ -44,7 +44,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    images: ["/open-graph.png"],
+    images: ["https://cdn.jsdelivr.net/gh/labex-labs/files@master/images/linux-commands-open-graph.png"],
   },
   robots: {
     index: true,

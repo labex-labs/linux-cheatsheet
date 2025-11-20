@@ -22,7 +22,7 @@ export async function generateMetadata(): Promise<Metadata> {
       alternateLocale: languages.filter((l) => l !== 'en'),
       images: [
         {
-          url: `${baseUrl}/open-graph.png`,
+          url: "https://cdn.jsdelivr.net/gh/labex-labs/files@master/images/linux-commands-open-graph.png",
           width: 1200,
           height: 630,
           alt: translations.og_title,
@@ -33,7 +33,7 @@ export async function generateMetadata(): Promise<Metadata> {
       card: 'summary_large_image',
       title: translations.twitter_title,
       description: translations.twitter_description,
-      images: [`${baseUrl}/open-graph.png`],
+      images: ["https://cdn.jsdelivr.net/gh/labex-labs/files@master/images/linux-commands-open-graph.png"],
     },
     alternates: {
       canonical: baseUrl,
