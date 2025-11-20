@@ -19,7 +19,7 @@ export function Header({
   languages,
 }: HeaderProps) {
   return (
-    <header className="bg-white border-b border-gray-200 sticky top-0 z-10 shadow-sm">
+    <header className="bg-white backdrop-blur-md border-b border-gray-200/60 sticky top-0 z-50 shadow-sm shadow-gray-100/50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Single H1 tag - shared across all layouts */}
         <div className="flex items-center gap-3 sm:gap-4 py-3 sm:py-4">
@@ -40,7 +40,7 @@ export function Header({
               unoptimized
             />
           </a>
-          <div className="flex-1 min-w-0 border-l border-gray-200 pl-3 sm:pl-4">
+          <div className="flex-1 min-w-0 border-l border-gray-200/60 pl-3 sm:pl-4">
             <h1 className="text-base sm:text-lg md:text-xl font-semibold text-gray-900 truncate tracking-tight">
               {title}
             </h1>
@@ -53,7 +53,7 @@ export function Header({
               href={pdfUrl}
               target="_blank"
               rel="noopener noreferrer"
-              className="px-3 sm:px-4 py-1.5 sm:py-2 bg-[#2e7eee] text-white rounded-lg hover:bg-[#1e6ede] transition-colors text-xs sm:text-sm font-medium whitespace-nowrap shadow-sm hover:shadow-md"
+              className="px-3 sm:px-4 py-1.5 sm:py-2 bg-gradient-to-r from-[#2e7eee] to-[#1e6ede] text-white rounded-lg hover:from-[#1e6ede] hover:to-[#2e7eee] transition-all text-xs sm:text-sm font-medium whitespace-nowrap shadow-sm hover:shadow-md hover:shadow-blue-200/50"
             >
               {downloadPdfText}
             </a>

@@ -59,7 +59,7 @@ export function LanguageSelector({ currentLang, languages }: LanguageSelectorPro
   return (
     <div className="relative">
       <select
-        className="appearance-none bg-white border border-gray-300 rounded-lg px-3 sm:px-4 py-1.5 sm:py-2 pr-7 sm:pr-8 text-xs sm:text-sm text-gray-900 cursor-pointer hover:border-[#2e7eee] focus:border-[#2e7eee] focus:outline-none transition-colors"
+        className="appearance-none bg-white/90 backdrop-blur-sm border border-gray-300/60 rounded-lg px-3 sm:px-4 py-1.5 sm:py-2 pr-7 sm:pr-8 text-xs sm:text-sm text-gray-900 cursor-pointer hover:border-[#2e7eee]/60 focus:border-[#2e7eee] focus:outline-none focus:ring-2 focus:ring-[#2e7eee]/20 transition-all shadow-sm hover:shadow"
         value={currentLang}
         onChange={handleLanguageChange}
       >

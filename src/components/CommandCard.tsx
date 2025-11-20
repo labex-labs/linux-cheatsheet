@@ -6,7 +6,7 @@ interface CommandCardProps {
 
 export function CommandCard({ command }: CommandCardProps) {
   return (
-    <article className="border border-gray-200 rounded-lg p-4 hover:shadow-lg transition-all bg-white hover:border-[#2e7eee] group">
+    <article className="border border-gray-200/60 rounded-xl p-5 hover:shadow-xl hover:shadow-blue-100/30 transition-all duration-300 bg-white/90 backdrop-blur-sm hover:border-[#2e7eee]/40 hover:-translate-y-1 group">
       <a
         href={command.link}
         target="_blank"
@@ -16,14 +16,14 @@ export function CommandCard({ command }: CommandCardProps) {
       >
         <div className="flex items-start justify-between gap-4">
           <div className="flex-1">
-            <h3 className="text-lg font-semibold text-gray-900 mb-2 font-mono group-hover:text-[#2e7eee] transition-colors tracking-tight">
+            <h3 className="text-lg font-semibold text-gray-900 mb-2.5 font-mono group-hover:text-[#2e7eee] transition-colors tracking-tight">
               {command.name}
             </h3>
             <p className="text-sm text-gray-600 leading-relaxed tracking-normal">
               {command.description}
             </p>
           </div>
-          <div className="flex-shrink-0 text-[#2e7eee] group-hover:text-[#1e6ede] transition-colors">
+          <div className="flex-shrink-0 text-[#2e7eee]/70 group-hover:text-[#2e7eee] transition-all group-hover:translate-x-0.5 group-hover:-translate-y-0.5">
             <svg
               className="w-5 h-5"
               fill="none"

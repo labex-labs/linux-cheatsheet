@@ -56,7 +56,7 @@ export default async function RootPage() {
   return (
     <>
       <StructuredData lang="en" />
-      <div className="min-h-screen bg-gray-50">
+      <div className="min-h-screen">
         <Header
           title={translations.h1}
           subtitle={translations.h1_sub}
@@ -66,16 +66,16 @@ export default async function RootPage() {
           languages={languages}
         />
 
-      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
+      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12">
         {categories.map((category, index) => (
           <CategorySection key={index} category={category} />
         ))}
       </main>
 
-      <footer className="bg-white border-t border-gray-200 mt-12">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
+      <footer className="bg-white/80 backdrop-blur-sm border-t border-gray-200/60 mt-16">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
           <div
-            className="text-sm text-gray-600 text-center"
+            className="text-sm text-gray-500 text-center"
             dangerouslySetInnerHTML={{ __html: translations.copyright }}
           />
         </div>
