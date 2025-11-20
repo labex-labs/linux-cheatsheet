@@ -49,10 +49,10 @@ export default async function RootPage() {
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3 sm:py-4">
           <div className="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-3 sm:gap-4">
             <div className="flex-1 min-w-0">
-              <h1 className="text-xl sm:text-2xl font-bold text-gray-900 truncate">
+              <h1 className="text-xl sm:text-2xl font-semibold text-gray-900 truncate tracking-tight">
                 {translations.h1}
               </h1>
-              <p className="text-xs sm:text-sm text-gray-600 mt-1 hidden sm:block">
+              <p className="text-xs sm:text-sm text-gray-600 mt-1 hidden sm:block leading-relaxed">
                 {translations.h1_sub}
               </p>
             </div>

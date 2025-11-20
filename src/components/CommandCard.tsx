@@ -14,10 +14,10 @@ export function CommandCard({ command }: CommandCardProps) {
     >
       <div className="flex items-start justify-between gap-4">
         <div className="flex-1">
-          <h3 className="text-lg font-semibold text-gray-900 mb-2 font-mono group-hover:text-[#2e7eee] transition-colors">
+          <h3 className="text-lg font-semibold text-gray-900 mb-2 font-mono group-hover:text-[#2e7eee] transition-colors tracking-tight">
             {command.name}
           </h3>
-          <p className="text-sm text-gray-600 leading-relaxed">
+          <p className="text-sm text-gray-600 leading-relaxed tracking-normal">
             {command.description}
           </p>
         </div>
