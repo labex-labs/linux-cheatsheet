@@ -3,20 +3,21 @@
 :root {
   --background: #ffffff;
   --foreground: #171717;
+  --labex-primary: #2e7eee;
+  --labex-primary-hover: #1e6ede;
+  --labex-primary-light: #5e9eff;
+  --labex-primary-bg: #f0f5ff;
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
+  --color-labex-primary: var(--labex-primary);
+  --color-labex-primary-hover: var(--labex-primary-hover);
+  --color-labex-primary-light: var(--labex-primary-light);
+  --color-labex-primary-bg: var(--labex-primary-bg);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
 }
 
 body {
