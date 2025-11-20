@@ -33,7 +33,9 @@
       "add_to_bookmarks": "Add to Bookmarks",
       "copyright": "&copy; 2025 <a href='https://labex.io'>LabEx</a>. All rights reserved.",
       "readme_command": "Command",
-      "readme_description": "Description"
+      "readme_description": "Description",
+      "example": "Example",
+      "practice_text": "Practice in LabEx VM"
     },
     "zh": {
       "title": "Linux 命令速查表 - 完整指南 2025 | LabEx",
@@ -49,7 +51,9 @@
       "add_to_bookmarks": "添加到书签",
       "copyright": "&copy; 2025 <a href='https://labex.io'>LabEx</a>. 版权所有。",
       "readme_command": "命令",
-      "readme_description": "描述"
+      "readme_description": "描述",
+      "example": "示例",
+      "practice_text": "在 LabEx VM 中练习"
     },
     "ja": {
       "title": "Linux コマンドチートシート - 完全ガイド 2025 | LabEx",
@@ -65,7 +69,9 @@
       "add_to_bookmarks": "ブックマークに追加",
       "copyright": "&copy; 2025 <a href='https://labex.io'>LabEx</a>. 無断複写・転載を禁じます。",
       "readme_command": "コマンド",
-      "readme_description": "説明"
+      "readme_description": "説明",
+      "example": "例",
+      "practice_text": "LabEx VM で練習"
     },
     "ko": {
       "title": "리눅스 명령어 치트 시트 - 완전 가이드 2025 | LabEx",
@@ -81,7 +87,9 @@
       "add_to_bookmarks": "북마크에 추가",
       "copyright": "&copy; 2025 <a href='https://labex.io'>LabEx</a>. 모든 권리 보유.",
       "readme_command": "명령어",
-      "readme_description": "설명"
+      "readme_description": "설명",
+      "example": "예제",
+      "practice_text": "LabEx VM에서 연습"
     },
     "ru": {
       "title": "Шпаргалка по командам Linux - Полное руководство 2025 | LabEx",
@@ -97,7 +105,9 @@
       "add_to_bookmarks": "Добавить в закладки",
       "copyright": "&copy; 2025 <a href='https://labex.io'>LabEx</a>. Все права защищены.",
       "readme_command": "Команда",
-      "readme_description": "Описание"
+      "readme_description": "Описание",
+      "example": "Пример",
+      "practice_text": "Практика в LabEx VM"
     },
     "es": {
       "title": "Hoja de trucos de comandos de Linux - Guía completa 2025 | LabEx",
@@ -113,7 +123,9 @@
       "add_to_bookmarks": "Añadir a marcadores",
       "copyright": "&copy; 2025 <a href='https://labex.io'>LabEx</a>. Todos los derechos reservados.",
       "readme_command": "Comando",
-      "readme_description": "Descripción"
+      "readme_description": "Descripción",
+      "example": "Ejemplo",
+      "practice_text": "Practicar en LabEx VM"
     },
     "fr": {
       "title": "Aide-mémoire des commandes Linux - Guide complet 2025 | LabEx",
@@ -129,7 +141,9 @@
       "add_to_bookmarks": "Ajouter aux favoris",
       "copyright": "&copy; 2025 <a href='https://labex.io'>LabEx</a>. Tous droits réservés.",
       "readme_command": "Commande",
-      "readme_description": "Description"
+      "readme_description": "Description",
+      "example": "Exemple",
+      "practice_text": "Pratiquer dans LabEx VM"
     },
     "pt": {
       "title": "Folha de dicas de comandos do Linux - Guia completo 2025 | LabEx",
@@ -145,7 +159,9 @@
       "add_to_bookmarks": "Adicionar aos Favoritos",
       "copyright": "&copy; 2025 <a href='https://labex.io'>LabEx</a>. Todos os direitos reservados.",
       "readme_command": "Comando",
-      "readme_description": "Descrição"
+      "readme_description": "Descrição",
+      "example": "Exemplo",
+      "practice_text": "Praticar no LabEx VM"
     },
     "de": {
       "title": "Linux-Befehle Spickzettel - Vollständiger Leitfaden 2025 | LabEx",
@@ -161,7 +177,9 @@
       "add_to_bookmarks": "Zu Lesezeichen hinzufügen",
       "copyright": "&copy; 2025 <a href='https://labex.io'>LabEx</a>. Alle Rechte vorbehalten.",
       "readme_command": "Befehl",
-      "readme_description": "Beschreibung"
+      "readme_description": "Beschreibung",
+      "example": "Beispiel",
+      "practice_text": "In LabEx VM üben"
     }
   },
   "commands": {

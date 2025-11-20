@@ -3,6 +3,7 @@ export interface Command {
   alias: string;
   link: string;
   description: string;
+  example?: string[];
 }
 
 export interface Category {
@@ -30,6 +31,8 @@ export interface Translations {
     copyright: string;
     readme_command: string;
     readme_description: string;
+    example: string;
+    practice_text: string;
   };
 }
 
