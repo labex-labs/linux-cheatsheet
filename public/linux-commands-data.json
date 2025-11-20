@@ -3,17 +3,7 @@
     "generated_at": "2025-11-20T09:26:26.490695",
     "year": 2025,
     "total_commands": 153,
-    "languages": [
-      "en",
-      "zh",
-      "ja",
-      "ko",
-      "ru",
-      "es",
-      "fr",
-      "pt",
-      "de"
-    ],
+    "languages": ["en", "zh", "ja", "ko", "ru", "es", "fr", "pt", "de"],
     "base_url": "https://linux-commands.labex.io",
     "pdf_url": "https://cdn.jsdelivr.net/gh/labex-labs/files/pdf/linux-commands-cheatsheet.pdf",
     "version": "1.0"
@@ -89,7 +79,7 @@
       "readme_command": "명령어",
       "readme_description": "설명",
       "example": "예제",
-      "practice_text": "LabEx VM에서 연습"
+      "practice_text": "LabEx VM 에서 연습"
     },
     "ru": {
       "title": "Шпаргалка по командам Linux - Полное руководство 2025 | LabEx",
@@ -192,31 +182,21 @@
             "alias": "linux-linux-ls-command-with-practical-examples-422776",
             "link": "https://labex.io/tutorials/linux-linux-ls-command-with-practical-examples-422776",
             "description": "List directory contents and display files and directories with various formatting options.",
-            "example": [
-              "ls",
-              "ls -la",
-              "ls -lh /home"
-            ]
+            "example": ["ls", "ls -la", "ls -lh /home"]
           },
           {
             "name": "cd",
             "alias": "linux-linux-cd-command-with-practical-examples-422591",
             "link": "https://labex.io/tutorials/linux-linux-cd-command-with-practical-examples-422591",
             "description": "Change the current working directory to navigate through the file system.",
-            "example": [
-              "cd /home/user",
-              "cd ..",
-              "cd ~/Documents"
-            ]
+            "example": ["cd /home/user", "cd ..", "cd ~/Documents"]
           },
           {
             "name": "pwd",
             "alias": "linux-linux-pwd-command-with-practical-examples-422870",
             "link": "https://labex.io/tutorials/linux-linux-pwd-command-with-practical-examples-422870",
             "description": "Print the current working directory path to show your location in the file system.",
-            "example": [
-              "pwd"
-            ]
+            "example": ["pwd"]
           },
           {
             "name": "mkdir",
@@ -267,11 +247,7 @@
             "alias": "linux-linux-rm-command-with-practical-examples-422892",
             "link": "https://labex.io/tutorials/linux-linux-rm-command-with-practical-examples-422892",
             "description": "Remove files and directories from the file system.",
-            "example": [
-              "rm file.txt",
-              "rm -rf directory/",
-              "rm -i *.txt"
-            ]
+            "example": ["rm file.txt", "rm -rf directory/", "rm -i *.txt"]
           },
           {
             "name": "ln",
@@ -311,21 +287,14 @@
             "alias": "linux-linux-more-command-with-practical-examples-422821",
             "link": "https://labex.io/tutorials/linux-linux-more-command-with-practical-examples-422821",
             "description": "Display text files one screen at a time with basic navigation controls.",
-            "example": [
-              "more file.txt",
-              "more +10 file.txt"
-            ]
+            "example": ["more file.txt", "more +10 file.txt"]
           },
           {
             "name": "tree",
             "alias": "linux-linux-tree-command-with-practical-examples-422966",
             "link": "https://labex.io/tutorials/linux-linux-tree-command-with-practical-examples-422966",
             "description": "Display directory structures in a tree-like format for visual representation.",
-            "example": [
-              "tree",
-              "tree -L 2",
-              "tree -d -L 1"
-            ]
+            "example": ["tree", "tree -L 2", "tree -d -L 1"]
           },
           {
             "name": "du",
@@ -343,11 +312,7 @@
             "alias": "linux-linux-df-command-with-practical-examples-422632",
             "link": "https://labex.io/tutorials/linux-linux-df-command-with-practical-examples-422632",
             "description": "Display information about file system disk space usage and availability.",
-            "example": [
-              "df -h",
-              "df -h /",
-              "df -i"
-            ]
+            "example": ["df -h", "df -h /", "df -i"]
           },
           {
             "name": "stat",
@@ -376,33 +341,21 @@
             "alias": "linux-linux-locate-command-with-practical-examples-422765",
             "link": "https://labex.io/tutorials/linux-linux-locate-command-with-practical-examples-422765",
             "description": "Quickly locate files by searching a pre-built database of file names.",
-            "example": [
-              "locate passwd",
-              "locate -i '*.pdf'",
-              "locate -c nginx"
-            ]
+            "example": ["locate passwd", "locate -i '*.pdf'", "locate -c nginx"]
           },
           {
             "name": "which",
             "alias": "linux-linux-which-command-with-practical-examples-423007",
             "link": "https://labex.io/tutorials/linux-linux-which-command-with-practical-examples-423007",
             "description": "Locate the executable file associated with a given command name.",
-            "example": [
-              "which python",
-              "which -a python3",
-              "which ls"
-            ]
+            "example": ["which python", "which -a python3", "which ls"]
           },
           {
             "name": "whereis",
             "alias": "linux-linux-whereis-command-with-practical-examples-423006",
             "link": "https://labex.io/tutorials/linux-linux-whereis-command-with-practical-examples-423006",
             "description": "Locate the binary, source, and manual page files for a command.",
-            "example": [
-              "whereis python",
-              "whereis -b ls",
-              "whereis -m passwd"
-            ]
+            "example": ["whereis python", "whereis -b ls", "whereis -m passwd"]
           },
           {
             "name": "file",
@@ -535,11 +488,7 @@
             "alias": "linux-linux-wc-command-with-practical-examples-423003",
             "link": "https://labex.io/tutorials/linux-linux-wc-command-with-practical-examples-423003",
             "description": "Count lines, words, and characters in files or standard input.",
-            "example": [
-              "wc file.txt",
-              "wc -l file.txt",
-              "wc -w *.txt"
-            ]
+            "example": ["wc file.txt", "wc -l file.txt", "wc -w *.txt"]
           },
           {
             "name": "diff",
@@ -595,53 +544,35 @@
             "alias": "linux-linux-top-command-with-practical-examples-422961",
             "link": "https://labex.io/tutorials/linux-linux-top-command-with-practical-examples-422961",
             "description": "Display real-time information about running processes and system resource usage.",
-            "example": [
-              "top",
-              "top -u username",
-              "top -p 1234"
-            ]
+            "example": ["top", "top -u username", "top -p 1234"]
           },
           {
             "name": "ps",
             "alias": "linux-linux-ps-command-with-practical-examples-422866",
             "link": "https://labex.io/tutorials/linux-linux-ps-command-with-practical-examples-422866",
             "description": "Display information about currently running processes.",
-            "example": [
-              "ps aux",
-              "ps aux | grep nginx",
-              "ps -ef"
-            ]
+            "example": ["ps aux", "ps aux | grep nginx", "ps -ef"]
           },
           {
             "name": "free",
             "alias": "linux-linux-free-command-with-practical-examples-422687",
             "link": "https://labex.io/tutorials/linux-linux-free-command-with-practical-examples-422687",
             "description": "Display the amount of free and used memory in the system.",
-            "example": [
-              "free",
-              "free -h",
-              "free -m"
-            ]
+            "example": ["free", "free -h", "free -m"]
           },
           {
             "name": "uname",
             "alias": "linux-linux-uname-command-with-practical-examples-422973",
             "link": "https://labex.io/tutorials/linux-linux-uname-command-with-practical-examples-422973",
             "description": "Display system information including kernel name, version, and hardware details.",
-            "example": [
-              "uname",
-              "uname -a",
-              "uname -r"
-            ]
+            "example": ["uname", "uname -a", "uname -r"]
           },
           {
             "name": "uptime",
             "alias": "linux-linux-uptime-command-with-practical-examples-422984",
             "link": "https://labex.io/tutorials/linux-linux-uptime-command-with-practical-examples-422984",
             "description": "Show how long the system has been running and the current load average.",
-            "example": [
-              "uptime"
-            ]
+            "example": ["uptime"]
           },
           {
             "name": "lsof",
@@ -659,42 +590,28 @@
             "alias": "linux-linux-vmstat-command-with-practical-examples-422998",
             "link": "https://labex.io/tutorials/linux-linux-vmstat-command-with-practical-examples-422998",
             "description": "Report virtual memory statistics including process, memory, paging, and CPU information.",
-            "example": [
-              "vmstat",
-              "vmstat 1 5",
-              "vmstat -s"
-            ]
+            "example": ["vmstat", "vmstat 1 5", "vmstat -s"]
           },
           {
             "name": "iostat",
             "alias": "linux-linux-iostat-command-with-practical-examples-422739",
             "link": "https://labex.io/tutorials/linux-linux-iostat-command-with-practical-examples-422739",
             "description": "Report CPU statistics and input/output statistics for devices and partitions.",
-            "example": [
-              "iostat",
-              "iostat -x 1",
-              "iostat -d 2"
-            ]
+            "example": ["iostat", "iostat -x 1", "iostat -d 2"]
           },
           {
             "name": "dmesg",
             "alias": "linux-linux-dmesg-command-with-practical-examples-422644",
             "link": "https://labex.io/tutorials/linux-linux-dmesg-command-with-practical-examples-422644",
             "description": "Display kernel ring buffer messages for system diagnostics and troubleshooting.",
-            "example": [
-              "dmesg",
-              "dmesg | tail -20",
-              "dmesg | grep error"
-            ]
+            "example": ["dmesg", "dmesg | tail -20", "dmesg | grep error"]
           },
           {
             "name": "htop",
             "alias": "linux-linux-htop-command-with-practical-examples-422725",
             "link": "https://labex.io/tutorials/linux-linux-htop-command-with-practical-examples-422725",
             "description": "Interactive process viewer and system monitor with an improved user interface.",
-            "example": [
-              "htop"
-            ]
+            "example": ["htop"]
           },
           {
             "name": "watch",
@@ -712,33 +629,21 @@
             "alias": "linux-linux-time-command-with-practical-examples-422957",
             "link": "https://labex.io/tutorials/linux-linux-time-command-with-practical-examples-422957",
             "description": "Measure the execution time of a command or program.",
-            "example": [
-              "time ls -R /",
-              "time python script.py",
-              "time -p make"
-            ]
+            "example": ["time ls -R /", "time python script.py", "time -p make"]
           },
           {
             "name": "date",
             "alias": "linux-linux-date-command-with-practical-examples-422628",
             "link": "https://labex.io/tutorials/linux-linux-date-command-with-practical-examples-422628",
             "description": "Display or set the system date and time.",
-            "example": [
-              "date",
-              "date +'%Y-%m-%d'",
-              "date -d 'tomorrow'"
-            ]
+            "example": ["date", "date +'%Y-%m-%d'", "date -d 'tomorrow'"]
           },
           {
             "name": "cal",
             "alias": "linux-linux-cal-command-with-practical-examples-422587",
             "link": "https://labex.io/tutorials/linux-linux-cal-command-with-practical-examples-422587",
             "description": "Display a calendar for the current month or a specified month and year.",
-            "example": [
-              "cal",
-              "cal 2024",
-              "cal -3"
-            ]
+            "example": ["cal", "cal 2024", "cal -3"]
           },
           {
             "name": "adduser",
@@ -794,11 +699,7 @@
             "alias": "linux-linux-passwd-command-with-practical-examples-422851",
             "link": "https://labex.io/tutorials/linux-linux-passwd-command-with-practical-examples-422851",
             "description": "Change user password or set password expiration policies.",
-            "example": [
-              "passwd",
-              "sudo passwd username",
-              "passwd -S username"
-            ]
+            "example": ["passwd", "sudo passwd username", "passwd -S username"]
           },
           {
             "name": "chown",
@@ -838,74 +739,49 @@
             "alias": "linux-linux-umask-command-with-practical-examples-422970",
             "link": "https://labex.io/tutorials/linux-linux-umask-command-with-practical-examples-422970",
             "description": "Set default file permissions for newly created files and directories.",
-            "example": [
-              "umask",
-              "umask 022",
-              "umask -S"
-            ]
+            "example": ["umask", "umask 022", "umask -S"]
           },
           {
             "name": "sudo",
             "alias": "linux-linux-sudo-command-with-practical-examples-422937",
             "link": "https://labex.io/tutorials/linux-linux-sudo-command-with-practical-examples-422937",
             "description": "Execute commands with superuser or another user's privileges for administrative tasks.",
-            "example": [
-              "sudo apt update",
-              "sudo -u user command",
-              "sudo -i"
-            ]
+            "example": ["sudo apt update", "sudo -u user command", "sudo -i"]
           },
           {
             "name": "su",
             "alias": "linux-linux-su-command-with-practical-examples-422936",
             "link": "https://labex.io/tutorials/linux-linux-su-command-with-practical-examples-422936",
             "description": "Switch to another user account or run commands as another user.",
-            "example": [
-              "su - username",
-              "su -",
-              "su -c 'command' root"
-            ]
+            "example": ["su - username", "su -", "su -c 'command' root"]
           },
           {
             "name": "id",
             "alias": "linux-linux-id-command-with-practical-examples-422729",
             "link": "https://labex.io/tutorials/linux-linux-id-command-with-practical-examples-422729",
             "description": "Display user and group IDs and associated group memberships.",
-            "example": [
-              "id",
-              "id username",
-              "id -u"
-            ]
+            "example": ["id", "id username", "id -u"]
           },
           {
             "name": "who",
             "alias": "linux-linux-who-command-with-practical-examples-423008",
             "link": "https://labex.io/tutorials/linux-linux-who-command-with-practical-examples-423008",
             "description": "Display information about users currently logged into the system.",
-            "example": [
-              "who",
-              "who -u",
-              "who -b"
-            ]
+            "example": ["who", "who -u", "who -b"]
           },
           {
             "name": "whoami",
             "alias": "linux-linux-whoami-command-with-practical-examples-423009",
             "link": "https://labex.io/tutorials/linux-linux-whoami-command-with-practical-examples-423009",
             "description": "Display the current user's username.",
-            "example": [
-              "whoami"
-            ]
+            "example": ["whoami"]
           },
           {
             "name": "groups",
             "alias": "linux-linux-groups-command-with-practical-examples-422707",
             "link": "https://labex.io/tutorials/linux-linux-groups-command-with-practical-examples-422707",
             "description": "Display the groups that a user belongs to.",
-            "example": [
-              "groups",
-              "groups username"
-            ]
+            "example": ["groups", "groups username"]
           }
         ]
       },
@@ -939,11 +815,7 @@
             "alias": "linux-linux-ifconfig-command-with-practical-examples-422730",
             "link": "https://labex.io/tutorials/linux-linux-ifconfig-command-with-practical-examples-422730",
             "description": "Configure and display network interface parameters and IP addresses.",
-            "example": [
-              "ifconfig",
-              "ifconfig eth0",
-              "sudo ifconfig eth0 up"
-            ]
+            "example": ["ifconfig", "ifconfig eth0", "sudo ifconfig eth0 up"]
           },
           {
             "name": "ssh",
@@ -1005,10 +877,7 @@
             "alias": "linux-linux-telnet-command-with-practical-examples-422954",
             "link": "https://labex.io/tutorials/linux-linux-telnet-command-with-practical-examples-422954",
             "description": "Connect to remote hosts using the Telnet protocol for network communication.",
-            "example": [
-              "telnet mail.example.com 25",
-              "telnet localhost 80"
-            ]
+            "example": ["telnet mail.example.com 25", "telnet localhost 80"]
           },
           {
             "name": "nslookup",
@@ -1070,11 +939,7 @@
             "alias": "linux-linux-hostname-command-with-practical-examples-422723",
             "link": "https://labex.io/tutorials/linux-linux-hostname-command-with-practical-examples-422723",
             "description": "Display or set the system hostname.",
-            "example": [
-              "hostname",
-              "sudo hostname newname",
-              "hostname -f"
-            ]
+            "example": ["hostname", "sudo hostname newname", "hostname -f"]
           },
           {
             "name": "arp",
@@ -1207,11 +1072,7 @@
             "alias": "linux-linux-blkid-command-with-practical-examples-422577",
             "link": "https://labex.io/tutorials/linux-linux-blkid-command-with-practical-examples-422577",
             "description": "Display block device attributes including file system type and UUID.",
-            "example": [
-              "blkid",
-              "blkid /dev/sda1",
-              "sudo blkid -o list"
-            ]
+            "example": ["blkid", "blkid /dev/sda1", "sudo blkid -o list"]
           },
           {
             "name": "mkswap",
@@ -1322,30 +1183,21 @@
             "alias": "linux-linux-bunzip2-command-with-practical-examples-422578",
             "link": "https://labex.io/tutorials/linux-linux-bunzip2-command-with-practical-examples-422578",
             "description": "Decompress files that were compressed with bzip2.",
-            "example": [
-              "bunzip2 file.txt.bz2",
-              "bunzip2 -k file.txt.bz2"
-            ]
+            "example": ["bunzip2 file.txt.bz2", "bunzip2 -k file.txt.bz2"]
           },
           {
             "name": "compress",
             "alias": "linux-linux-compress-command-with-practical-examples-422614",
             "link": "https://labex.io/tutorials/linux-linux-compress-command-with-practical-examples-422614",
             "description": "Compress files using the Lempel-Ziv compression algorithm.",
-            "example": [
-              "compress file.txt",
-              "compress -v file.txt"
-            ]
+            "example": ["compress file.txt", "compress -v file.txt"]
           },
           {
             "name": "uncompress",
             "alias": "linux-linux-uncompress-command-with-practical-examples-422974",
             "link": "https://labex.io/tutorials/linux-linux-uncompress-command-with-practical-examples-422974",
             "description": "Decompress files that were compressed with the compress command.",
-            "example": [
-              "uncompress file.txt.Z",
-              "uncompress -c file.txt.Z"
-            ]
+            "example": ["uncompress file.txt.Z", "uncompress -c file.txt.Z"]
           },
           {
             "name": "cpio",
@@ -1368,11 +1220,7 @@
             "alias": "linux-linux-kill-command-with-practical-examples-422753",
             "link": "https://labex.io/tutorials/linux-linux-kill-command-with-practical-examples-422753",
             "description": "Send signals to processes to terminate or control their execution.",
-            "example": [
-              "kill 1234",
-              "kill -9 1234",
-              "kill -HUP 1234"
-            ]
+            "example": ["kill 1234", "kill -9 1234", "kill -HUP 1234"]
           },
           {
             "name": "pkill",
@@ -1423,33 +1271,21 @@
             "alias": "linux-linux-jobs-command-with-practical-examples-422749",
             "link": "https://labex.io/tutorials/linux-linux-jobs-command-with-practical-examples-422749",
             "description": "Display the status of jobs in the current shell session.",
-            "example": [
-              "jobs",
-              "jobs -l",
-              "jobs -p"
-            ]
+            "example": ["jobs", "jobs -l", "jobs -p"]
           },
           {
             "name": "fg",
             "alias": "linux-linux-fg-command-with-practical-examples-422679",
             "link": "https://labex.io/tutorials/linux-linux-fg-command-with-practical-examples-422679",
             "description": "Bring a background job to the foreground to resume interaction.",
-            "example": [
-              "fg",
-              "fg %1",
-              "fg %2"
-            ]
+            "example": ["fg", "fg %1", "fg %2"]
           },
           {
             "name": "bg",
             "alias": "linux-linux-bg-command-with-practical-examples-422574",
             "link": "https://labex.io/tutorials/linux-linux-bg-command-with-practical-examples-422574",
             "description": "Send a foreground job to the background to continue execution.",
-            "example": [
-              "bg",
-              "bg %1",
-              "bg %2"
-            ]
+            "example": ["bg", "bg %1", "bg %2"]
           },
           {
             "name": "pgrep",
@@ -1478,11 +1314,7 @@
             "alias": "linux-linux-screen-command-with-practical-examples-422902",
             "link": "https://labex.io/tutorials/linux-linux-screen-command-with-practical-examples-422902",
             "description": "Create multiple terminal sessions within a single terminal window.",
-            "example": [
-              "screen",
-              "screen -S mysession",
-              "screen -r mysession"
-            ]
+            "example": ["screen", "screen -S mysession", "screen -r mysession"]
           },
           {
             "name": "tmux",
@@ -1516,11 +1348,7 @@
             "alias": "linux-linux-crontab-command-with-practical-examples-422619",
             "link": "https://labex.io/tutorials/linux-linux-crontab-command-with-practical-examples-422619",
             "description": "Schedule periodic tasks using cron job syntax for automation.",
-            "example": [
-              "crontab -e",
-              "crontab -l",
-              "crontab -r"
-            ]
+            "example": ["crontab -e", "crontab -l", "crontab -r"]
           },
           {
             "name": "systemctl",
@@ -1560,10 +1388,7 @@
             "alias": "linux-linux-unalias-command-with-practical-examples-422972",
             "link": "https://labex.io/tutorials/linux-linux-unalias-command-with-practical-examples-422972",
             "description": "Remove command aliases that were previously defined.",
-            "example": [
-              "unalias ll",
-              "unalias -a"
-            ]
+            "example": ["unalias ll", "unalias -a"]
           },
           {
             "name": "export",
@@ -1581,33 +1406,21 @@
             "alias": "linux-linux-set-command-with-practical-examples-422909",
             "link": "https://labex.io/tutorials/linux-linux-set-command-with-practical-examples-422909",
             "description": "Set or unset shell options and positional parameters.",
-            "example": [
-              "set -x",
-              "set +x",
-              "set -e"
-            ]
+            "example": ["set -x", "set +x", "set -e"]
           },
           {
             "name": "unset",
             "alias": "linux-linux-unset-command-with-practical-examples-422980",
             "link": "https://labex.io/tutorials/linux-linux-unset-command-with-practical-examples-422980",
             "description": "Unset environment variables or shell functions.",
-            "example": [
-              "unset VAR",
-              "unset -v VAR",
-              "unset -f function_name"
-            ]
+            "example": ["unset VAR", "unset -v VAR", "unset -f function_name"]
           },
           {
             "name": "env",
             "alias": "linux-linux-env-command-with-practical-examples-422663",
             "link": "https://labex.io/tutorials/linux-linux-env-command-with-practical-examples-422663",
             "description": "Display environment variables or run a program in a modified environment.",
-            "example": [
-              "env",
-              "env | grep PATH",
-              "env VAR=value command"
-            ]
+            "example": ["env", "env | grep PATH", "env VAR=value command"]
           }
         ]
       },
@@ -1734,11 +1547,7 @@
             "alias": "linux-linux-sh-command-with-practical-examples-422915",
             "link": "https://labex.io/tutorials/linux-linux-sh-command-with-practical-examples-422915",
             "description": "Bourne shell interpreter for executing shell scripts and system commands.",
-            "example": [
-              "sh script.sh",
-              "sh -x script.sh",
-              "sh -c 'command'"
-            ]
+            "example": ["sh script.sh", "sh -x script.sh", "sh -c 'command'"]
           },
           {
             "name": "python",
@@ -1767,11 +1576,7 @@
             "alias": "linux-linux-make-command-with-practical-examples-422786",
             "link": "https://labex.io/tutorials/linux-linux-make-command-with-practical-examples-422786",
             "description": "Build automation tool that compiles programs from source code using Makefiles.",
-            "example": [
-              "make",
-              "make clean",
-              "make install"
-            ]
+            "example": ["make", "make clean", "make install"]
           },
           {
             "name": "git",
@@ -1794,33 +1599,21 @@
             "alias": "linux-linux-man-command-with-practical-examples-422787",
             "link": "https://labex.io/tutorials/linux-linux-man-command-with-practical-examples-422787",
             "description": "Display manual pages for commands and system functions.",
-            "example": [
-              "man ls",
-              "man -k keyword",
-              "man 5 passwd"
-            ]
+            "example": ["man ls", "man -k keyword", "man 5 passwd"]
           },
           {
             "name": "info",
             "alias": "linux-linux-info-command-with-practical-examples-422736",
             "link": "https://labex.io/tutorials/linux-linux-info-command-with-practical-examples-422736",
             "description": "Display documentation in Info format for GNU programs and utilities.",
-            "example": [
-              "info bash",
-              "info emacs",
-              "info --help"
-            ]
+            "example": ["info bash", "info emacs", "info --help"]
           },
           {
             "name": "whatis",
             "alias": "linux-linux-whatis-command-with-practical-examples-423005",
             "link": "https://labex.io/tutorials/linux-linux-whatis-command-with-practical-examples-423005",
             "description": "Display one-line descriptions of commands from the manual pages.",
-            "example": [
-              "whatis ls",
-              "whatis -w 'passwd*'",
-              "whatis -l ls"
-            ]
+            "example": ["whatis ls", "whatis -w 'passwd*'", "whatis -l ls"]
           },
           {
             "name": "apropos",
@@ -1838,31 +1631,21 @@
             "alias": "linux-linux-yes-command-with-practical-examples-423014",
             "link": "https://labex.io/tutorials/linux-linux-yes-command-with-practical-examples-423014",
             "description": "Output a string repeatedly until terminated, useful for automated responses.",
-            "example": [
-              "yes",
-              "yes | command",
-              "yes n | command"
-            ]
+            "example": ["yes", "yes | command", "yes n | command"]
           },
           {
             "name": "sleep",
             "alias": "linux-linux-sleep-command-with-practical-examples-422920",
             "link": "https://labex.io/tutorials/linux-linux-sleep-command-with-practical-examples-422920",
             "description": "Pause execution for a specified amount of time in scripts and commands.",
-            "example": [
-              "sleep 5",
-              "sleep 1m",
-              "sleep 2h"
-            ]
+            "example": ["sleep 5", "sleep 1m", "sleep 2h"]
           },
           {
             "name": "clear",
             "alias": "linux-linux-clear-command-with-practical-examples-422606",
             "link": "https://labex.io/tutorials/linux-linux-clear-command-with-practical-examples-422606",
             "description": "Clear the terminal screen to remove previous output.",
-            "example": [
-              "clear"
-            ]
+            "example": ["clear"]
           },
           {
             "name": "echo",
@@ -1891,11 +1674,7 @@
             "alias": "linux-linux-history-command-with-practical-examples-422720",
             "link": "https://labex.io/tutorials/linux-linux-history-command-with-practical-examples-422720",
             "description": "Display or manipulate the command history list for the current shell session.",
-            "example": [
-              "history",
-              "history | grep 'ls'",
-              "history -c"
-            ]
+            "example": ["history", "history | grep 'ls'", "history -c"]
           },
           {
             "name": "xargs",
@@ -2181,13 +1960,13 @@
             "name": "vmstat",
             "alias": "linux-linux-vmstat-command-with-practical-examples-422998",
             "link": "https://labex.io/zh/tutorials/linux-linux-vmstat-command-with-practical-examples-422998",
-            "description": "报告虚拟内存统计信息，包括进程、内存、分页和CPU信息。"
+            "description": "报告虚拟内存统计信息，包括进程、内存、分页和 CPU 信息。"
           },
           {
             "name": "iostat",
             "alias": "linux-linux-iostat-command-with-practical-examples-422739",
             "link": "https://labex.io/zh/tutorials/linux-linux-iostat-command-with-practical-examples-422739",
-            "description": "报告CPU统计信息以及设备和分区的输入/输出统计信息。"
+            "description": "报告 CPU 统计信息以及设备和分区的输入/输出统计信息。"
           },
           {
             "name": "dmesg",
@@ -2300,7 +2079,7 @@
             "name": "id",
             "alias": "linux-linux-id-command-with-practical-examples-422729",
             "link": "https://labex.io/zh/tutorials/linux-linux-id-command-with-practical-examples-422729",
-            "description": "显示用户和组ID以及相关的组成员身份。"
+            "description": "显示用户和组 ID 以及相关的组成员身份。"
           },
           {
             "name": "who",
@@ -2329,7 +2108,7 @@
             "name": "ping",
             "alias": "linux-linux-ping-command-with-practical-examples-422858",
             "link": "https://labex.io/zh/tutorials/linux-linux-ping-command-with-practical-examples-422858",
-            "description": "通过向主机发送ICMP回显请求来测试网络连接。"
+            "description": "通过向主机发送 ICMP 回显请求来测试网络连接。"
           },
           {
             "name": "netstat",
@@ -2341,7 +2120,7 @@
             "name": "ifconfig",
             "alias": "linux-linux-ifconfig-command-with-practical-examples-422730",
             "link": "https://labex.io/zh/tutorials/linux-linux-ifconfig-command-with-practical-examples-422730",
-            "description": "配置和显示网络接口参数和IP地址。"
+            "description": "配置和显示网络接口参数和 IP 地址。"
           },
           {
             "name": "ssh",
@@ -2359,7 +2138,7 @@
             "name": "wget",
             "alias": "linux-linux-wget-command-with-practical-examples-423004",
             "link": "https://labex.io/zh/tutorials/linux-linux-wget-command-with-practical-examples-423004",
-            "description": "使用HTTP、HTTPS或FTP协议从互联网下载文件。"
+            "description": "使用 HTTP、HTTPS 或 FTP 协议从互联网下载文件。"
           },
           {
             "name": "curl",
@@ -2377,25 +2156,25 @@
             "name": "telnet",
             "alias": "linux-linux-telnet-command-with-practical-examples-422954",
             "link": "https://labex.io/zh/tutorials/linux-linux-telnet-command-with-practical-examples-422954",
-            "description": "使用Telnet协议连接到远程主机以进行网络通信。"
+            "description": "使用 Telnet 协议连接到远程主机以进行网络通信。"
           },
           {
             "name": "nslookup",
             "alias": "linux-linux-nslookup-command-with-practical-examples-422845",
             "link": "https://labex.io/zh/tutorials/linux-linux-nslookup-command-with-practical-examples-422845",
-            "description": "查询DNS服务器以查找域名信息。"
+            "description": "查询 DNS 服务器以查找域名信息。"
           },
           {
             "name": "dig",
             "alias": "linux-linux-dig-command-with-practical-examples-422636",
             "link": "https://labex.io/zh/tutorials/linux-linux-dig-command-with-practical-examples-422636",
-            "description": "查询DNS服务器以获取详细的域名和DNS记录信息。"
+            "description": "查询 DNS 服务器以获取详细的域名和 DNS 记录信息。"
           },
           {
             "name": "route",
             "alias": "linux-linux-route-command-with-practical-examples-422896",
             "link": "https://labex.io/zh/tutorials/linux-linux-route-command-with-practical-examples-422896",
-            "description": "显示或操作IP路由表以进行网络流量路由。"
+            "description": "显示或操作 IP 路由表以进行网络流量路由。"
           },
           {
             "name": "ip",
@@ -2419,7 +2198,7 @@
             "name": "arp",
             "alias": "linux-linux-arp-command-with-practical-examples-422554",
             "link": "https://labex.io/zh/tutorials/linux-linux-arp-command-with-practical-examples-422554",
-            "description": "显示或修改ARP缓存以进行IP到MAC地址的映射。"
+            "description": "显示或修改 ARP 缓存以进行 IP 到 MAC 地址的映射。"
           },
           {
             "name": "netcat",
@@ -2472,7 +2251,7 @@
             "name": "fsck",
             "alias": "linux-linux-fsck-command-with-practical-examples-422688",
             "link": "https://labex.io/zh/tutorials/linux-linux-fsck-command-with-practical-examples-422688",
-            "description": "检查并修复Linux文件系统中的错误和不一致。"
+            "description": "检查并修复 Linux 文件系统中的错误和不一致。"
           },
           {
             "name": "dd",
@@ -2490,13 +2269,13 @@
             "name": "blkid",
             "alias": "linux-linux-blkid-command-with-practical-examples-422577",
             "link": "https://labex.io/zh/tutorials/linux-linux-blkid-command-with-practical-examples-422577",
-            "description": "显示块设备属性，包括文件系统类型和UUID。"
+            "description": "显示块设备属性，包括文件系统类型和 UUID。"
           },
           {
             "name": "mkswap",
             "alias": "linux-linux-mkswap-command-with-practical-examples-422813",
             "link": "https://labex.io/zh/tutorials/linux-linux-mkswap-command-with-practical-examples-422813",
-            "description": "在设备或文件中创建Linux交换区域。"
+            "description": "在设备或文件中创建 Linux 交换区域。"
           },
           {
             "name": "swapon",
@@ -2525,49 +2304,49 @@
             "name": "gzip",
             "alias": "linux-linux-gzip-command-with-practical-examples-422714",
             "link": "https://labex.io/zh/tutorials/linux-linux-gzip-command-with-practical-examples-422714",
-            "description": "使用gzip压缩算法压缩文件以减小文件大小。"
+            "description": "使用 gzip 压缩算法压缩文件以减小文件大小。"
           },
           {
             "name": "gunzip",
             "alias": "linux-linux-gunzip-command-with-practical-examples-422712",
             "link": "https://labex.io/zh/tutorials/linux-linux-gunzip-command-with-practical-examples-422712",
-            "description": "解压缩使用gzip压缩的文件。"
+            "description": "解压缩使用 gzip 压缩的文件。"
           },
           {
             "name": "zip",
             "alias": "linux-linux-zip-command-with-practical-examples-423021",
             "link": "https://labex.io/zh/tutorials/linux-linux-zip-command-with-practical-examples-423021",
-            "description": "创建ZIP格式的压缩归档文件，可选择加密。"
+            "description": "创建 ZIP 格式的压缩归档文件，可选择加密。"
           },
           {
             "name": "unzip",
             "alias": "linux-linux-unzip-command-with-practical-examples-422981",
             "link": "https://labex.io/zh/tutorials/linux-linux-unzip-command-with-practical-examples-422981",
-            "description": "从ZIP归档文件中提取文件，包括受密码保护的归档文件。"
+            "description": "从 ZIP 归档文件中提取文件，包括受密码保护的归档文件。"
           },
           {
             "name": "bzip2",
             "alias": "linux-linux-bzip2-command-with-practical-examples-422583",
             "link": "https://labex.io/zh/tutorials/linux-linux-bzip2-command-with-practical-examples-422583",
-            "description": "使用bzip2压缩算法压缩文件以获得更好的压缩比。"
+            "description": "使用 bzip2 压缩算法压缩文件以获得更好的压缩比。"
           },
           {
             "name": "bunzip2",
             "alias": "linux-linux-bunzip2-command-with-practical-examples-422578",
             "link": "https://labex.io/zh/tutorials/linux-linux-bunzip2-command-with-practical-examples-422578",
-            "description": "解压缩使用bzip2压缩的文件。"
+            "description": "解压缩使用 bzip2 压缩的文件。"
           },
           {
             "name": "compress",
             "alias": "linux-linux-compress-command-with-practical-examples-422614",
             "link": "https://labex.io/zh/tutorials/linux-linux-compress-command-with-practical-examples-422614",
-            "description": "使用Lempel-Ziv压缩算法压缩文件。"
+            "description": "使用 Lempel-Ziv 压缩算法压缩文件。"
           },
           {
             "name": "uncompress",
             "alias": "linux-linux-uncompress-command-with-practical-examples-422974",
             "link": "https://labex.io/zh/tutorials/linux-linux-uncompress-command-with-practical-examples-422974",
-            "description": "解压缩使用compress命令压缩的文件。"
+            "description": "解压缩使用 compress 命令压缩的文件。"
           },
           {
             "name": "cpio",
@@ -2608,13 +2387,13 @@
             "name": "renice",
             "alias": "linux-linux-renice-command-with-practical-examples-422885",
             "link": "https://labex.io/zh/tutorials/linux-linux-renice-command-with-practical-examples-422885",
-            "description": "更改正在运行的进程的优先级以调整CPU调度。"
+            "description": "更改正在运行的进程的优先级以调整 CPU 调度。"
           },
           {
             "name": "jobs",
             "alias": "linux-linux-jobs-command-with-practical-examples-422749",
             "link": "https://labex.io/zh/tutorials/linux-linux-jobs-command-with-practical-examples-422749",
-            "description": "显示当前shell会话中的作业状态。"
+            "description": "显示当前 shell 会话中的作业状态。"
           },
           {
             "name": "fg",
@@ -2632,7 +2411,7 @@
             "name": "pgrep",
             "alias": "linux-linux-pgrep-command-with-practical-examples-422855",
             "link": "https://labex.io/zh/tutorials/linux-linux-pgrep-command-with-practical-examples-422855",
-            "description": "按名称搜索进程并显示其进程ID。"
+            "description": "按名称搜索进程并显示其进程 ID。"
           },
           {
             "name": "nohup",
@@ -2667,19 +2446,19 @@
             "name": "crontab",
             "alias": "linux-linux-crontab-command-with-practical-examples-422619",
             "link": "https://labex.io/zh/tutorials/linux-linux-crontab-command-with-practical-examples-422619",
-            "description": "使用cron作业语法安排定期任务以实现自动化。"
+            "description": "使用 cron 作业语法安排定期任务以实现自动化。"
           },
           {
             "name": "systemctl",
             "alias": "linux-linux-systemctl-command-with-practical-examples-422947",
             "link": "https://labex.io/zh/tutorials/linux-linux-systemctl-command-with-practical-examples-422947",
-            "description": "控制和管理systemd服务和系统状态。"
+            "description": "控制和管理 systemd 服务和系统状态。"
           },
           {
             "name": "service",
             "alias": "linux-linux-service-command-with-practical-examples-422908",
             "link": "https://labex.io/zh/tutorials/linux-linux-service-command-with-practical-examples-422908",
-            "description": "使用传统的init系统接口管理系统服务。"
+            "description": "使用传统的 init 系统接口管理系统服务。"
           },
           {
             "name": "alias",
@@ -2697,19 +2476,19 @@
             "name": "export",
             "alias": "linux-linux-export-command-with-practical-examples-422670",
             "link": "https://labex.io/zh/tutorials/linux-linux-export-command-with-practical-examples-422670",
-            "description": "为当前shell和子进程设置环境变量。"
+            "description": "为当前 shell 和子进程设置环境变量。"
           },
           {
             "name": "set",
             "alias": "linux-linux-set-command-with-practical-examples-422909",
             "link": "https://labex.io/zh/tutorials/linux-linux-set-command-with-practical-examples-422909",
-            "description": "设置或取消设置shell选项和位置参数。"
+            "description": "设置或取消设置 shell 选项和位置参数。"
           },
           {
             "name": "unset",
             "alias": "linux-linux-unset-command-with-practical-examples-422980",
             "link": "https://labex.io/zh/tutorials/linux-linux-unset-command-with-practical-examples-422980",
-            "description": "取消设置环境变量或shell函数。"
+            "description": "取消设置环境变量或 shell 函数。"
           },
           {
             "name": "env",
@@ -2726,55 +2505,55 @@
             "name": "rpm",
             "alias": "linux-linux-rpm-command-with-practical-examples-422897",
             "link": "https://labex.io/zh/tutorials/linux-linux-rpm-command-with-practical-examples-422897",
-            "description": "用于安装、查询和管理RPM软件包的软件包管理器。"
+            "description": "用于安装、查询和管理 RPM 软件包的软件包管理器。"
           },
           {
             "name": "apt-get",
             "alias": "linux-linux-apt-get-command-with-practical-examples-422550",
             "link": "https://labex.io/zh/tutorials/linux-linux-apt-get-command-with-practical-examples-422550",
-            "description": "用于在基于Debian的系统上管理软件包的命令行工具。"
+            "description": "用于在基于 Debian 的系统上管理软件包的命令行工具。"
           },
           {
             "name": "dpkg",
             "alias": "linux-linux-dpkg-command-with-practical-examples-422650",
             "link": "https://labex.io/zh/tutorials/linux-linux-dpkg-command-with-practical-examples-422650",
-            "description": "用于在基于Debian的系统上安装和管理软件包的低级软件包管理器。"
+            "description": "用于在基于 Debian 的系统上安装和管理软件包的低级软件包管理器。"
           },
           {
             "name": "yum",
             "alias": "linux-linux-yum-command-with-practical-examples-423016",
             "link": "https://labex.io/zh/tutorials/linux-linux-yum-command-with-practical-examples-423016",
-            "description": "用于在基于Red Hat的系统上安装、更新和管理软件的软件包管理器。"
+            "description": "用于在基于 Red Hat 的系统上安装、更新和管理软件的软件包管理器。"
           },
           {
             "name": "apt",
             "alias": "linux-linux-apt-command-with-practical-examples-422549",
             "link": "https://labex.io/zh/tutorials/linux-linux-apt-command-with-practical-examples-422549",
-            "description": "用于基于Debian的系统的高级软件包管理器，具有改进的依赖项处理。"
+            "description": "用于基于 Debian 的系统的高级软件包管理器，具有改进的依赖项处理。"
           },
           {
             "name": "aptitude",
             "alias": "linux-linux-aptitude-command-with-practical-examples-422551",
             "link": "https://labex.io/zh/tutorials/linux-linux-aptitude-command-with-practical-examples-422551",
-            "description": "用于在基于Debian的系统上进行软件包管理的基于文本的界面。"
+            "description": "用于在基于 Debian 的系统上进行软件包管理的基于文本的界面。"
           },
           {
             "name": "pacman",
             "alias": "linux-linux-pacman-command-with-practical-examples-422849",
             "link": "https://labex.io/zh/tutorials/linux-linux-pacman-command-with-practical-examples-422849",
-            "description": "用于在Arch Linux上安装、更新和管理软件包的软件包管理器。"
+            "description": "用于在 Arch Linux 上安装、更新和管理软件包的软件包管理器。"
           },
           {
             "name": "dnf",
             "alias": "linux-linux-dnf-command-with-practical-examples-422646",
             "link": "https://labex.io/zh/tutorials/linux-linux-dnf-command-with-practical-examples-422646",
-            "description": "用于在Fedora和RHEL 8+系统上管理软件包的软件包管理器。"
+            "description": "用于在 Fedora 和 RHEL 8+ 系统上管理软件包的软件包管理器。"
           },
           {
             "name": "snap",
             "alias": "linux-linux-snap-command-with-practical-examples-422925",
             "link": "https://labex.io/zh/tutorials/linux-linux-snap-command-with-practical-examples-422925",
-            "description": "用于在Linux发行版中安装和管理snap软件包的通用软件包管理器。"
+            "description": "用于在 Linux 发行版中安装和管理 snap 软件包的通用软件包管理器。"
           }
         ]
       },
@@ -2785,31 +2564,31 @@
             "name": "bash",
             "alias": "linux-linux-bash-command-with-practical-examples-422571",
             "link": "https://labex.io/zh/tutorials/linux-linux-bash-command-with-practical-examples-422571",
-            "description": "用于执行shell脚本和交互式命令处理的Bourne Again Shell解释器。"
+            "description": "用于执行 shell 脚本和交互式命令处理的 Bourne Again Shell 解释器。"
           },
           {
             "name": "sh",
             "alias": "linux-linux-sh-command-with-practical-examples-422915",
             "link": "https://labex.io/zh/tutorials/linux-linux-sh-command-with-practical-examples-422915",
-            "description": "用于执行shell脚本和系统命令的Bourne shell解释器。"
+            "description": "用于执行 shell 脚本和系统命令的 Bourne shell 解释器。"
           },
           {
             "name": "python",
             "alias": "linux-linux-python-command-with-practical-examples-422872",
             "link": "https://labex.io/zh/tutorials/linux-linux-python-command-with-practical-examples-422872",
-            "description": "用于运行Python脚本和交互式编程的Python解释器。"
+            "description": "用于运行 Python 脚本和交互式编程的 Python 解释器。"
           },
           {
             "name": "gcc",
             "alias": "linux-linux-gcc-command-with-practical-examples-422697",
             "link": "https://labex.io/zh/tutorials/linux-linux-gcc-command-with-practical-examples-422697",
-            "description": "用于编译C、C++和其他编程语言的GNU编译器集合。"
+            "description": "用于编译 C、C++ 和其他编程语言的 GNU 编译器集合。"
           },
           {
             "name": "make",
             "alias": "linux-linux-make-command-with-practical-examples-422786",
             "link": "https://labex.io/zh/tutorials/linux-linux-make-command-with-practical-examples-422786",
-            "description": "使用Makefile从源代码编译程序的构建自动化工具。"
+            "description": "使用 Makefile 从源代码编译程序的构建自动化工具。"
           },
           {
             "name": "git",
@@ -2832,7 +2611,7 @@
             "name": "info",
             "alias": "linux-linux-info-command-with-practical-examples-422736",
             "link": "https://labex.io/zh/tutorials/linux-linux-info-command-with-practical-examples-422736",
-            "description": "以Info格式显示GNU程序和实用程序的文档。"
+            "description": "以 Info 格式显示 GNU 程序和实用程序的文档。"
           },
           {
             "name": "whatis",
@@ -2880,7 +2659,7 @@
             "name": "history",
             "alias": "linux-linux-history-command-with-practical-examples-422720",
             "link": "https://labex.io/zh/tutorials/linux-linux-history-command-with-practical-examples-422720",
-            "description": "显示或操作当前shell会话的命令历史列表。"
+            "description": "显示或操作当前 shell 会话的命令历史列表。"
           },
           {
             "name": "xargs",
@@ -2965,7 +2744,7 @@
             "name": "more",
             "alias": "linux-linux-more-command-with-practical-examples-422821",
             "link": "https://labex.io/ja/tutorials/linux-linux-more-command-with-practical-examples-422821",
-            "description": "基本的なナビゲーションコントロールで、一度に1画面ずつテキストファイルを表示します。"
+            "description": "基本的なナビゲーションコントロールで、一度に 1 画面ずつテキストファイルを表示します。"
           },
           {
             "name": "tree",
@@ -3096,7 +2875,7 @@
             "name": "diff",
             "alias": "linux-linux-diff-command-with-practical-examples-422633",
             "link": "https://labex.io/ja/tutorials/linux-linux-diff-command-with-practical-examples-422633",
-            "description": "2つのファイルを行ごとに比較し、違いを表示します。"
+            "description": "2 つのファイルを行ごとに比較し、違いを表示します。"
           },
           {
             "name": "patch",
@@ -3114,7 +2893,7 @@
             "name": "join",
             "alias": "linux-linux-join-command-with-practical-examples-422751",
             "link": "https://labex.io/ja/tutorials/linux-linux-join-command-with-practical-examples-422751",
-            "description": "共通フィールドに基づいて2つのファイルの行を結合します。"
+            "description": "共通フィールドに基づいて 2 つのファイルの行を結合します。"
           }
         ]
       },
@@ -3161,13 +2940,13 @@
             "name": "vmstat",
             "alias": "linux-linux-vmstat-command-with-practical-examples-422998",
             "link": "https://labex.io/ja/tutorials/linux-linux-vmstat-command-with-practical-examples-422998",
-            "description": "プロセス、メモリ、ページング、CPU情報を含む仮想メモリ統計を報告します。"
+            "description": "プロセス、メモリ、ページング、CPU 情報を含む仮想メモリ統計を報告します。"
           },
           {
             "name": "iostat",
             "alias": "linux-linux-iostat-command-with-practical-examples-422739",
             "link": "https://labex.io/ja/tutorials/linux-linux-iostat-command-with-practical-examples-422739",
-            "description": "デバイスとパーティションのCPU統計と入出力統計を報告します。"
+            "description": "デバイスとパーティションの CPU 統計と入出力統計を報告します。"
           },
           {
             "name": "dmesg",
@@ -3250,7 +3029,7 @@
             "name": "chmod",
             "alias": "linux-linux-chmod-command-with-practical-examples-422598",
             "link": "https://labex.io/ja/tutorials/linux-linux-chmod-command-with-practical-examples-422598",
-            "description": "アクセス制御のためにシンボリックまたは8進数表記を使用してファイル権限を変更します。"
+            "description": "アクセス制御のためにシンボリックまたは 8 進数表記を使用してファイル権限を変更します。"
           },
           {
             "name": "chgrp",
@@ -3280,7 +3059,7 @@
             "name": "id",
             "alias": "linux-linux-id-command-with-practical-examples-422729",
             "link": "https://labex.io/ja/tutorials/linux-linux-id-command-with-practical-examples-422729",
-            "description": "ユーザーとグループID、および関連するグループメンバーシップを表示します。"
+            "description": "ユーザーとグループ ID、および関連するグループメンバーシップを表示します。"
           },
           {
             "name": "who",
@@ -3309,7 +3088,7 @@
             "name": "ping",
             "alias": "linux-linux-ping-command-with-practical-examples-422858",
             "link": "https://labex.io/ja/tutorials/linux-linux-ping-command-with-practical-examples-422858",
-            "description": "ホストにICMPエコーリクエストを送信してネットワーク接続をテストします。"
+            "description": "ホストに ICMP エコーリクエストを送信してネットワーク接続をテストします。"
           },
           {
             "name": "netstat",
@@ -3321,7 +3100,7 @@
             "name": "ifconfig",
             "alias": "linux-linux-ifconfig-command-with-practical-examples-422730",
             "link": "https://labex.io/ja/tutorials/linux-linux-ifconfig-command-with-practical-examples-422730",
-            "description": "ネットワークインターフェースパラメータとIPアドレスを設定および表示します。"
+            "description": "ネットワークインターフェースパラメータと IP アドレスを設定および表示します。"
           },
           {
             "name": "ssh",
@@ -3339,7 +3118,7 @@
             "name": "wget",
             "alias": "linux-linux-wget-command-with-practical-examples-423004",
             "link": "https://labex.io/ja/tutorials/linux-linux-wget-command-with-practical-examples-423004",
-            "description": "HTTP、HTTPS、またはFTPプロトコルを使用してインターネットからファイルをダウンロードします。"
+            "description": "HTTP、HTTPS、または FTP プロトコルを使用してインターネットからファイルをダウンロードします。"
           },
           {
             "name": "curl",
@@ -3357,25 +3136,25 @@
             "name": "telnet",
             "alias": "linux-linux-telnet-command-with-practical-examples-422954",
             "link": "https://labex.io/ja/tutorials/linux-linux-telnet-command-with-practical-examples-422954",
-            "description": "ネットワーク通信のためにTelnetプロトコルを使用してリモートホストに接続します。"
+            "description": "ネットワーク通信のために Telnet プロトコルを使用してリモートホストに接続します。"
           },
           {
             "name": "nslookup",
             "alias": "linux-linux-nslookup-command-with-practical-examples-422845",
             "link": "https://labex.io/ja/tutorials/linux-linux-nslookup-command-with-practical-examples-422845",
-            "description": "DNSサーバーにクエリを送信してドメイン名情報を検索します。"
+            "description": "DNS サーバーにクエリを送信してドメイン名情報を検索します。"
           },
           {
             "name": "dig",
             "alias": "linux-linux-dig-command-with-practical-examples-422636",
             "link": "https://labex.io/ja/tutorials/linux-linux-dig-command-with-practical-examples-422636",
-            "description": "DNSサーバーにクエリを送信して、詳細なドメイン名とDNSレコード情報を取得します。"
+            "description": "DNS サーバーにクエリを送信して、詳細なドメイン名と DNS レコード情報を取得します。"
           },
           {
             "name": "route",
             "alias": "linux-linux-route-command-with-practical-examples-422896",
             "link": "https://labex.io/ja/tutorials/linux-linux-route-command-with-practical-examples-422896",
-            "description": "ネットワークトラフィックルーティングのためにIPルーティングテーブルを表示または操作します。"
+            "description": "ネットワークトラフィックルーティングのために IP ルーティングテーブルを表示または操作します。"
           },
           {
             "name": "ip",
@@ -3399,7 +3178,7 @@
             "name": "arp",
             "alias": "linux-linux-arp-command-with-practical-examples-422554",
             "link": "https://labex.io/ja/tutorials/linux-linux-arp-command-with-practical-examples-422554",
-            "description": "IPからMACアドレスへのマッピングのARPキャッシュを表示または変更します。"
+            "description": "IP から MAC アドレスへのマッピングの ARP キャッシュを表示または変更します。"
           },
           {
             "name": "netcat",
@@ -3452,7 +3231,7 @@
             "name": "fsck",
             "alias": "linux-linux-fsck-command-with-practical-examples-422688",
             "link": "https://labex.io/ja/tutorials/linux-linux-fsck-command-with-practical-examples-422688",
-            "description": "エラーと不整合についてLinuxファイルシステムをチェックおよび修復します。"
+            "description": "エラーと不整合について Linux ファイルシステムをチェックおよび修復します。"
           },
           {
             "name": "dd",
@@ -3470,13 +3249,13 @@
             "name": "blkid",
             "alias": "linux-linux-blkid-command-with-practical-examples-422577",
             "link": "https://labex.io/ja/tutorials/linux-linux-blkid-command-with-practical-examples-422577",
-            "description": "ファイルシステムタイプとUUIDを含むブロックデバイス属性を表示します。"
+            "description": "ファイルシステムタイプと UUID を含むブロックデバイス属性を表示します。"
           },
           {
             "name": "mkswap",
             "alias": "linux-linux-mkswap-command-with-practical-examples-422813",
             "link": "https://labex.io/ja/tutorials/linux-linux-mkswap-command-with-practical-examples-422813",
-            "description": "デバイスまたはファイル上にLinuxスワップ領域を作成します。"
+            "description": "デバイスまたはファイル上に Linux スワップ領域を作成します。"
           },
           {
             "name": "swapon",
@@ -3505,49 +3284,49 @@
             "name": "gzip",
             "alias": "linux-linux-gzip-command-with-practical-examples-422714",
             "link": "https://labex.io/ja/tutorials/linux-linux-gzip-command-with-practical-examples-422714",
-            "description": "ファイルサイズを減らすためにgzip圧縮アルゴリズムを使用してファイルを圧縮します。"
+            "description": "ファイルサイズを減らすために gzip 圧縮アルゴリズムを使用してファイルを圧縮します。"
           },
           {
             "name": "gunzip",
             "alias": "linux-linux-gunzip-command-with-practical-examples-422712",
             "link": "https://labex.io/ja/tutorials/linux-linux-gunzip-command-with-practical-examples-422712",
-            "description": "gzipで圧縮されたファイルを解凍します。"
+            "description": "gzip で圧縮されたファイルを解凍します。"
           },
           {
             "name": "zip",
             "alias": "linux-linux-zip-command-with-practical-examples-423021",
             "link": "https://labex.io/ja/tutorials/linux-linux-zip-command-with-practical-examples-423021",
-            "description": "オプションの暗号化を備えたZIP形式の圧縮アーカイブファイルを作成します。"
+            "description": "オプションの暗号化を備えた ZIP 形式の圧縮アーカイブファイルを作成します。"
           },
           {
             "name": "unzip",
             "alias": "linux-linux-unzip-command-with-practical-examples-422981",
             "link": "https://labex.io/ja/tutorials/linux-linux-unzip-command-with-practical-examples-422981",
-            "description": "パスワード保護されたアーカイブを含むZIPアーカイブからファイルを抽出します。"
+            "description": "パスワード保護されたアーカイブを含む ZIP アーカイブからファイルを抽出します。"
           },
           {
             "name": "bzip2",
             "alias": "linux-linux-bzip2-command-with-practical-examples-422583",
             "link": "https://labex.io/ja/tutorials/linux-linux-bzip2-command-with-practical-examples-422583",
-            "description": "より良い圧縮比のためにbzip2圧縮アルゴリズムを使用してファイルを圧縮します。"
+            "description": "より良い圧縮比のために bzip2 圧縮アルゴリズムを使用してファイルを圧縮します。"
           },
           {
             "name": "bunzip2",
             "alias": "linux-linux-bunzip2-command-with-practical-examples-422578",
             "link": "https://labex.io/ja/tutorials/linux-linux-bunzip2-command-with-practical-examples-422578",
-            "description": "bzip2で圧縮されたファイルを解凍します。"
+            "description": "bzip2 で圧縮されたファイルを解凍します。"
           },
           {
             "name": "compress",
             "alias": "linux-linux-compress-command-with-practical-examples-422614",
             "link": "https://labex.io/ja/tutorials/linux-linux-compress-command-with-practical-examples-422614",
-            "description": "Lempel-Ziv圧縮アルゴリズムを使用してファイルを圧縮します。"
+            "description": "Lempel-Ziv 圧縮アルゴリズムを使用してファイルを圧縮します。"
           },
           {
             "name": "uncompress",
             "alias": "linux-linux-uncompress-command-with-practical-examples-422974",
             "link": "https://labex.io/ja/tutorials/linux-linux-uncompress-command-with-practical-examples-422974",
-            "description": "compressコマンドで圧縮されたファイルを解凍します。"
+            "description": "compress コマンドで圧縮されたファイルを解凍します。"
           },
           {
             "name": "cpio",
@@ -3588,7 +3367,7 @@
             "name": "renice",
             "alias": "linux-linux-renice-command-with-practical-examples-422885",
             "link": "https://labex.io/ja/tutorials/linux-linux-renice-command-with-practical-examples-422885",
-            "description": "CPUスケジューリングを調整するために実行中のプロセスの優先度を変更します。"
+            "description": "CPU スケジューリングを調整するために実行中のプロセスの優先度を変更します。"
           },
           {
             "name": "jobs",
@@ -3612,7 +3391,7 @@
             "name": "pgrep",
             "alias": "linux-linux-pgrep-command-with-practical-examples-422855",
             "link": "https://labex.io/ja/tutorials/linux-linux-pgrep-command-with-practical-examples-422855",
-            "description": "名前でプロセスを検索し、そのプロセスIDを表示します。"
+            "description": "名前でプロセスを検索し、そのプロセス ID を表示します。"
           },
           {
             "name": "nohup",
@@ -3647,19 +3426,19 @@
             "name": "crontab",
             "alias": "linux-linux-crontab-command-with-practical-examples-422619",
             "link": "https://labex.io/ja/tutorials/linux-linux-crontab-command-with-practical-examples-422619",
-            "description": "自動化のためにcronジョブ構文を使用して定期的なタスクをスケジュールします。"
+            "description": "自動化のために cron ジョブ構文を使用して定期的なタスクをスケジュールします。"
           },
           {
             "name": "systemctl",
             "alias": "linux-linux-systemctl-command-with-practical-examples-422947",
             "link": "https://labex.io/ja/tutorials/linux-linux-systemctl-command-with-practical-examples-422947",
-            "description": "systemdサービスとシステム状態を制御および管理します。"
+            "description": "systemd サービスとシステム状態を制御および管理します。"
           },
           {
             "name": "service",
             "alias": "linux-linux-service-command-with-practical-examples-422908",
             "link": "https://labex.io/ja/tutorials/linux-linux-service-command-with-practical-examples-422908",
-            "description": "従来のinitシステムインターフェースを使用してシステムサービスを管理します。"
+            "description": "従来の init システムインターフェースを使用してシステムサービスを管理します。"
           },
           {
             "name": "alias",
@@ -3706,55 +3485,55 @@
             "name": "rpm",
             "alias": "linux-linux-rpm-command-with-practical-examples-422897",
             "link": "https://labex.io/ja/tutorials/linux-linux-rpm-command-with-practical-examples-422897",
-            "description": "RPMパッケージのインストール、クエリ、管理のためのパッケージマネージャー。"
+            "description": "RPM パッケージのインストール、クエリ、管理のためのパッケージマネージャー。"
           },
           {
             "name": "apt-get",
             "alias": "linux-linux-apt-get-command-with-practical-examples-422550",
             "link": "https://labex.io/ja/tutorials/linux-linux-apt-get-command-with-practical-examples-422550",
-            "description": "Debianベースのシステムでパッケージを管理するためのコマンドラインツール。"
+            "description": "Debian ベースのシステムでパッケージを管理するためのコマンドラインツール。"
           },
           {
             "name": "dpkg",
             "alias": "linux-linux-dpkg-command-with-practical-examples-422650",
             "link": "https://labex.io/ja/tutorials/linux-linux-dpkg-command-with-practical-examples-422650",
-            "description": "Debianベースのシステムでパッケージをインストールおよび管理するための低レベルパッケージマネージャー。"
+            "description": "Debian ベースのシステムでパッケージをインストールおよび管理するための低レベルパッケージマネージャー。"
           },
           {
             "name": "yum",
             "alias": "linux-linux-yum-command-with-practical-examples-423016",
             "link": "https://labex.io/ja/tutorials/linux-linux-yum-command-with-practical-examples-423016",
-            "description": "Red Hatベースのシステムでソフトウェアをインストール、更新、管理するためのパッケージマネージャー。"
+            "description": "Red Hat ベースのシステムでソフトウェアをインストール、更新、管理するためのパッケージマネージャー。"
           },
           {
             "name": "apt",
             "alias": "linux-linux-apt-command-with-practical-examples-422549",
             "link": "https://labex.io/ja/tutorials/linux-linux-apt-command-with-practical-examples-422549",
-            "description": "改善された依存関係処理を備えたDebianベースのシステム用の高レベルパッケージマネージャー。"
+            "description": "改善された依存関係処理を備えた Debian ベースのシステム用の高レベルパッケージマネージャー。"
           },
           {
             "name": "aptitude",
             "alias": "linux-linux-aptitude-command-with-practical-examples-422551",
             "link": "https://labex.io/ja/tutorials/linux-linux-aptitude-command-with-practical-examples-422551",
-            "description": "Debianベースのシステムでパッケージ管理のためのテキストベースのインターフェース。"
+            "description": "Debian ベースのシステムでパッケージ管理のためのテキストベースのインターフェース。"
           },
           {
             "name": "pacman",
             "alias": "linux-linux-pacman-command-with-practical-examples-422849",
             "link": "https://labex.io/ja/tutorials/linux-linux-pacman-command-with-practical-examples-422849",
-            "description": "Arch Linuxでソフトウェアパッケージをインストール、更新、管理するためのパッケージマネージャー。"
+            "description": "Arch Linux でソフトウェアパッケージをインストール、更新、管理するためのパッケージマネージャー。"
           },
           {
             "name": "dnf",
             "alias": "linux-linux-dnf-command-with-practical-examples-422646",
             "link": "https://labex.io/ja/tutorials/linux-linux-dnf-command-with-practical-examples-422646",
-            "description": "FedoraおよびRHEL 8+システムでソフトウェアパッケージを管理するためのパッケージマネージャー。"
+            "description": "Fedora および RHEL 8+ システムでソフトウェアパッケージを管理するためのパッケージマネージャー。"
           },
           {
             "name": "snap",
             "alias": "linux-linux-snap-command-with-practical-examples-422925",
             "link": "https://labex.io/ja/tutorials/linux-linux-snap-command-with-practical-examples-422925",
-            "description": "Linuxディストリビューション全体でsnapパッケージをインストールおよび管理するためのユニバーサルパッケージマネージャー。"
+            "description": "Linux ディストリビューション全体で snap パッケージをインストールおよび管理するためのユニバーサルパッケージマネージャー。"
           }
         ]
       },
@@ -3765,31 +3544,31 @@
             "name": "bash",
             "alias": "linux-linux-bash-command-with-practical-examples-422571",
             "link": "https://labex.io/ja/tutorials/linux-linux-bash-command-with-practical-examples-422571",
-            "description": "シェルスクリプトと対話型コマンド処理を実行するためのBourne Again Shellインタープリター。"
+            "description": "シェルスクリプトと対話型コマンド処理を実行するための Bourne Again Shell インタープリター。"
           },
           {
             "name": "sh",
             "alias": "linux-linux-sh-command-with-practical-examples-422915",
             "link": "https://labex.io/ja/tutorials/linux-linux-sh-command-with-practical-examples-422915",
-            "description": "シェルスクリプトとシステムコマンドを実行するためのBourneシェルインタープリター。"
+            "description": "シェルスクリプトとシステムコマンドを実行するための Bourne シェルインタープリター。"
           },
           {
             "name": "python",
             "alias": "linux-linux-python-command-with-practical-examples-422872",
             "link": "https://labex.io/ja/tutorials/linux-linux-python-command-with-practical-examples-422872",
-            "description": "Pythonスクリプトと対話型プログラミングを実行するためのPythonインタープリター。"
+            "description": "Python スクリプトと対話型プログラミングを実行するための Python インタープリター。"
           },
           {
             "name": "gcc",
             "alias": "linux-linux-gcc-command-with-practical-examples-422697",
             "link": "https://labex.io/ja/tutorials/linux-linux-gcc-command-with-practical-examples-422697",
-            "description": "C、C++、その他のプログラミング言語をコンパイルするためのGNUコンパイラコレクション。"
+            "description": "C、C++、その他のプログラミング言語をコンパイルするための GNU コンパイラコレクション。"
           },
           {
             "name": "make",
             "alias": "linux-linux-make-command-with-practical-examples-422786",
             "link": "https://labex.io/ja/tutorials/linux-linux-make-command-with-practical-examples-422786",
-            "description": "Makefileを使用してソースコードからプログラムをコンパイルするビルド自動化ツール。"
+            "description": "Makefile を使用してソースコードからプログラムをコンパイルするビルド自動化ツール。"
           },
           {
             "name": "git",
@@ -3812,13 +3591,13 @@
             "name": "info",
             "alias": "linux-linux-info-command-with-practical-examples-422736",
             "link": "https://labex.io/ja/tutorials/linux-linux-info-command-with-practical-examples-422736",
-            "description": "GNUプログラムとユーティリティのInfo形式のドキュメントを表示します。"
+            "description": "GNU プログラムとユーティリティの Info 形式のドキュメントを表示します。"
           },
           {
             "name": "whatis",
             "alias": "linux-linux-whatis-command-with-practical-examples-423005",
             "link": "https://labex.io/ja/tutorials/linux-linux-whatis-command-with-practical-examples-423005",
-            "description": "マニュアルページからコマンドの1行説明を表示します。"
+            "description": "マニュアルページからコマンドの 1 行説明を表示します。"
           },
           {
             "name": "apropos",
@@ -4230,7 +4009,7 @@
             "name": "chmod",
             "alias": "linux-linux-chmod-command-with-practical-examples-422598",
             "link": "https://labex.io/ko/tutorials/linux-linux-chmod-command-with-practical-examples-422598",
-            "description": "액세스 제어를 위해 기호 또는 8진수 표기법을 사용하여 파일 권한을 변경합니다."
+            "description": "액세스 제어를 위해 기호 또는 8 진수 표기법을 사용하여 파일 권한을 변경합니다."
           },
           {
             "name": "chgrp",
@@ -4260,7 +4039,7 @@
             "name": "id",
             "alias": "linux-linux-id-command-with-practical-examples-422729",
             "link": "https://labex.io/ko/tutorials/linux-linux-id-command-with-practical-examples-422729",
-            "description": "사용자 및 그룹 ID와 관련 그룹 멤버십을 표시합니다."
+            "description": "사용자 및 그룹 ID 와 관련 그룹 멤버십을 표시합니다."
           },
           {
             "name": "who",
@@ -4379,7 +4158,7 @@
             "name": "arp",
             "alias": "linux-linux-arp-command-with-practical-examples-422554",
             "link": "https://labex.io/ko/tutorials/linux-linux-arp-command-with-practical-examples-422554",
-            "description": "IP에서 MAC 주소 매핑을 위한 ARP 캐시를 표시하거나 수정합니다."
+            "description": "IP 에서 MAC 주소 매핑을 위한 ARP 캐시를 표시하거나 수정합니다."
           },
           {
             "name": "netcat",
@@ -4450,7 +4229,7 @@
             "name": "blkid",
             "alias": "linux-linux-blkid-command-with-practical-examples-422577",
             "link": "https://labex.io/ko/tutorials/linux-linux-blkid-command-with-practical-examples-422577",
-            "description": "파일 시스템 유형 및 UUID를 포함한 블록 디바이스 속성을 표시합니다."
+            "description": "파일 시스템 유형 및 UUID 를 포함한 블록 디바이스 속성을 표시합니다."
           },
           {
             "name": "mkswap",
@@ -4491,7 +4270,7 @@
             "name": "gunzip",
             "alias": "linux-linux-gunzip-command-with-practical-examples-422712",
             "link": "https://labex.io/ko/tutorials/linux-linux-gunzip-command-with-practical-examples-422712",
-            "description": "gzip으로 압축된 파일을 압축 해제합니다."
+            "description": "gzip 으로 압축된 파일을 압축 해제합니다."
           },
           {
             "name": "zip",
@@ -4515,7 +4294,7 @@
             "name": "bunzip2",
             "alias": "linux-linux-bunzip2-command-with-practical-examples-422578",
             "link": "https://labex.io/ko/tutorials/linux-linux-bunzip2-command-with-practical-examples-422578",
-            "description": "bzip2로 압축된 파일을 압축 해제합니다."
+            "description": "bzip2 로 압축된 파일을 압축 해제합니다."
           },
           {
             "name": "compress",
@@ -4592,7 +4371,7 @@
             "name": "pgrep",
             "alias": "linux-linux-pgrep-command-with-practical-examples-422855",
             "link": "https://labex.io/ko/tutorials/linux-linux-pgrep-command-with-practical-examples-422855",
-            "description": "이름으로 프로세스를 검색하고 프로세스 ID를 표시합니다."
+            "description": "이름으로 프로세스를 검색하고 프로세스 ID 를 표시합니다."
           },
           {
             "name": "nohup",
@@ -4722,7 +4501,7 @@
             "name": "pacman",
             "alias": "linux-linux-pacman-command-with-practical-examples-422849",
             "link": "https://labex.io/ko/tutorials/linux-linux-pacman-command-with-practical-examples-422849",
-            "description": "Arch Linux에서 소프트웨어 패키지를 설치, 업데이트 및 관리하기 위한 패키지 관리자."
+            "description": "Arch Linux 에서 소프트웨어 패키지를 설치, 업데이트 및 관리하기 위한 패키지 관리자."
           },
           {
             "name": "dnf",
@@ -4769,7 +4548,7 @@
             "name": "make",
             "alias": "linux-linux-make-command-with-practical-examples-422786",
             "link": "https://labex.io/ko/tutorials/linux-linux-make-command-with-practical-examples-422786",
-            "description": "Makefile을 사용하여 소스 코드에서 프로그램을 컴파일하는 빌드 자동화 도구."
+            "description": "Makefile 을 사용하여 소스 코드에서 프로그램을 컴파일하는 빌드 자동화 도구."
           },
           {
             "name": "git",
