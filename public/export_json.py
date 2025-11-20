@@ -23,6 +23,153 @@ LANG_MAP = {
 }
 
 
+CATEGORY_TRANSLATIONS = {
+    "Basic File and Directory Operations": {
+        "en": "Basic File and Directory Operations",
+        "zh": "基本文件和目录操作",
+        "ja": "基本的なファイルとディレクトリ操作",
+        "ko": "기본 파일 및 디렉토리 작업",
+        "ru": "Основные операции с файлами и каталогами",
+        "es": "Operaciones básicas de archivos y directorios",
+        "fr": "Opérations de base sur les fichiers et répertoires",
+        "pt": "Operações básicas de arquivos e diretórios",
+        "de": "Grundlegende Datei- und Verzeichnisoperationen",
+    },
+    "Text Processing and Editing": {
+        "en": "Text Processing and Editing",
+        "zh": "文本处理和编辑",
+        "ja": "テキスト処理と編集",
+        "ko": "텍스트 처리 및 편집",
+        "ru": "Обработка и редактирование текста",
+        "es": "Procesamiento y edición de texto",
+        "fr": "Traitement et édition de texte",
+        "pt": "Processamento e edição de texto",
+        "de": "Textverarbeitung und -bearbeitung",
+    },
+    "System Monitoring and Management": {
+        "en": "System Monitoring and Management",
+        "zh": "系统监控和管理",
+        "ja": "システム監視と管理",
+        "ko": "시스템 모니터링 및 관리",
+        "ru": "Мониторинг и управление системой",
+        "es": "Monitoreo y gestión del sistema",
+        "fr": "Surveillance et gestion du système",
+        "pt": "Monitoramento e gerenciamento do sistema",
+        "de": "Systemüberwachung und -verwaltung",
+    },
+    "User and Permission Management": {
+        "en": "User and Permission Management",
+        "zh": "用户和权限管理",
+        "ja": "ユーザーと権限管理",
+        "ko": "사용자 및 권한 관리",
+        "ru": "Управление пользователями и правами доступа",
+        "es": "Gestión de usuarios y permisos",
+        "fr": "Gestion des utilisateurs et des permissions",
+        "pt": "Gerenciamento de usuários e permissões",
+        "de": "Benutzer- und Berechtigungsverwaltung",
+    },
+    "Networking and Communication": {
+        "en": "Networking and Communication",
+        "zh": "网络和通信",
+        "ja": "ネットワーキングと通信",
+        "ko": "네트워킹 및 통신",
+        "ru": "Сеть и коммуникации",
+        "es": "Redes y comunicaciones",
+        "fr": "Réseau et communication",
+        "pt": "Rede e comunicação",
+        "de": "Netzwerk und Kommunikation",
+    },
+    "Disk and File System Utilities": {
+        "en": "Disk and File System Utilities",
+        "zh": "磁盘和文件系统工具",
+        "ja": "ディスクとファイルシステムユーティリティ",
+        "ko": "디스크 및 파일 시스템 유틸리티",
+        "ru": "Утилиты для дисков и файловых систем",
+        "es": "Utilidades de disco y sistema de archivos",
+        "fr": "Utilitaires de disque et de système de fichiers",
+        "pt": "Utilitários de disco e sistema de arquivos",
+        "de": "Festplatten- und Dateisystem-Utilities",
+    },
+    "Compression and Archiving": {
+        "en": "Compression and Archiving",
+        "zh": "压缩和归档",
+        "ja": "圧縮とアーカイブ",
+        "ko": "압축 및 아카이빙",
+        "ru": "Сжатие и архивирование",
+        "es": "Compresión y archivado",
+        "fr": "Compression et archivage",
+        "pt": "Compactação e arquivamento",
+        "de": "Komprimierung und Archivierung",
+    },
+    "Process Management": {
+        "en": "Process Management",
+        "zh": "进程管理",
+        "ja": "プロセス管理",
+        "ko": "프로세스 관리",
+        "ru": "Управление процессами",
+        "es": "Gestión de procesos",
+        "fr": "Gestion des processus",
+        "pt": "Gerenciamento de processos",
+        "de": "Prozessverwaltung",
+    },
+    "System Configuration and Settings": {
+        "en": "System Configuration and Settings",
+        "zh": "系统配置和设置",
+        "ja": "システム設定と構成",
+        "ko": "시스템 구성 및 설정",
+        "ru": "Конфигурация и настройки системы",
+        "es": "Configuración y ajustes del sistema",
+        "fr": "Configuration et paramètres du système",
+        "pt": "Configuração e configurações do sistema",
+        "de": "Systemkonfiguration und -einstellungen",
+    },
+    "Package Management": {
+        "en": "Package Management",
+        "zh": "软件包管理",
+        "ja": "パッケージ管理",
+        "ko": "패키지 관리",
+        "ru": "Управление пакетами",
+        "es": "Gestión de paquetes",
+        "fr": "Gestion des paquets",
+        "pt": "Gerenciamento de pacotes",
+        "de": "Paketverwaltung",
+    },
+    "Scripting and Programming": {
+        "en": "Scripting and Programming",
+        "zh": "脚本和编程",
+        "ja": "スクリプトとプログラミング",
+        "ko": "스크립팅 및 프로그래밍",
+        "ru": "Скрипты и программирование",
+        "es": "Scripting y programación",
+        "fr": "Scripting et programmation",
+        "pt": "Scripting e programação",
+        "de": "Skripterstellung und Programmierung",
+    },
+    "Backup and Compression": {
+        "en": "Backup and Compression",
+        "zh": "备份和压缩",
+        "ja": "バックアップと圧縮",
+        "ko": "백업 및 압축",
+        "ru": "Резервное копирование и сжатие",
+        "es": "Respaldo y compresión",
+        "fr": "Sauvegarde et compression",
+        "pt": "Backup e compactação",
+        "de": "Sicherung und Komprimierung",
+    },
+    "Miscellaneous Utilities": {
+        "en": "Miscellaneous Utilities",
+        "zh": "杂项工具",
+        "ja": "その他のユーティリティ",
+        "ko": "기타 유틸리티",
+        "ru": "Различные утилиты",
+        "es": "Utilidades varias",
+        "fr": "Utilitaires divers",
+        "pt": "Utilitários diversos",
+        "de": "Verschiedene Utilities",
+    },
+}
+
+
 TRANSLATIONS = {
     "en": {
         "title": "Linux Commands Cheat Sheet PDF - {year} | LabEx",
@@ -267,25 +414,27 @@ def generate_json(commands_by_lang, all_langs=None, year=None, output_file="linu
     commands_data = {}
     for lang in all_langs:
         commands = commands_by_lang.get(lang, [])
-        # 使用 OrderedDict 保持分类的顺序
+        # 使用 OrderedDict 保持分类的顺序，使用英文 category 作为 key
         categories = OrderedDict()
         for cmd in commands:
-            category = cmd.get("category", "Uncategorized")
-            if category not in categories:
-                categories[category] = []
+            category_en = cmd.get("category", "Uncategorized")
+            if category_en not in categories:
+                categories[category_en] = []
             # 按照 commands 列表的顺序添加命令，保持原始顺序
-            categories[category].append({
+            categories[category_en].append({
                 "name": cmd.get("name", ""),
                 "alias": cmd.get("alias", ""),
                 "link": cmd.get("link", ""),
                 "description": cmd.get("description", ""),
             })
         
-        # 转换为列表格式，保持原始顺序（不排序）
+        # 转换为列表格式，保持原始顺序（不排序），使用翻译后的 category 名称
         commands_list = []
-        for category, cmd_list in categories.items():
+        for category_en, cmd_list in categories.items():
+            # 将英文 category 翻译成对应语言
+            category_translated = CATEGORY_TRANSLATIONS.get(category_en, {}).get(lang, category_en)
             commands_list.append({
-                "category": category,
+                "category": category_translated,
                 "commands": cmd_list  # 保持原始顺序，不排序
             })
         

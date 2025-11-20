@@ -16,12 +16,12 @@
   --color-labex-primary-hover: var(--labex-primary-hover);
   --color-labex-primary-light: var(--labex-primary-light);
   --color-labex-primary-bg: var(--labex-primary-bg);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-jetbrains-mono);
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-inter), -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
 }
