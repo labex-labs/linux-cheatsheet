@@ -83,9 +83,9 @@ export function Header({
             </a>
           </div>
           <div className="flex justify-center mb-2">
-            <h1 className="text-base font-semibold text-gray-900 tracking-tight text-center">
+            <div className="text-base font-semibold text-gray-900 tracking-tight text-center">
               {title}
-            </h1>
+            </div>
           </div>
           <div className="flex justify-center mb-2">
             <p className="text-xs text-gray-600 leading-relaxed text-center">

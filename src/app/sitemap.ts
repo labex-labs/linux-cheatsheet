@@ -4,13 +4,13 @@ import { getAllLanguages, getBaseUrl } from '@/lib/data';
 export default function sitemap(): MetadataRoute.Sitemap {
   const languages = getAllLanguages();
   const baseUrl = getBaseUrl();
-  const lastmod = new Date().toISOString().split('T')[0];
+  const lastmod = new Date();
 
   const urls: MetadataRoute.Sitemap = [
     {
       url: baseUrl,
       lastModified: lastmod,
-      changeFrequency: 'daily',
+      changeFrequency: 'weekly',
       priority: 1.0,
       alternates: {
         languages: Object.fromEntries(
@@ -28,8 +28,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
       urls.push({
         url: `${baseUrl}/${lang}`,
         lastModified: lastmod,
-        changeFrequency: 'daily',
-        priority: 1.0,
+        changeFrequency: 'weekly',
+        priority: 0.9,
         alternates: {
           languages: Object.fromEntries(
             languages.map((l) => [
