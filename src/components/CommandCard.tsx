@@ -6,37 +6,41 @@ interface CommandCardProps {
 
 export function CommandCard({ command }: CommandCardProps) {
   return (
-    <a
-      href={command.link}
-      target="_blank"
-      rel="noopener noreferrer"
-      className="block border border-gray-200 rounded-lg p-4 hover:shadow-lg transition-all bg-white hover:border-[#2e7eee] cursor-pointer group"
-    >
-      <div className="flex items-start justify-between gap-4">
-        <div className="flex-1">
-          <h3 className="text-lg font-semibold text-gray-900 mb-2 font-mono group-hover:text-[#2e7eee] transition-colors tracking-tight">
-            {command.name}
-          </h3>
-          <p className="text-sm text-gray-600 leading-relaxed tracking-normal">
-            {command.description}
-          </p>
+    <article className="border border-gray-200 rounded-lg p-4 hover:shadow-lg transition-all bg-white hover:border-[#2e7eee] group">
+      <a
+        href={command.link}
+        target="_blank"
+        rel="noopener noreferrer"
+        className="block"
+        aria-label={`${command.name} - ${command.description}`}
+      >
+        <div className="flex items-start justify-between gap-4">
+          <div className="flex-1">
+            <h3 className="text-lg font-semibold text-gray-900 mb-2 font-mono group-hover:text-[#2e7eee] transition-colors tracking-tight">
+              {command.name}
+            </h3>
+            <p className="text-sm text-gray-600 leading-relaxed tracking-normal">
+              {command.description}
+            </p>
+          </div>
+          <div className="flex-shrink-0 text-[#2e7eee] group-hover:text-[#1e6ede] transition-colors">
+            <svg
+              className="w-5 h-5"
+              fill="none"
+              stroke="currentColor"
+              viewBox="0 0 24 24"
+              aria-hidden="true"
+            >
+              <path
+                strokeLinecap="round"
+                strokeLinejoin="round"
+                strokeWidth={2}
+                d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
+              />
+            </svg>
+          </div>
         </div>
-        <div className="flex-shrink-0 text-[#2e7eee] group-hover:text-[#1e6ede] transition-colors">
-          <svg
-            className="w-5 h-5"
-            fill="none"
-            stroke="currentColor"
-            viewBox="0 0 24 24"
-          >
-            <path
-              strokeLinecap="round"
-              strokeLinejoin="round"
-              strokeWidth={2}
-              d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14"
-            />
-          </svg>
-        </div>
-      </div>
-    </a>
+      </a>
+    </article>
   );
 }
