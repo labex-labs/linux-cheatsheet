@@ -5,7 +5,7 @@
     "total_commands": 153,
     "languages": ["en", "zh", "ja", "ko", "ru", "es", "fr", "pt", "de"],
     "base_url": "https://linux-commands.labex.io",
-    "pdf_url": "https://cdn.jsdelivr.net/gh/labex-labs/files/pdf/linux-commands-cheatsheet.pdf",
+    "pdf_url": "https://labex.io/cheatsheets/pdf/linux-cheatsheet.pdf",
     "version": "1.0"
   },
   "translations": {

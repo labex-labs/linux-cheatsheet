@@ -448,7 +448,7 @@ def generate_json(commands_by_lang, all_langs=None, year=None, output_file="linu
             "total_commands": total_commands,
             "languages": all_langs,
             "base_url": "https://linux-commands.labex.io",
-            "pdf_url": "https://cdn.jsdelivr.net/gh/labex-labs/files/pdf/linux-commands-cheatsheet.pdf",
+            "pdf_url": "https://labex.io/cheatsheets/pdf/linux-cheatsheet.pdf",
             "version": "1.0"
         },
         "translations": formatted_translations,
