@@ -11,7 +11,6 @@ export function CommandCard({ command, exampleText }: CommandCardProps) {
       <a
         href={command.link}
         target="_blank"
-        rel="noopener noreferrer"
         className="block"
         aria-label={`${command.name} - ${command.description}`}
       >
