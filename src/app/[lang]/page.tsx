@@ -84,6 +84,7 @@ export default async function HomePage({ params }: PageProps) {
           title={translations.h1}
           subtitle={translations.h1_sub}
           downloadPdfText={translations.download_pdf}
+          moreCheatsheetsText={translations.more_cheatsheets}
           pdfUrl={pdfUrl}
           currentLang={lang}
           languages={languages}

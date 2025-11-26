@@ -28,6 +28,7 @@ export interface Translations {
     h1_sub: string;
     download_pdf: string;
     add_to_bookmarks: string;
+    more_cheatsheets: string;
     copyright: string;
     readme_command: string;
     readme_description: string;

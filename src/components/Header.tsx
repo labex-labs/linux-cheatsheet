@@ -5,6 +5,7 @@ interface HeaderProps {
   title: string;
   subtitle: string;
   downloadPdfText: string;
+  moreCheatsheetsText: string;
   pdfUrl: string;
   currentLang: string;
   languages: string[];
@@ -14,6 +15,7 @@ export function Header({
   title,
   subtitle,
   downloadPdfText,
+  moreCheatsheetsText,
   pdfUrl,
   currentLang,
   languages,
@@ -53,7 +55,7 @@ export function Header({
               target="_blank"
               className="px-3 sm:px-4 py-1.5 sm:py-2 text-gray-700 hover:text-gray-900 rounded-lg hover:bg-gray-100 transition-all text-xs sm:text-sm font-medium whitespace-nowrap"
             >
-              More Cheatsheets
+              {moreCheatsheetsText}
             </a>
             <a
               href={pdfUrl}
@@ -102,7 +104,7 @@ export function Header({
               target="_blank"
               className="px-3 py-1.5 text-gray-700 hover:text-gray-900 rounded-lg hover:bg-gray-100 transition-all text-xs font-medium whitespace-nowrap"
             >
-              More Cheatsheets
+              {moreCheatsheetsText}
             </a>
             <a
               href={pdfUrl}
