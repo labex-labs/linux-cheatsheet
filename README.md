@@ -1,63 +1,64 @@
-# Next.js Framework Starter
+# Linux Cheatsheet (Linux 命令速查表)
 
-[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/cloudflare/templates/tree/main/next-starter-template)
+这是一个基于 [Next.js](https://nextjs.org/) 构建的多语言 Linux 命令速查表项目。本项目通过 [OpenNext](https://opennext.js.org/) 适配器（`@opennextjs/cloudflare`）将其部署在 [Cloudflare Workers](https://workers.cloudflare.com/) 上，实现了高性能的边缘计算渲染。
 
-<!-- dash-content-start -->
+## ✨ 特性
 
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app). It's deployed on Cloudflare Workers as a [static website](https://developers.cloudflare.com/workers/static-assets/).
+- **多语言支持 (i18n)**：支持多语言界面和命令描述，非英文语言自动复用英文的命令示例。
+- **现代化 UI**：使用 [Tailwind CSS v4](https://tailwindcss.com/) 构建响应式界面，适配桌面端和移动端。
+- **SEO 优化**：内置完善的 Structured Data（结构化数据）、OpenGraph 以及 Twitter Cards，针对搜索引擎友好。
+- **Cloudflare 原生部署**：使用 OpenNext 将 Next.js App Router 转换为可在 Cloudflare Workers 上运行的应用。
+- **PDF 导出支持**：内置指向 Linux 命令速查表 PDF 的下载功能。
 
-This template uses [OpenNext](https://opennext.js.org/) via the [OpenNext Cloudflare adapter](https://opennext.js.org/cloudflare), which works by taking the Next.js build output and transforming it, so that it can run in Cloudflare Workers.
+## 🛠 技术栈
 
-<!-- dash-content-end -->
+- 框架：Next.js 15 (App Router)
+- 语言：TypeScript
+- 样式：Tailwind CSS 4
+- 部署环境：Cloudflare Workers + OpenNext
+- 运行环境：Node.js
 
-Outside of this repo, you can start a new project with this template using [C3](https://developers.cloudflare.com/pages/get-started/c3/) (the `create-cloudflare` CLI):
+## 🚀 本地开发
 
-```bash
-npm create cloudflare@latest -- --template=cloudflare/templates/next-starter-template
-```
-
-A live public deployment of this template is available at [https://next-starter-template.templates.workers.dev](https://next-starter-template.templates.workers.dev)
-
-## Getting Started
-
-First, run:
+首先，克隆仓库并安装依赖项：
 
 ```bash
 npm install
-# or
+# 或者
 yarn install
-# or
+# 或者
 pnpm install
-# or
+# 或者
 bun install
 ```
 
-Then run the development server (using the package manager of your choice):
+启动本地开发服务器：
 
 ```bash
 npm run dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+在浏览器中打开 [http://localhost:3000](http://localhost:3000) 查看结果。
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+主要数据配置保存在 `public/linux-commands-data.json` 中，你可以通过修改该文件来更新命令列表或添加新的语言。页面的主要入口位于 `src/app/page.tsx` 与 `src/app/[lang]/page.tsx`。
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+## 📦 部署到 Cloudflare
 
-## Deploying To Production
+本项目默认配置为部署到 Cloudflare Workers。以下是可用的构建与部署命令：
 
-| Command                           | Action                                       |
-| :-------------------------------- | :------------------------------------------- |
-| `npm run build`                   | Build your production site                   |
-| `npm run preview`                 | Preview your build locally, before deploying |
-| `npm run build && npm run deploy` | Deploy your production site to Cloudflare    |
-| `npm wrangler tail`               | View real-time logs for all Workers          |
+| 命令 | 描述 |
+| :--- | :--- |
+| `npm run build` | 构建标准的 Next.js 生产版本 |
+| `npm run preview` | 使用 OpenNext 构建并在本地预览 Cloudflare Workers 版本 |
+| `npm run deploy` | 使用 OpenNext 构建并将你的网站部署到 Cloudflare |
+| `npm run cf-typegen` | 生成 Cloudflare 环境的 TypeScript 类型定义 |
 
-## Learn More
+你也可以点击下方的按钮快速部署该模板（需要配置对应的 Cloudflare 环境变量）：
 
-To learn more about Next.js, take a look at the following resources:
+[![Deploy to Cloudflare](https://deploy.workers.cloudflare.com/button)](https://deploy.workers.cloudflare.com/?url=https://github.com/cloudflare/templates/tree/main/next-starter-template)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## 📖 了解更多
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
+- [Next.js 文档](https://nextjs.org/docs) - 了解 Next.js 功能和 API。
+- [OpenNext Cloudflare](https://opennext.js.org/cloudflare) - 了解如何将 Next.js 部署到 Cloudflare。
+- [Cloudflare Workers](https://developers.cloudflare.com/workers/) - Cloudflare Workers 官方文档。
