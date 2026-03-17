@@ -4,9 +4,9 @@
 
 ## ✨ 特性
 
-- **多语言支持 (i18n)**：支持多语言界面和命令描述，非英文语言自动复用英文的命令示例。
+- **多语言支持 (i18n)**：支持多语言界面和命令描述。非英文语言会优先使用本地化描述，并从精选数据中补充命令示例。
 - **现代化 UI**：使用 [Tailwind CSS v4](https://tailwindcss.com/) 构建响应式界面，适配桌面端和移动端。
-- **SEO 优化**：内置完善的 Structured Data（结构化数据）、OpenGraph 以及 Twitter Cards，针对搜索引擎友好。
+- **SEO 优化**：内置 `WebSite + CollectionPage + ItemList` 结构化数据、OpenGraph 以及 Twitter Cards，针对搜索引擎友好。
 - **Cloudflare 原生部署**：使用 OpenNext 将 Next.js App Router 转换为可在 Cloudflare Workers 上运行的应用。
 - **PDF 导出支持**：内置指向 Linux 命令速查表 PDF 的下载功能。
 
@@ -41,6 +41,27 @@ npm run dev
 在浏览器中打开 [http://localhost:3000](http://localhost:3000) 查看结果。
 
 主要数据配置保存在 `public/linux-commands-data.json` 中，你可以通过修改该文件来更新命令列表或添加新的语言。页面的主要入口位于 `src/app/page.tsx` 与 `src/app/[lang]/page.tsx`。
+
+## 🗂 数据说明
+
+- `public/linux-commands-data.json`：全量命令数据源，包含所有语言版本的命令、分类、文案和站点元信息。
+- `public/linux-commands-data-with-example.json`：精选命令数据源，主要用于补充多语言命令描述和示例。
+- `src/lib/data.ts`：数据聚合层。页面文案直接来自 `public/linux-commands-data.json`，并从精选数据中补充命令示例。
+
+当前 `public/linux-commands-data.json` 已补齐各语言命令描述，页面不再依赖运行时描述兜底，从而避免 `/ja`、`/fr` 等语言页面出现英文正文导致 `hreflang` 语言不匹配。
+
+## 🔍 SEO 与多语言策略
+
+- 结构化数据由 `src/components/StructuredData.tsx` 生成，当前输出 `WebSite` 与 `CollectionPage`，并附带命令 `ItemList`。
+- 之所以不使用 `WebApplication`，是为了避免搜索引擎将页面按软件应用处理，从而触发 `aggregateRating` / `review` 等与本项目不匹配的校验要求。
+- 多语言页面的 `<html lang>`、`canonical` 和 `alternates.languages` 由 App Router 元数据与前端语言设置共同维护。
+- 如果新增语言或调整语言代码，请同步检查 `src/components/HtmlLangSetter.tsx`、`src/components/LanguageSelector.tsx` 以及数据文件中的 `meta.languages`。
+
+## ✅ 维护建议
+
+- 更新非英文命令描述时，优先保证页面正文、分类标题、按钮文案与该语言一致，避免夹杂英文整句。
+- 如果新增语言或扩充命令数据，优先直接补齐 `public/linux-commands-data.json` 中的正式翻译，而不是在渲染层做临时兜底。
+- 提交前建议至少执行一次 `npm run build`，确认类型、静态生成和元数据输出均正常。
 
 ## 📦 部署到 Cloudflare
 
