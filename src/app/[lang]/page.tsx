@@ -1,6 +1,7 @@
 import { getCommandsByLang, getTranslationsByLang, getAllLanguages, getBaseUrl, getPdfUrl } from '@/lib/data';
 import { CategorySection } from '@/components/CategorySection';
 import { Header } from '@/components/Header';
+import { PracticeCta } from '@/components/PracticeCta';
 import { StructuredData } from '@/components/StructuredData';
 import { Metadata } from 'next';
 import { notFound } from 'next/navigation';
@@ -89,8 +90,9 @@ export default async function HomePage({ params }: PageProps) {
           currentLang={lang}
           languages={languages}
         />
+        <PracticeCta lang={lang} />
 
-      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10 sm:py-12">
+      <main className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-10">
         {categories.map((category, index) => (
           <CategorySection key={index} category={category} exampleText={translations.example} />
         ))}

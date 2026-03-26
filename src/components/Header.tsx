@@ -28,6 +28,7 @@ export function Header({
           <a
             href="https://labex.io"
             target="_blank"
+            rel="noreferrer"
             className="flex-shrink-0 hover:opacity-80 transition-opacity"
             aria-label="LabEx"
           >
@@ -53,6 +54,7 @@ export function Header({
             <a
               href="https://labex.io/cheatsheets"
               target="_blank"
+              rel="noreferrer"
               className="px-3 sm:px-4 py-1.5 sm:py-2 text-gray-700 hover:text-gray-900 rounded-lg hover:bg-gray-100 transition-all text-xs sm:text-sm font-medium whitespace-nowrap"
             >
               {moreCheatsheetsText}
@@ -60,6 +62,7 @@ export function Header({
             <a
               href={pdfUrl}
               target="_blank"
+              rel="noreferrer"
               className="px-3 sm:px-4 py-1.5 sm:py-2 bg-gradient-to-r from-[#2e7eee] to-[#1e6ede] text-white rounded-lg hover:from-[#1e6ede] hover:to-[#2e7eee] transition-all text-xs sm:text-sm font-medium whitespace-nowrap shadow-sm hover:shadow-md hover:shadow-blue-200/50"
             >
               {downloadPdfText}
@@ -74,6 +77,7 @@ export function Header({
             <a
               href="https://labex.io"
               target="_blank"
+              rel="noreferrer"
               className="hover:opacity-80 transition-opacity"
               aria-label="LabEx"
             >
@@ -102,6 +106,7 @@ export function Header({
             <a
               href="https://labex.io/cheatsheets"
               target="_blank"
+              rel="noreferrer"
               className="px-3 py-1.5 text-gray-700 hover:text-gray-900 rounded-lg hover:bg-gray-100 transition-all text-xs font-medium whitespace-nowrap"
             >
               {moreCheatsheetsText}
@@ -109,6 +114,7 @@ export function Header({
             <a
               href={pdfUrl}
               target="_blank"
+              rel="noreferrer"
               className="px-3 py-1.5 bg-gradient-to-r from-[#2e7eee] to-[#1e6ede] text-white rounded-lg hover:from-[#1e6ede] hover:to-[#2e7eee] transition-all text-xs font-medium whitespace-nowrap shadow-sm hover:shadow-md hover:shadow-blue-200/50"
             >
               {downloadPdfText}
