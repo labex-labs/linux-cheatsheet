@@ -1,0 +1,10 @@
+# Preserve permanent slash normalization for the published language routes.
+/en/ /en 308
+/zh/ /zh 308
+/ja/ /ja 308
+/ko/ /ko 308
+/ru/ /ru 308
+/es/ /es 308
+/fr/ /fr 308
+/pt/ /pt 308
+/de/ /de 308

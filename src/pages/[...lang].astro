@@ -1,0 +1,150 @@
+---
+import { categories, collectionUrl, locales, pathFor, pdfUrl, translations, type Locale } from '../lib/data'
+import { COURSE, COURSE_I18N } from '../lib/course'
+import ui from '../lib/ui.json'
+import Head from '../components/Head.astro'
+import Icon from '../components/Icon.astro'
+import Footer from '../components/Footer.astro'
+import '../styles/site.css'
+
+export function getStaticPaths() {
+  // Keep /en available as an alias for the canonical English page at /.
+  return [undefined, ...locales].map(lang => ({ params: { lang } }))
+}
+
+const lang = (Astro.params.lang ?? 'en') as Locale
+const t = translations[lang]
+const labels = ui[lang]
+const groups = categories(lang)
+const total = groups.reduce((count, group) => count + group.commands.length, 0)
+const ids = ['files', 'text', 'monitor', 'users', 'network', 'disk', 'archives', 'processes', 'config', 'packages', 'scripts', 'backup', 'other'] as const
+const course = COURSE_I18N[lang]
+const labex = COURSE.baseUrl + (lang === 'en' ? '' : '/' + lang)
+const courseUrl = labex + '/courses/' + COURSE.alias
+---
+<!doctype html>
+<html lang={lang}>
+  <head><Head {lang} {groups} /></head>
+  <body id="top">
+    <a class="skip" href="#commands">{labels.skip}</a>
+    <header>
+      <div class="wrap bar">
+        <a href="https://labex.io/learn" target="_blank" rel="noopener">
+          <img class="brand" src="/brand/labex-dark.svg" width="98" height="30" alt="LabEx" />
+        </a>
+        <a class="site-name" href="#top">{labels.siteName}</a>
+        <details id="sites">
+          <summary aria-label={labels.switchSheets} title={labels.switchSheets}><Icon name="down" size={17}/></summary>
+          <nav aria-label={labels.switchSheets}>
+            <a href={collectionUrl(lang)}>{labels.allSheets}</a>
+            <a href="#top" aria-current="location">{labels.siteName}<Icon name="check" size={16}/></a>
+            <a href={'https://labex.io/pythoncheatsheet' + pathFor(lang)}>{labels.python}</a>
+          </nav>
+        </details>
+        <button id="theme" class="round" title={labels.theme} aria-label={labels.theme} aria-pressed="false">
+          <Icon name="moon" size={19}/><Icon name="sun" size={20}/>
+        </button>
+        <details id="languages">
+          <summary aria-label={labels.language + ' · ' + labels.name}><span>{labels.name}</span><b>{lang}</b><Icon name="down" size={15}/></summary>
+          <nav aria-label={labels.language}>
+            {locales.map(l => (
+              <a href={pathFor(l)} hreflang={l} lang={l} aria-current={l === lang ? 'page' : undefined}>
+                {ui[l].name}{l === lang && <Icon name="check" size={16}/>}
+              </a>
+            ))}
+          </nav>
+        </details>
+        <a class="pill sticky-course" href={courseUrl} data-course="header" target="_blank" rel="noopener" title={course.title}>
+          <Icon name="terminal" />{labels.practice}
+        </a>
+        <a class="pill login" href="https://labex.io/register" target="_blank" rel="noopener" aria-label={labels.login}>
+          <Icon name="account" /><span>{labels.login}</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="wrap reference">
+      <div class="intro">
+        <h1>{t.h1}</h1>
+        <p>{t.h1_sub}</p>
+      </div>
+      <div class="hero-actions">
+        <div class="tools">
+          <div class="search" role="search">
+            <Icon name="search" size={21} />
+            <input id="query" type="search" placeholder={labels.find} data-short={labels.search} aria-label={labels.find} aria-keyshortcuts="/ Control+k Meta+k" autocomplete="off" spellcheck="false" />
+            <button class="round" id="clear" aria-label={labels.clear} hidden><Icon name="close" /></button>
+            <output for="query">{total} {labels.commands}</output>
+            <kbd>/</kbd>
+            <details id="jump">
+              <summary aria-label={labels.categories}><Icon name="menu" size={21}/></summary>
+              <nav aria-label={labels.categories}>
+                {groups.map((group, i) => <a href={'#' + ids[i]}>{labels.labels[i]}<span>{group.commands.length}</span></a>)}
+              </nav>
+            </details>
+          </div>
+        </div>
+        <a class="pill download" href={pdfUrl(lang)} target="_blank" rel="noopener">
+          <Icon name="download" />{t.download_pdf}
+        </a>
+      </div>
+      <a class="course" data-course="card" href={courseUrl} target="_blank" rel="noopener" title={course.description}>
+        <img src={COURSE.cover} alt="" width="1400" height="720" fetchpriority="high" />
+        <div>
+          <small><strong>{course.eyebrow}</strong><Icon name="external" size={15} /></small>
+          <h2>{course.title}</h2>
+          <p>{course.meta} <span>{course.learners}</span></p>
+        </div>
+      </a>
+      <div class="directory">
+        <aside class="rail">
+          <nav aria-label={labels.categories}>
+            <h2>{labels.categories}<span>{total} {labels.commands}</span></h2>
+            {groups.map((group, i) => (
+              <a href={'#' + ids[i]} title={group.title} aria-current={i === 0 ? 'location' : undefined}>
+                <Icon name={ids[i]} size={17} />{labels.labels[i]}<span>{group.commands.length}</span>
+              </a>
+            ))}
+          </nav>
+        </aside>
+
+        <div id="commands" tabindex="-1" data-copied={labels.copied} data-failed={labels.failed}>
+          {groups.map(({ title, commands }, i) => (
+            <section id={ids[i]} class="category">
+              <div class="heading">
+                <Icon name={ids[i]} size={21}/><h2>{title}</h2><span>{commands.length}</span>
+              </div>
+              <div class="grid">
+                {commands.map(command => (
+                  <article id={'cmd-' + command.name} data-hint={command.hint}>
+                    <h3><a href={command.link} target="_blank" rel="noopener">{command.name}<Icon name="external" size={17}/></a></h3>
+                    <details class="brief">
+                      <summary>{command.summary}<Icon name="down" size={15}/></summary>
+                      <p>{command.description}</p>
+                    </details>
+                    <div class="examples">
+                      {command.examples.map(({ label, code }, index) => (
+                        <div class="snippet">
+                          <small>{label}</small>
+                          <code>{code}</code>
+                          <button title={labels.copy} aria-label={labels.copy + ' · ' + command.name + ' · ' + t.example + ' ' + (index + 1)}></button>
+                        </div>
+                      ))}
+                    </div>
+                  </article>
+                ))}
+              </div>
+            </section>
+          ))}
+          <div id="empty" class="empty" hidden>
+            <p>{labels.nothing}</p>
+            <button class="pill">{labels.clear}</button>
+          </div>
+        </div>
+      </div>
+    </main>
+    <Footer {lang} />
+    <div id="notice" role="status"></div>
+    <script src="../client/page.ts"></script>
+  </body>
+</html>

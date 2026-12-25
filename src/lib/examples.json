@@ -1,0 +1,1903 @@
+{
+  "ls": {
+    "ls": "List files",
+    "ls -la": "Include hidden files and details",
+    "ls -lh /home": "Human-readable sizes in /home"
+  },
+  "cd": {
+    "cd /tmp": "Use an absolute path",
+    "cd ..": "Go up one level",
+    "cd ~/Documents": "Go to your Documents folder"
+  },
+  "pwd": {
+    "pwd": "Print the full path"
+  },
+  "mkdir": {
+    "mkdir newdir": "Create one directory",
+    "mkdir -p project/src/main": "Create missing parents too",
+    "mkdir -m 755 public": "Set permissions to 755"
+  },
+  "touch": {
+    "touch file.txt": "One file",
+    "touch file1.txt file2.txt": "Multiple files",
+    "touch -t 202401010000 oldfile.txt": "Set Jan 1, 2024 at 00:00"
+  },
+  "cp": {
+    "cp file.txt backup/": "Copy into a directory",
+    "cp -r directory/ backup/": "Include subdirectories",
+    "cp -p file.txt preserved.txt": "Preserve mode, owner and times"
+  },
+  "mv": {
+    "mv old.txt new.txt": "Rename a file",
+    "mv file.txt /tmp/": "Move to /tmp",
+    "mv *.txt archive/": "Move matching files"
+  },
+  "rm": {
+    "rm -i file.txt": "Ask before each deletion",
+    "rm -i -- *.txt": "Confirm each matching file"
+  },
+  "ln": {
+    "ln -s /usr/bin/python3 python": "Symbolic link",
+    "ln file.txt hardlink.txt": "Hard link"
+  },
+  "cat": {
+    "cat file.txt": "Show contents",
+    "cat file1.txt file2.txt": "Print both in order",
+    "cat file.txt | grep pattern": "Print matching lines"
+  },
+  "less": {
+    "less file.txt": "Read from the start",
+    "less -N code.py": "Line numbers",
+    "less +F app.log": "Follow new entries"
+  },
+  "more": {
+    "more file.txt": "Read from the start",
+    "more +10 file.txt": "Start at line 10"
+  },
+  "tree": {
+    "tree": "Current directory",
+    "tree -L 2": "Two levels deep",
+    "tree -d -L 1": "Top-level directories only"
+  },
+  "du": {
+    "du -sh /home": "Total for /home",
+    "du -h --max-depth=1": "One level deep",
+    "du -ah | sort -h": "All entries, smallest first"
+  },
+  "df": {
+    "df -h": "Readable sizes",
+    "df -h /": "Root filesystem",
+    "df -i": "Inode usage"
+  },
+  "stat": {
+    "stat file.txt": "Details",
+    "stat -c '%A %n' *": "Permissions and names",
+    "stat -c %s largefile.bin": "File size in bytes"
+  },
+  "find": {
+    "find . -name '*.txt'": "Names ending in .txt",
+    "find /home -type f -size +100M": "Files over 100 MiB",
+    "find . -mtime -7": "Modified in the last 7 days"
+  },
+  "locate": {
+    "locate passwd": "By name",
+    "locate -i '*.pdf'": "Ignore case",
+    "locate -c nginx": "Count matches"
+  },
+  "updatedb": {
+    "sudo updatedb": "System-wide"
+  },
+  "which": {
+    "which python3": "First result",
+    "which -a python3": "All"
+  },
+  "whereis": {
+    "whereis python3": "All",
+    "whereis -b ls": "Executables",
+    "whereis -m passwd": "Manual"
+  },
+  "file": {
+    "file document.pdf": "File type",
+    "file -i image.jpg": "MIME",
+    "file -b script.sh": "Brief output"
+  },
+  "od": {
+    "od -An -tx1 -N16 file.bin": "Hexadecimal",
+    "od -c file.txt": "ASCII"
+  },
+  "mktemp": {
+    "mktemp": "One file",
+    "mktemp -d": "Directory"
+  },
+  "basename": {
+    "basename /var/log/app.log": "app.log",
+    "basename /var/log/app.log .log": "app"
+  },
+  "dirname": {
+    "dirname /var/log/app.log": "/var/log"
+  },
+  "dirs": {
+    "dirs": "List",
+    "dirs -v": "0, 1, …"
+  },
+  "mc": {
+    "mc": "Interactive",
+    "mc /tmp /var/log": "/tmp ↔ /var/log"
+  },
+  "readlink": {
+    "readlink /bin/sh": "Link target",
+    "readlink -f /bin/sh": "Resolve all links"
+  },
+  "rename": {
+    "rename -n 's/\\.txt$/.md/' *.txt": ".txt → .md"
+  },
+  "rmdir": {
+    "rmdir empty-dir": "Directory",
+    "rmdir -p tmp/a/b": "Include empty parents"
+  },
+  "shred": {
+    "f=$(mktemp) && shred -u \"$f\"": "Temporary test file"
+  },
+  "chattr": {
+    "sudo chattr +i demo.conf": "Lock",
+    "sudo chattr -i demo.conf": "Unlock"
+  },
+  "lsattr": {
+    "lsattr demo.conf": "One file",
+    "lsattr -d .": "Directory"
+  },
+  "cksum": {
+    "cksum file.txt": "CRC"
+  },
+  "cmp": {
+    "cmp a.bin b.bin": "First result",
+    "cmp -l a.bin b.bin": "All"
+  },
+  "mtools": {
+    "mtoolstest": "Configuration",
+    "mdir -i disk.img ::": "List"
+  },
+  "mcopy": {
+    "mcopy -i disk.img ::README.TXT ./copy.txt": "FAT → Linux",
+    "mcopy -i disk.img note.txt ::": "Linux → FAT"
+  },
+  "mdel": {
+    "mdir -i disk.img ::TEMP.TXT": "Check",
+    "mdel -i disk.img ::TEMP.TXT": "− TEMP.TXT"
+  },
+  "mdir": {
+    "mdir -i disk.img ::": "Disk image",
+    "mdir -a -i disk.img ::": "All"
+  },
+  "mmove": {
+    "mmove -i disk.img ::A.TXT ::DOCS/": "FAT"
+  },
+  "mread": {
+    "mread a:NOTE.TXT .": "Legacy",
+    "mcopy a:NOTE.TXT .": "Modern equivalent"
+  },
+  "mren": {
+    "mren -i disk.img ::A.TXT ::B.TXT": "FAT"
+  },
+  "mshowfat": {
+    "mshowfat -i disk.img ::A.TXT": "Disk image"
+  },
+  "mtype": {
+    "mtype -i disk.img ::NOTE.TXT": "Disk image"
+  },
+  "mattrib": {
+    "mattrib -i disk.img ::A.TXT": "One file"
+  },
+  "mmd": {
+    "mmd -i disk.img ::DOCS": "Disk image"
+  },
+  "mrd": {
+    "mrd -i disk.img ::EMPTY": "Disk image"
+  },
+  "mzip": {
+    "mzip -q": "Status"
+  },
+  "mtoolstest": {
+    "mtoolstest": "Configuration"
+  },
+  "tee": {
+    "date | tee today.txt": "Overwrite",
+    "date | tee -a dates.log": "Append"
+  },
+  "read": {
+    "IFS= read -r line": "One line",
+    "read -rp 'Name? ' name": "Bash"
+  },
+  "grep": {
+    "grep 'pattern' file.txt": "Search one file",
+    "grep -r 'error' ./logs/": "Search directories recursively",
+    "grep -i 'warning' *.log": "Ignore case"
+  },
+  "sed": {
+    "sed 's/old/new/g' file.txt": "Replace all, print the result",
+    "sed -n '10,20p' file.txt": "Print lines 10 through 20",
+    "sed -i.bak 's/old/new/g' file.txt": "Keep a .bak copy"
+  },
+  "awk": {
+    "awk '{print $1}' file.txt": "First field",
+    "awk -F: '{print $1}' /etc/passwd": "Usernames",
+    "awk '/error/' app.log": "Print lines containing error"
+  },
+  "cut": {
+    "cut -d: -f1 /etc/passwd": "Usernames",
+    "cut -b1-10 file.txt": "First 10 bytes",
+    "cut -f2,4 data.tsv": "TSV · 2, 4"
+  },
+  "paste": {
+    "paste a.txt b.txt": "Separate with tabs",
+    "paste -d',' a.txt b.txt": "Separate with commas",
+    "paste -s file.txt": "One line"
+  },
+  "sort": {
+    "sort file.txt": "A → Z",
+    "sort -n numbers.txt": "1 → 9",
+    "sort -k2,2nr data.txt": "Second field, largest first"
+  },
+  "uniq": {
+    "uniq file.txt": "Adjacent lines",
+    "sort file.txt | uniq": "Any order",
+    "sort file.txt | uniq -c": "Count each line"
+  },
+  "tr": {
+    "tr '[:lower:]' '[:upper:]' < file.txt": "abc → ABC",
+    "tr -d '\\n' < file.txt": "Remove newlines",
+    "tr -s ' ' < file.txt": "Collapse repeated spaces"
+  },
+  "head": {
+    "head file.txt": "First 10 lines",
+    "head -n 20 file.txt": "First 20 lines",
+    "head -c 100 file.txt": "First 100 bytes"
+  },
+  "tail": {
+    "tail file.txt": "Last 10 lines",
+    "tail -f /var/log/app.log": "Follow new log entries",
+    "tail -n 50 file.txt": "Last 50 lines"
+  },
+  "wc": {
+    "wc file.txt": "All",
+    "wc -l file.txt": "Lines",
+    "wc -w *.txt": "Words"
+  },
+  "diff": {
+    "diff a.txt b.txt": "Files",
+    "diff -u old.txt new.txt": "Unified diff",
+    "diff -r dir1/ dir2/": "Directories"
+  },
+  "patch": {
+    "patch --dry-run -p1 < update.patch": "Dry run",
+    "patch -p1 < update.patch": "Apply",
+    "patch -R -p1 < update.patch": "Reverse"
+  },
+  "split": {
+    "split -l 1000 large.txt part_": "1,000 lines per part",
+    "split -b 1M file.bin part_": "1 MiB",
+    "split -n 5 file.txt": "Five parts"
+  },
+  "join": {
+    "join a.txt b.txt": "First field",
+    "join -t, a.csv b.csv": "A,B"
+  },
+  "fmt": {
+    "fmt -w 72 notes.txt": "72"
+  },
+  "fold": {
+    "fold -w 80 file.txt": "80",
+    "fold -sw 80 file.txt": "Words"
+  },
+  "expand": {
+    "expand -t 4 file.txt": "Tab stops every 4 columns"
+  },
+  "col": {
+    "man ls | col -b": "Plain text"
+  },
+  "colrm": {
+    "colrm 2 5 < file.txt": "− 2–5"
+  },
+  "comm": {
+    "comm -12 a.txt b.txt": "Lines in both files",
+    "comm -23 a.txt b.txt": "Only in a.txt"
+  },
+  "csplit": {
+    "csplit -s notes.txt '/^#/' '{*}'": "Split before each heading"
+  },
+  "ispell": {
+    "ispell notes.txt": "Interactive",
+    "ispell -l < notes.txt": "List"
+  },
+  "spell": {
+    "spell notes.txt": "One file"
+  },
+  "diffstat": {
+    "diffstat < update.patch": "Unified diff"
+  },
+  "expr": {
+    "expr 6 '*' 7": "6 × 7",
+    "expr length 'Linux'": "Length"
+  },
+  "aspell": {
+    "aspell -l en check notes.txt": "en",
+    "aspell list < notes.txt": "List"
+  },
+  "emacs": {
+    "emacs notes.txt": "Interactive",
+    "emacs -nw notes.txt": "Terminal"
+  },
+  "gawk": {
+    "gawk -F, '{print $2}' data.csv": "A,B · $2",
+    "gawk '{s+=$1} END{print s}' data.txt": "Sum the first column"
+  },
+  "indent": {
+    "indent -st main.c": "stdout",
+    "indent -kr -st main.c": "K&R"
+  },
+  "sdiff": {
+    "sdiff old.txt new.txt": "Files",
+    "sdiff -s old.txt new.txt": "Changes"
+  },
+  "tac": {
+    "tac app.log": "One file"
+  },
+  "unexpand": {
+    "unexpand -t 4 file.txt": "Tab stops every 4 columns"
+  },
+  "unix2dos": {
+    "unix2dos -n in.txt out.txt": "LF → CRLF"
+  },
+  "vi": {
+    "vi notes.txt": "One file",
+    "vi -R notes.txt": "Read only"
+  },
+  "ed": {
+    "printf '1,3p\\nq\\n' | ed -s file.txt": "1–3"
+  },
+  "egrep": {
+    "grep -E 'error|warn' app.log": "Modern equivalent",
+    "egrep 'error|warn' app.log": "Legacy"
+  },
+  "ex": {
+    "ex -s -c '1,5p' -c q file.txt": "1–5"
+  },
+  "fgrep": {
+    "printf '%s\\n' 'a.b' | grep -F 'a.b'": "Modern equivalent",
+    "printf '%s\\n' 'a.b' | fgrep 'a.b'": "Legacy"
+  },
+  "jed": {
+    "jed notes.txt": "One file"
+  },
+  "joe": {
+    "joe notes.txt": "One file"
+  },
+  "look": {
+    "look lin words.txt": "lin…"
+  },
+  "pico": {
+    "pico notes.txt": "One file"
+  },
+  "column": {
+    "column -t data.txt": "Align columns",
+    "column -s, -t data.csv": "A,B"
+  },
+  "top": {
+    "top": "Active now",
+    "top -u \"$USER\"": "User",
+    "top -p 1234": "PID"
+  },
+  "ps": {
+    "ps aux": "All",
+    "ps -C nginx -f": "nginx",
+    "ps -eo pid,comm,%cpu --sort=-%cpu | head": "Highest CPU usage first"
+  },
+  "free": {
+    "free -h": "Readable sizes",
+    "free -m": "MiB",
+    "free -h -s 2": "2 s"
+  },
+  "uname": {
+    "uname -a": "All",
+    "uname -r": "Kernel release",
+    "uname -m": "Machine architecture"
+  },
+  "uptime": {
+    "uptime": "Load averages",
+    "uptime -s": "Boot time"
+  },
+  "lsof": {
+    "lsof -nP -iTCP:8080 -sTCP:LISTEN": "Who listens on port 8080?",
+    "lsof -u \"$USER\"": "User",
+    "lsof app.log": "One file"
+  },
+  "vmstat": {
+    "vmstat 1 5": "1 s × 5",
+    "vmstat -s": "Statistics"
+  },
+  "iostat": {
+    "iostat -x 1 3": "Details",
+    "iostat -d 2 3": "Disks"
+  },
+  "dmesg": {
+    "dmesg | tail -n 20": "Most recent",
+    "dmesg --level=err": "Errors",
+    "dmesg -w": "Follow new entries"
+  },
+  "htop": {
+    "htop": "Interactive",
+    "htop -u \"$USER\"": "User"
+  },
+  "lshw": {
+    "sudo lshw -short": "Brief output",
+    "sudo lshw -class network": "Network"
+  },
+  "lsusb": {
+    "lsusb": "List",
+    "lsusb -t": "Tree"
+  },
+  "lsblk": {
+    "lsblk": "Tree",
+    "lsblk -f": "Filesystems",
+    "lsblk -b -o NAME,SIZE": "Bytes"
+  },
+  "mpstat": {
+    "mpstat -P ALL 1 3": "CPU · 1 s × 3"
+  },
+  "pidof": {
+    "pidof bash": "All",
+    "pidof -s bash": "One PID"
+  },
+  "sar": {
+    "sar -u 1 3": "CPU",
+    "sar -r 1 3": "RAM",
+    "sar -n DEV 1 3": "Network"
+  },
+  "procinfo": {
+    "procinfo": "Statistics"
+  },
+  "pstree": {
+    "pstree -p": "PID",
+    "pstree -sp $$": "shell"
+  },
+  "tload": {
+    "tload -d 2": "2 s"
+  },
+  "logrotate": {
+    "logrotate -d /etc/logrotate.conf": "Dry run"
+  },
+  "watch": {
+    "watch -n 1 df -h": "1 s",
+    "watch -d free -h": "Changes"
+  },
+  "time": {
+    "time sleep 1": "1 s",
+    "time -p make": "POSIX"
+  },
+  "date": {
+    "date +%F": "YYYY-MM-DD",
+    "date +%s": "Unix",
+    "date -u": "UTC"
+  },
+  "cal": {
+    "cal": "Month",
+    "cal 2026": "2026",
+    "cal -3": "× 3"
+  },
+  "arch": {
+    "arch": "Machine architecture"
+  },
+  "dmidecode": {
+    "sudo dmidecode -t bios": "BIOS",
+    "sudo dmidecode -t memory": "RAM"
+  },
+  "dstat": {
+    "dstat -cdn 1 5": "CPU · I/O · LAN"
+  },
+  "iotop": {
+    "sudo iotop -o": "Active now",
+    "sudo iotop -bo -n 3": "× 3"
+  },
+  "journalctl": {
+    "journalctl -b": "Current boot",
+    "journalctl -p err -n 50": "Last 50 errors or worse",
+    "journalctl -fu nginx": "Follow new entries"
+  },
+  "pmap": {
+    "pmap -x $$": "shell"
+  },
+  "adduser": {
+    "sudo adduser demo-user": "Debian · Ubuntu"
+  },
+  "chage": {
+    "chage -l \"$USER\"": "User"
+  },
+  "chpasswd": {
+    "man 8 chpasswd": "Manual"
+  },
+  "grpck": {
+    "sudo grpck -r": "Read only"
+  },
+  "vlock": {
+    "vlock -c": "Terminal"
+  },
+  "logout": {
+    "shopt -q login_shell && echo login": "Check for a login shell",
+    "help logout": "Manual"
+  },
+  "login": {
+    "man 1 login": "Manual"
+  },
+  "logname": {
+    "logname": "User"
+  },
+  "rlogin": {
+    "man rlogin": "Manual",
+    "ssh user@host": "SSH"
+  },
+  "rsh": {
+    "man rsh": "Manual",
+    "ssh user@host uptime": "SSH"
+  },
+  "sliplogin": {
+    "man 8 sliplogin": "Legacy"
+  },
+  "swatch": {
+    "swatch -t app.log": "Legacy",
+    "swatchdog -t app.log": "Modern equivalent"
+  },
+  "w": {
+    "w": "All",
+    "w -h -s": "Brief output"
+  },
+  "rwho": {
+    "rwho -a": "All"
+  },
+  "shutdown": {
+    "shutdown --show": "systemd ≥ 250",
+    "last -x shutdown | head": "Most recent"
+  },
+  "halt": {
+    "halt --help": "systemd"
+  },
+  "reboot": {
+    "reboot --help": "systemd",
+    "last reboot | head": "Most recent"
+  },
+  "exit": {
+    "(exit 0) && echo OK": "0",
+    "(exit 1) || echo \"$?\"": "1"
+  },
+  "suspend": {
+    "help suspend": "Bash",
+    "jobs -s": "List stopped jobs"
+  },
+  "useradd": {
+    "useradd -D": "Defaults",
+    "sudo useradd -m demo-user": "Create home directory"
+  },
+  "userdel": {
+    "getent passwd demo-user": "Check",
+    "sudo userdel demo-user": "Keep the home directory"
+  },
+  "usermod": {
+    "sudo usermod -aG developers demo-user": "+ developers",
+    "sudo usermod -s /bin/bash demo-user": "shell"
+  },
+  "groupadd": {
+    "sudo groupadd developers": "+ developers"
+  },
+  "groupdel": {
+    "getent group demo-group": "Check",
+    "sudo groupdel demo-group": "− demo-group"
+  },
+  "groupmod": {
+    "sudo groupmod -n developers dev": "dev → developers"
+  },
+  "passwd": {
+    "passwd -S": "Status",
+    "passwd": "Change your password"
+  },
+  "chown": {
+    "sudo chown alice file.txt": "User",
+    "sudo chown alice:staff file.txt": "alice + staff"
+  },
+  "chmod": {
+    "chmod u+x script.sh": "u+x",
+    "chmod 755 script.sh": "rwxr-xr-x",
+    "chmod 644 file.txt": "rw-r--r--"
+  },
+  "chgrp": {
+    "chgrp developers file.txt": "One file",
+    "chgrp staff shared/": "Directory"
+  },
+  "umask": {
+    "umask": "Octal",
+    "umask -S": "rwx",
+    "umask 022": "644 · 755"
+  },
+  "sudo": {
+    "sudo -l": "Allowed commands",
+    "sudo whoami": "root",
+    "sudo -u alice id": "alice"
+  },
+  "su": {
+    "su - alice": "shell",
+    "su -c id alice": "id"
+  },
+  "id": {
+    "id": "All",
+    "id -u": "UID",
+    "id -g": "GID"
+  },
+  "who": {
+    "who": "Usernames",
+    "who -u": "PID",
+    "who -b": "Current boot"
+  },
+  "whoami": {
+    "whoami": "User"
+  },
+  "chfn": {
+    "chfn": "Interactive"
+  },
+  "chsh": {
+    "cat /etc/shells": "List",
+    "chsh -s /bin/bash": "Bash"
+  },
+  "newgrp": {
+    "newgrp developers": "developers"
+  },
+  "last": {
+    "last -n 10": "× 10",
+    "last \"$USER\"": "User"
+  },
+  "lastb": {
+    "sudo lastb -n 10": "× 10"
+  },
+  "finger": {
+    "finger \"$USER\"": "User"
+  },
+  "groups": {
+    "groups": "shell",
+    "groups alice": "User"
+  },
+  "gpasswd": {
+    "sudo gpasswd -a alice developers": "+ alice",
+    "sudo gpasswd -d alice developers": "− alice"
+  },
+  "pwconv": {
+    "sudo pwck -r": "Check",
+    "man 8 pwconv": "Manual"
+  },
+  "pwunconv": {
+    "man 8 pwunconv": "Manual"
+  },
+  "grpconv": {
+    "sudo grpck -r": "Check",
+    "man 8 grpconv": "Manual"
+  },
+  "grpunconv": {
+    "man 8 grpunconv": "Manual"
+  },
+  "newaliases": {
+    "sudo newaliases": "/etc/aliases"
+  },
+  "users": {
+    "users": "List",
+    "users | tr ' ' '\\n' | sort -u": "Unique names"
+  },
+  "ping": {
+    "ping -c 4 127.0.0.1": "IPv4",
+    "ping -6 -c 4 ::1": "IPv6"
+  },
+  "netstat": {
+    "netstat -tuln": "Listening ports",
+    "netstat -rn": "Routes",
+    "ss -tuln": "Modern equivalent"
+  },
+  "ifconfig": {
+    "ifconfig -a": "All",
+    "ifconfig lo": "lo",
+    "ip -br addr": "Modern equivalent"
+  },
+  "ssh": {
+    "ssh user@host": "shell",
+    "ssh -p 2222 user@host": "TCP 2222",
+    "ssh -G host": "Configuration"
+  },
+  "scp": {
+    "scp file.txt user@host:~/": "Upload",
+    "scp user@host:~/report.txt .": "Download",
+    "scp -P 2222 file.txt user@host:~/": "TCP 2222"
+  },
+  "ftp": {
+    "ftp": "Interactive",
+    "sftp user@host": "SFTP"
+  },
+  "wget": {
+    "wget -qO- https://example.com": "stdout",
+    "wget -O page.html https://example.com": "One file",
+    "wget -c https://example.com/file.zip": "Resume"
+  },
+  "curl": {
+    "curl https://example.com": "GET",
+    "curl -I https://example.com": "HEAD",
+    "curl -s -o /dev/null -w '%{http_code}\\n' https://example.com": "Print only the HTTP status"
+  },
+  "traceroute": {
+    "traceroute -n localhost": "lo"
+  },
+  "telnet": {
+    "telnet localhost 8080": "TCP 8080"
+  },
+  "nslookup": {
+    "nslookup -type=A example.com": "A",
+    "nslookup -type=MX example.com": "MX"
+  },
+  "dig": {
+    "dig +short example.com A": "IPv4",
+    "dig +short example.com AAAA": "IPv6",
+    "dig +short example.com MX": "MX"
+  },
+  "route": {
+    "route -n": "IPv4",
+    "ip route": "Modern equivalent"
+  },
+  "ip": {
+    "ip -br addr": "IP",
+    "ip -br link": "Link status",
+    "ip route show": "Routes"
+  },
+  "nmap": {
+    "nmap --iflist": "Local",
+    "nmap --version": "Version"
+  },
+  "ifup": {
+    "ifup --no-act eth0": "Dry run"
+  },
+  "ifdown": {
+    "ifdown --no-act eth0": "Dry run"
+  },
+  "hostname": {
+    "hostname -s": "Brief output",
+    "hostname -f": "FQDN",
+    "hostname -I": "IP"
+  },
+  "hostnamectl": {
+    "hostnamectl status": "Status",
+    "hostnamectl --static": "Static name"
+  },
+  "arp": {
+    "arp -n": "IPv4",
+    "ip neigh show": "Modern equivalent"
+  },
+  "netcat": {
+    "nc 127.0.0.1 8080": "TCP 8080"
+  },
+  "nmcli": {
+    "nmcli device status": "Devices",
+    "nmcli connection show --active": "Active now"
+  },
+  "tcpdump": {
+    "tcpdump -nn -r sample.pcap -c 10": "× 10",
+    "tcpdump -nr sample.pcap icmp": "ICMP"
+  },
+  "ss": {
+    "ss -tuln": "Listening ports",
+    "ss -tn state established": "TCP",
+    "ss -s": "Statistics"
+  },
+  "iwconfig": {
+    "iwconfig wlan0": "Wi-Fi",
+    "iw dev wlan0 link": "Modern equivalent"
+  },
+  "ethtool": {
+    "ethtool eth0": "Link status",
+    "ethtool -i eth0": "Driver"
+  },
+  "smbclient": {
+    "smbclient //localhost/docs -c 'ls'": "List"
+  },
+  "smbstatus": {
+    "smbstatus -S": "List",
+    "smbstatus -L": "Locks"
+  },
+  "mailq": {
+    "mailq": "List"
+  },
+  "host": {
+    "host example.com": "IP",
+    "host -t MX example.com": "MX"
+  },
+  "arpwatch": {
+    "journalctl -u arpwatch -n 20": "systemd"
+  },
+  "iftop": {
+    "sudo iftop -n -i lo": "lo"
+  },
+  "iptables": {
+    "sudo iptables -S": "IPv4",
+    "sudo iptables -L -nv": "Statistics"
+  },
+  "iptables-save": {
+    "sudo iptables-save": "stdout",
+    "sudo iptables-save -t filter": "Filter"
+  },
+  "tracepath": {
+    "tracepath localhost": "lo"
+  },
+  "uuname": {
+    "uuname": "List",
+    "uuname -l": "Local"
+  },
+  "vnstat": {
+    "vnstat -d": "Daily",
+    "vnstat -m": "Month"
+  },
+  "whois": {
+    "whois example.org": "WHOIS"
+  },
+  "apachectl": {
+    "apachectl configtest": "Check",
+    "apachectl -S": "Virtual hosts"
+  },
+  "httpd": {
+    "httpd -t": "Check",
+    "httpd -M": "Modules"
+  },
+  "nc(netcat)": {
+    "printf 'hello\\n' | nc -N localhost 8080": "OpenBSD nc"
+  },
+  "lpr": {
+    "lpr report.pdf": "PDF",
+    "lpr -# 2 report.pdf": "× 2"
+  },
+  "lpq": {
+    "lpq": "Default",
+    "lpq -a": "All"
+  },
+  "lprm": {
+    "lpq": "Check",
+    "lprm 42": "− 42"
+  },
+  "lpd": {
+    "pgrep -x lpd": "PID",
+    "man 8 lpd": "Manual"
+  },
+  "tftp": {
+    "tftp": "Interactive",
+    "tftp localhost": "lo"
+  },
+  "ncftp": {
+    "ncftp": "Interactive"
+  },
+  "ftpshut": {
+    "man 8 ftpshut": "Legacy"
+  },
+  "ftpwho": {
+    "ftpwho": "ProFTPD"
+  },
+  "ftpcount": {
+    "ftpcount": "ProFTPD"
+  },
+  "uuto": {
+    "uuto note.txt 'host!alice'": "UUCP"
+  },
+  "uupick": {
+    "uupick": "Interactive",
+    "uupick -s host": "UUCP · host"
+  },
+  "uucico": {
+    "pgrep -x uucico": "PID",
+    "uucico --version": "Version"
+  },
+  "uulog": {
+    "uulog -n 20": "× 20"
+  },
+  "dip": {
+    "man 8 dip": "Legacy"
+  },
+  "minicom": {
+    "minicom -s": "Configuration",
+    "minicom -D /dev/ttyUSB0 -b 115200": "115200"
+  },
+  "mesg": {
+    "mesg": "Status",
+    "mesg n": "Disable",
+    "mesg y": "Enable"
+  },
+  "wall": {
+    "wall 'Maintenance at 18:00'": "All"
+  },
+  "write": {
+    "write alice pts/2": "TTY"
+  },
+  "talk": {
+    "talk alice": "User"
+  },
+  "ytalk": {
+    "ytalk alice bob": "alice + bob"
+  },
+  "smbd": {
+    "smbd -V": "Version",
+    "smbd -b": "Configuration"
+  },
+  "testparm": {
+    "testparm -s": "Check",
+    "testparm -s /etc/samba/smb.conf": "One file"
+  },
+  "pppstats": {
+    "pppstats -c 3 ppp0": "ppp0"
+  },
+  "cu": {
+    "cu -l /dev/ttyUSB0 -s 9600": "9600"
+  },
+  "getty": {
+    "systemctl status getty@tty1": "systemd"
+  },
+  "mingetty": {
+    "pgrep -x mingetty": "PID"
+  },
+  "tty": {
+    "tty": "Full path",
+    "tty -s && echo TTY": "Check"
+  },
+  "mount": {
+    "mount -t ext4": "ext4",
+    "sudo mount -o ro disk.iso /mnt": "Read only"
+  },
+  "umount": {
+    "findmnt /mnt": "Check",
+    "sudo umount /mnt": "/mnt"
+  },
+  "fdisk": {
+    "sudo fdisk -l": "All",
+    "fdisk -l disk.img": "Disk image"
+  },
+  "mkfs": {
+    "mkfs -N -t ext4 disk.img": "Dry run",
+    "f=$(mktemp) && truncate -s 64M \"$f\" && mkfs -t ext4 \"$f\"": "Temporary test file"
+  },
+  "fsck": {
+    "fsck -N -A": "Dry run",
+    "fsck -N -t ext4 disk.img": "ext4"
+  },
+  "dd": {
+    "dd if=file.bin bs=1 count=16 status=none | od -tx1": "16 B",
+    "dd if=/dev/zero of=demo.bin bs=1M count=1 conv=excl": "1 MiB"
+  },
+  "e2fsck": {
+    "e2fsck -fn disk.img": "Read only"
+  },
+  "tune2fs": {
+    "tune2fs -l disk.img": "List"
+  },
+  "hdparm": {
+    "sudo hdparm -I /dev/sda": "ATA"
+  },
+  "fdformat": {
+    "fdformat --help": "Show options"
+  },
+  "parted": {
+    "sudo parted -l": "All",
+    "parted disk.img unit MiB print free": "Disk image"
+  },
+  "blkid": {
+    "blkid": "All",
+    "blkid -s UUID -o value /dev/sda1": "UUID"
+  },
+  "mkswap": {
+    "f=$(mktemp) && dd if=/dev/zero of=\"$f\" bs=1M count=8 && mkswap \"$f\"": "Temporary test file"
+  },
+  "swapon": {
+    "swapon --show": "List",
+    "swapon --show --bytes": "Bytes"
+  },
+  "swapoff": {
+    "free -h": "RAM",
+    "swapoff --help": "Show options"
+  },
+  "losetup": {
+    "losetup -l": "List",
+    "losetup -j disk.img": "Disk image"
+  },
+  "mkisofs": {
+    "mkisofs -print-size docs/": "Size",
+    "mkisofs -R -o docs.iso docs/": "ISO"
+  },
+  "eject": {
+    "eject -n": "Dry run",
+    "eject /dev/sr0": "Open",
+    "eject -t /dev/sr0": "Close"
+  },
+  "lndir": {
+    "mkdir mirror && lndir \"$PWD/src\" mirror": "src → mirror"
+  },
+  "mdadm": {
+    "sudo mdadm --detail --scan": "List",
+    "sudo mdadm --detail /dev/md0": "Details"
+  },
+  "dumpe2fs": {
+    "dumpe2fs -h disk.img": "Disk image"
+  },
+  "sync": {
+    "sync": "All",
+    "sync file.txt": "One file"
+  },
+  "badblocks": {
+    "badblocks -sv disk.img": "Read only"
+  },
+  "mlabel": {
+    "mlabel -i disk.img -s ::": "Disk image"
+  },
+  "mformat": {
+    "mformat -i floppy.img -C -f 1440 ::": "1.44 MB"
+  },
+  "mpartition": {
+    "mpartition -pv c:": "C"
+  },
+  "mdeltree": {
+    "mdir -i disk.img -s ::TEMP": "Check",
+    "man mdeltree": "Manual"
+  },
+  "mdu": {
+    "mdu -i disk.img ::": "Disk image"
+  },
+  "mcd": {
+    "mcd": "Full path",
+    "mcd a:/docs": "A"
+  },
+  "mmount": {
+    "mmount a:": "A"
+  },
+  "mbadblocks": {
+    "mbadblocks -i copy.img ::": "Disk image"
+  },
+  "fsck.minix": {
+    "fsck.minix -v minix.img": "Disk image"
+  },
+  "mke2fs": {
+    "mke2fs -n -t ext4 disk.img": "Dry run"
+  },
+  "mkfs.ext2": {
+    "mkfs.ext2 -n disk.img": "Dry run"
+  },
+  "mkfs.minix": {
+    "f=$(mktemp) && truncate -s 8M \"$f\" && mkfs.minix \"$f\"": "Temporary test file"
+  },
+  "mkfs.msdos": {
+    "mkfs.msdos -C dos.img 16384": "16 MiB"
+  },
+  "mkdosfs": {
+    "mkdosfs -C -n DEMO demo.img 16384": "DEMO"
+  },
+  "mkbootdisk": {
+    "man 8 mkbootdisk": "Legacy"
+  },
+  "mkinitrd": {
+    "mkinitrd --help": "Show options",
+    "uname -r": "Kernel release"
+  },
+  "sfdisk": {
+    "sfdisk --dump disk.img": "Plain text",
+    "sfdisk --json disk.img": "JSON"
+  },
+  "fsck.ext2": {
+    "fsck.ext2 -fn disk.img": "Read only"
+  },
+  "symlinks": {
+    "symlinks -r .": "Tree",
+    "find . -xtype l": "GNU find"
+  },
+  "cfdisk": {
+    "cfdisk --read-only disk.img": "Read only"
+  },
+  "tar": {
+    "tar -czf docs.tar.gz docs/": "Create archive",
+    "tar -tf docs.tar.gz": "List without extracting",
+    "tar -xzf docs.tar.gz": "Extract"
+  },
+  "gzip": {
+    "gzip -k file.txt": "Keep the original",
+    "gzip -9k large.txt": "Level 9",
+    "gzip -t file.txt.gz": "Check"
+  },
+  "gunzip": {
+    "gunzip -k file.txt.gz": "Keep the original",
+    "gunzip -c file.txt.gz": "stdout",
+    "gunzip -l file.txt.gz": "Size"
+  },
+  "zip": {
+    "zip archive.zip file.txt": "One file",
+    "zip -r docs.zip docs/": "Directory"
+  },
+  "unzip": {
+    "unzip -l archive.zip": "List without extracting",
+    "unzip -t archive.zip": "Check",
+    "unzip -n archive.zip -d output/": "Skip existing files"
+  },
+  "bzip2": {
+    "bzip2 -k file.txt": "Keep the original",
+    "bzip2 -9k large.txt": "Level 9",
+    "bzip2 -t file.txt.bz2": "Check"
+  },
+  "bunzip2": {
+    "bunzip2 -k file.txt.bz2": "Keep the original",
+    "bunzip2 -c file.txt.bz2": "stdout"
+  },
+  "compress": {
+    "compress -c file.txt > file.txt.Z": "Keep the original"
+  },
+  "uncompress": {
+    "uncompress -c file.txt.Z": "stdout"
+  },
+  "cpio": {
+    "find docs -print0 | cpio -0o > docs.cpio": "Create archive",
+    "cpio -itv < docs.cpio": "List without extracting"
+  },
+  "ar": {
+    "ar rcs libdemo.a a.o b.o": "Create archive",
+    "ar t libdemo.a": "List"
+  },
+  "rar": {
+    "rar a docs.rar docs/": "Create archive",
+    "rar t docs.rar": "Check"
+  },
+  "unrar": {
+    "unrar l docs.rar": "List without extracting",
+    "unrar x -o- docs.rar": "Extract"
+  },
+  "zcat": {
+    "zcat app.log.gz": "stdout",
+    "zcat app.log.gz | head": "First 10 lines"
+  },
+  "zless": {
+    "zless app.log.gz": "One file"
+  },
+  "zdiff": {
+    "zdiff -u a.gz b.gz": "Changes"
+  },
+  "zgrep": {
+    "zgrep -i error app.log.gz": "Ignore case",
+    "zgrep -c WARN *.gz": "Count matches"
+  },
+  "zipinfo": {
+    "zipinfo -1 docs.zip": "List",
+    "zipinfo -v docs.zip": "Details"
+  },
+  "bzcat": {
+    "bzcat app.log.bz2": "stdout"
+  },
+  "bzdiff": {
+    "bzdiff -u a.bz2 b.bz2": "Changes"
+  },
+  "bzgrep": {
+    "bzgrep -i error app.log.bz2": "Ignore case"
+  },
+  "bzless": {
+    "bzless app.log.bz2": "One file"
+  },
+  "bzmore": {
+    "bzmore app.log.bz2": "One file"
+  },
+  "kill": {
+    "kill -l": "List available signals",
+    "kill -0 \"$$\"": "Check without sending a signal",
+    "kill -TERM \"${pid:?}\"": "SIGTERM"
+  },
+  "pkill": {
+    "pgrep -ax demo-worker": "Check",
+    "pkill -TERM -x demo-worker": "SIGTERM"
+  },
+  "killall": {
+    "killall -i demo-worker": "Ask before stopping"
+  },
+  "nice": {
+    "nice": "Status",
+    "nice -n 10 make": "+10"
+  },
+  "renice": {
+    "ps -o pid,ni,comm -p \"${pid:?}\"": "Check",
+    "renice 10 -p \"${pid:?}\"": "NI 10"
+  },
+  "jobs": {
+    "jobs": "List",
+    "jobs -l": "Details",
+    "jobs -p": "PID"
+  },
+  "fg": {
+    "fg": "Default",
+    "fg %1": "%1"
+  },
+  "bg": {
+    "bg": "Default",
+    "bg %1": "%1"
+  },
+  "pgrep": {
+    "pgrep -x nginx": "By name",
+    "pgrep -u \"$USER\"": "User",
+    "pgrep -af 'python3 script.py'": "Details"
+  },
+  "nohup": {
+    "nohup ./job.sh > job.log 2>&1 &": "Log output"
+  },
+  "disown": {
+    "jobs -l": "Check",
+    "disown %1": "%1"
+  },
+  "screen": {
+    "screen -S work": "New session",
+    "screen -ls": "List",
+    "screen -r work": "Resume"
+  },
+  "tmux": {
+    "tmux new -s work": "New session",
+    "tmux ls": "List",
+    "tmux attach -t work": "Resume"
+  },
+  "strace": {
+    "strace -c ls": "Statistics",
+    "strace -e trace=file ls": "Files"
+  },
+  "ltrace": {
+    "ltrace -c ls": "Statistics"
+  },
+  "skill": {
+    "skill -n -c bash": "Dry run",
+    "pgrep -x bash": "Modern equivalent"
+  },
+  "psnice": {
+    "ps -o pid,ni,comm -p $$": "shell",
+    "Rscript -e 'print(tools::psnice())'": "R"
+  },
+  "at": {
+    "at -f script.sh 15:00": "15:00",
+    "at -l": "List"
+  },
+  "batch": {
+    "echo 'date >> ~/batch.log' | batch": "stdin"
+  },
+  "atd": {
+    "systemctl status atd": "systemd",
+    "pgrep -x atd": "PID"
+  },
+  "atq": {
+    "atq": "List"
+  },
+  "atrm": {
+    "atq": "Check",
+    "atrm 42": "− 42"
+  },
+  "chrt": {
+    "chrt -p $$": "shell",
+    "chrt -m": "Priority ranges"
+  },
+  "setsid": {
+    "setsid sh -c 'ps -o pid,sid,tty -p $$'": "SID"
+  },
+  "crontab": {
+    "crontab -l": "List",
+    "crontab -e": "Edit"
+  },
+  "systemctl": {
+    "systemctl status nginx": "Status",
+    "systemctl is-enabled nginx": "Starts at boot?",
+    "systemctl --failed": "Errors"
+  },
+  "service": {
+    "service nginx status": "Status",
+    "service --status-all": "List"
+  },
+  "chkconfig": {
+    "chkconfig --list": "List",
+    "chkconfig --list nginx": "nginx"
+  },
+  "update-rc.d": {
+    "man 8 update-rc.d": "Manual",
+    "sudo update-rc.d nginx enable": "Enable"
+  },
+  "timedatectl": {
+    "timedatectl status": "Status",
+    "timedatectl list-timezones": "List"
+  },
+  "locale": {
+    "locale": "Status",
+    "locale -a": "List",
+    "locale charmap": "Encoding"
+  },
+  "localectl": {
+    "localectl status": "Status",
+    "localectl list-keymaps": "List"
+  },
+  "ulimit": {
+    "ulimit -a": "All",
+    "ulimit -Sn": "Open files · soft limit",
+    "ulimit -Hn": "Open files · hard limit"
+  },
+  "alias": {
+    "alias": "List",
+    "alias ll='ls -alF'": "ll",
+    "alias ..='cd ..'": ".."
+  },
+  "unalias": {
+    "alias": "List",
+    "unalias ll": "− ll"
+  },
+  "export": {
+    "export VAR=value": "VAR",
+    "export PATH=\"$PATH:$HOME/bin\"": "PATH"
+  },
+  "set": {
+    "set -o": "List",
+    "set -x": "Trace commands",
+    "set +x": "Stop tracing"
+  },
+  "unset": {
+    "unset -v VAR": "VAR",
+    "unset -f demo": "fn"
+  },
+  "env": {
+    "env LANG=C date": "LANG",
+    "env VAR=value printenv VAR": "VAR"
+  },
+  "sysctl": {
+    "sysctl kernel.osrelease": "Kernel release",
+    "sysctl vm.swappiness": "Swap tendency"
+  },
+  "modprobe": {
+    "modprobe -n -v loop": "Dry run",
+    "modprobe --show-depends loop": "Dependencies"
+  },
+  "lsmod": {
+    "lsmod": "List",
+    "lsmod | grep '^snd'": "Sound modules"
+  },
+  "insmod": {
+    "modinfo ./demo.ko": "Check",
+    "insmod --help": "Show options"
+  },
+  "rmmod": {
+    "lsmod | grep '^demo '": "Check",
+    "modprobe -n -vr demo": "Dry run",
+    "rmmod --help": "Show options"
+  },
+  "depmod": {
+    "depmod -n | head": "Dry run"
+  },
+  "lspci": {
+    "lspci": "List",
+    "lspci -nnk": "Driver"
+  },
+  "hwclock": {
+    "sudo hwclock --show": "RTC"
+  },
+  "setserial": {
+    "setserial -a /dev/ttyS0": "Details"
+  },
+  "edquota": {
+    "quota -s": "Check",
+    "sudo edquota -u alice": "Edit"
+  },
+  "quota": {
+    "quota -s": "User",
+    "quota -gs": "Group"
+  },
+  "quotaon": {
+    "sudo quotaon -pa": "Status"
+  },
+  "quotaoff": {
+    "sudo quotaoff -pa": "Status"
+  },
+  "quotacheck": {
+    "quotacheck --help": "Show options",
+    "man 8 quotacheck": "Manual"
+  },
+  "repquota": {
+    "sudo repquota -as": "All"
+  },
+  "chroot": {
+    "sudo chroot /srv/debian /bin/sh": "shell"
+  },
+  "dircolors": {
+    "dircolors -p": "Defaults",
+    "dircolors -b": "Bash"
+  },
+  "loadkeys": {
+    "loadkeys --parse us": "Linux virtual console"
+  },
+  "modinfo": {
+    "modinfo loop": "Details",
+    "modinfo -F filename loop": "Full path"
+  },
+  "setleds": {
+    "setleds": "TTY"
+  },
+  "showkey": {
+    "showkey -k": "Terminal",
+    "showkey -a": "ASCII"
+  },
+  "stty": {
+    "stty -a": "All",
+    "stty size": "Rows and columns"
+  },
+  "zdump": {
+    "zdump UTC Asia/Tokyo": "UTC ↔ JST"
+  },
+  "cron": {
+    "systemctl status cron": "Debian",
+    "systemctl status crond": "Fedora"
+  },
+  "aumix": {
+    "aumix -q": "OSS"
+  },
+  "clock": {
+    "clock -r": "Legacy",
+    "hwclock --show": "Modern equivalent"
+  },
+  "lilo": {
+    "sudo lilo -t -v": "Dry run"
+  },
+  "ntsysv": {
+    "ntsysv": "Interactive"
+  },
+  "rdate": {
+    "rdate -p time.example.org": "Read only"
+  },
+  "resize": {
+    "resize": "xterm",
+    "stty size": "Size"
+  },
+  "sndconfig": {
+    "man sndconfig": "Legacy",
+    "aplay -l": "ALSA"
+  },
+  "setconsole": {
+    "busybox setconsole --help": "BusyBox"
+  },
+  "apmd": {
+    "pgrep -x apmd": "PID",
+    "apm -v": "APM"
+  },
+  "fbset": {
+    "fbset -i": "Details"
+  },
+  "rpm": {
+    "rpm -qi bash": "Details",
+    "rpm -ql bash": "Files",
+    "rpm -qf /usr/bin/rpm": "Owning package"
+  },
+  "apt-get": {
+    "apt-get -s install jq": "Dry run",
+    "sudo apt-get update": "Update the index",
+    "sudo apt-get install jq": "Install"
+  },
+  "dpkg": {
+    "dpkg -s bash": "Status",
+    "dpkg -L bash": "Files",
+    "dpkg -S /usr/bin/apt": "Owning package"
+  },
+  "yum": {
+    "yum search nginx": "Search",
+    "yum info nginx": "Details",
+    "sudo yum install nginx": "Install"
+  },
+  "apt": {
+    "apt search nginx": "Search",
+    "apt show nginx": "Details",
+    "sudo apt install nginx": "Install"
+  },
+  "aptitude": {
+    "aptitude search nginx": "Search",
+    "aptitude why libc6": "Dependencies",
+    "aptitude -s install nginx": "Dry run"
+  },
+  "pacman": {
+    "pacman -Ss nginx": "Search",
+    "pacman -Qi bash": "Local",
+    "sudo pacman -S nginx": "Install"
+  },
+  "zypper": {
+    "zypper search nginx": "Search",
+    "zypper info nginx": "Details",
+    "sudo zypper install nginx": "Install"
+  },
+  "emerge": {
+    "emerge --search nginx": "Search",
+    "emerge -pv www-servers/nginx": "Dry run"
+  },
+  "dnf": {
+    "dnf search nginx": "Search",
+    "dnf info nginx": "Details",
+    "sudo dnf install nginx": "Install"
+  },
+  "snap": {
+    "snap list": "List",
+    "snap find vlc": "Search",
+    "snap info vlc": "Details"
+  },
+  "flatpak": {
+    "flatpak list --app": "List",
+    "flatpak search GIMP": "Search",
+    "flatpak run org.gimp.GIMP": "Run"
+  },
+  "bash": {
+    "bash -n script.sh": "Check",
+    "bash script.sh": "Run",
+    "bash -x script.sh": "Trace execution"
+  },
+  "sh": {
+    "sh -n script.sh": "Check",
+    "sh script.sh": "Run",
+    "sh -c 'echo hello'": "One-liner"
+  },
+  "perl": {
+    "perl script.pl": "Run",
+    "perl -pe 's/old/new/g' file.txt": "One-liner"
+  },
+  "python": {
+    "python3 script.py": "Run",
+    "python3 -c 'print(\"hello\")'": "One-liner",
+    "python3 -m venv .venv": "venv"
+  },
+  "gcc": {
+    "gcc -o app main.c": "Build",
+    "gcc -Wall -g -o app main.c": "With debug symbols",
+    "gcc -O2 -o app main.c": "Optimize"
+  },
+  "g++": {
+    "g++ -std=c++17 main.cpp -o app": "C++17",
+    "g++ -Wall -g main.cpp -o app": "With debug symbols"
+  },
+  "make": {
+    "make -n": "Dry run",
+    "make": "Build",
+    "make -j4": "× 4"
+  },
+  "cmake": {
+    "cmake -S . -B build": "Configuration",
+    "cmake --build build": "Build"
+  },
+  "automake": {
+    "automake --add-missing": "Makefile.am → Makefile.in"
+  },
+  "autoconf": {
+    "autoconf": "configure.ac → configure"
+  },
+  "gdb": {
+    "gdb ./app": "Interactive",
+    "gdb --args ./app input.txt": "With arguments",
+    "gdb -ex 'break main' ./app": "main"
+  },
+  "ldd": {
+    "ldd /bin/ls": "Dependencies",
+    "ldd --version": "Version"
+  },
+  "objdump": {
+    "objdump -h main.o": "List",
+    "objdump -f main.o": "Details"
+  },
+  "nm": {
+    "nm main.o": "List",
+    "nm -u main.o": "Undefined symbols"
+  },
+  "readelf": {
+    "readelf -h ./app": "ELF",
+    "readelf -S ./app": "Sections"
+  },
+  "strings": {
+    "strings main.o": "One file",
+    "strings -n 8 main.o": "≥ 8"
+  },
+  "ctags": {
+    "ctags -R src/": "Tree",
+    "ctags -x main.c": "List"
+  },
+  "cscope": {
+    "cscope -Rbq": "Update the index",
+    "cscope -dL -0 main": "main"
+  },
+  "diff3": {
+    "diff3 mine base theirs": "Changes",
+    "diff3 -m mine base theirs": "Merge to stdout"
+  },
+  "svn": {
+    "svn status": "Status",
+    "svn diff": "Changes",
+    "svn log -l 5": "Most recent"
+  },
+  "git": {
+    "git status -sb": "Branch and file status",
+    "git diff": "Unstaged changes",
+    "git diff --cached": "Staged changes"
+  },
+  "cvs": {
+    "cvs status": "Status",
+    "cvs diff -u": "Changes"
+  },
+  "aclocal": {
+    "aclocal -I m4": "aclocal.m4"
+  },
+  "autoheader": {
+    "autoheader": "config.h.in"
+  },
+  "autoreconf": {
+    "autoreconf -i": "Build"
+  },
+  "bison": {
+    "bison -d parser.y": "C + .h"
+  },
+  "expect": {
+    "expect demo.exp": "Run",
+    "expect -c 'spawn echo OK; expect OK'": "One-liner"
+  },
+  "bzip2recover": {
+    "bzip2 -t damaged.bz2": "Check",
+    "bzip2recover damaged.bz2": "Recover blocks"
+  },
+  "uuencode": {
+    "uuencode data.bin data.bin > data.uue": "uuencode",
+    "uuencode -m data.bin data.bin": "Base64"
+  },
+  "uudecode": {
+    "uudecode -o out.bin data.uue": "One file"
+  },
+  "gzexe": {
+    "gzexe ./app-copy": "Create archive",
+    "gzexe -d ./app-copy": "Extract"
+  },
+  "sum": {
+    "sum -r file.txt": "BSD",
+    "sum -s file.txt": "System V"
+  },
+  "md5sum": {
+    "md5sum file.iso": "MD5",
+    "md5sum -c checksums.md5": "Check"
+  },
+  "dump": {
+    "dump -W": "Status"
+  },
+  "restore": {
+    "restore -tf backup.dump": "List",
+    "restore -if backup.dump": "Interactive"
+  },
+  "rmt": {
+    "man 8 rmt": "Manual"
+  },
+  "man": {
+    "man ls": "ls",
+    "man -k copy": "Search",
+    "man 5 passwd": "5 · passwd"
+  },
+  "info": {
+    "info bash": "Bash",
+    "info coreutils ls": "ls"
+  },
+  "whatis": {
+    "whatis ls": "By name",
+    "whatis -w 'passwd*'": "passwd*"
+  },
+  "apropos": {
+    "apropos 'copy file'": "Search",
+    "apropos -s 1 archive": "man 1"
+  },
+  "yes": {
+    "yes | head -n 3": "× 3",
+    "yes hello | head -n 5": "× 5"
+  },
+  "sleep": {
+    "sleep 5": "5 s",
+    "sleep 1m": "1 min",
+    "sleep 0.25": "250 ms"
+  },
+  "bc": {
+    "echo 'scale=4; 1/3' | bc": "1 ÷ 3",
+    "echo 'sqrt(2)' | bc -l": "√2"
+  },
+  "clear": {
+    "clear": "Terminal",
+    "clear -x": "ncurses"
+  },
+  "reset": {
+    "reset": "Terminal",
+    "stty sane": "reset"
+  },
+  "echo": {
+    "echo 'Hello World'": "Plain text",
+    "echo \"$PATH\"": "PATH",
+    "echo -e 'Line1\\nLine2'": "Bash"
+  },
+  "printf": {
+    "printf '%s\\n' 'Hello'": "Plain text",
+    "printf '%03d\\n' 7": "007",
+    "printf '%.2f\\n' 3.14159": "3.14"
+  },
+  "seq": {
+    "seq 5": "1 … 5",
+    "seq 0 2 6": "0, 2, 4, 6"
+  },
+  "history": {
+    "history 10": "× 10",
+    "history | grep 'git'": "Filter"
+  },
+  "xargs": {
+    "find . -name '*.txt' -print0 | xargs -0r wc -l": "Handle spaces in filenames",
+    "seq 6 | xargs -n 2 echo": "Two arguments per call"
+  },
+  "factor": {
+    "factor 84": "84 → 2 × 2 × 3 × 7"
+  },
+  "units": {
+    "units '5 miles' km": "mi → km",
+    "units '1 mile' ft": "mi → ft"
+  },
+  "script": {
+    "script -q -c 'ls -l' session.log": "Log output",
+    "script -q -T timing -c 'date' session.log": "Save timing"
+  },
+  "scriptreplay": {
+    "scriptreplay timing session.log": "1×",
+    "scriptreplay timing session.log 2": "2×"
+  },
+  "xdg-open": {
+    "xdg-open .": "Directory",
+    "xdg-open report.pdf": "PDF"
+  },
+  "poweroff": {
+    "poweroff --help": "systemd"
+  },
+  "access": {
+    "test -r file.txt && echo OK": "-r",
+    "test -w file.txt && echo OK": "-w",
+    "man 1 access": "Manual"
+  },
+  "accton": {
+    "accton --help": "Show options",
+    "lastcomm | head": "Most recent"
+  },
+  "acpi": {
+    "acpi -b": "Battery",
+    "acpi -t": "°C"
+  },
+  "acpid": {
+    "systemctl status acpid": "systemd",
+    "acpi_listen": "Follow new entries"
+  },
+  "addr2line": {
+    "addr2line -fe ./app 0x401120": "ELF"
+  },
+  "agetty": {
+    "agetty --help": "Show options",
+    "pgrep -x agetty": "PID"
+  },
+  "amixer": {
+    "amixer scontrols": "List",
+    "amixer get Master": "Master"
+  },
+  "aplay": {
+    "aplay -l": "Devices",
+    "aplay -L": "PCM"
+  },
+  "aplaymidi": {
+    "aplaymidi -l": "List"
+  },
+  "autoupdate": {
+    "autoupdate - < configure.ac": "stdout"
+  },
+  "banner": {
+    "banner Linux": "ASCII"
+  },
+  "biff": {
+    "biff": "Status",
+    "biff y": "Enable",
+    "biff n": "Disable"
+  },
+  "bzcmp": {
+    "bzcmp a.bz2 b.bz2": "bzip2"
+  },
+  "case": {
+    "case \"$file\" in *.log) echo log ;; *) echo other ;; esac": "*.log"
+  },
+  "cc": {
+    "cc main.c -o app": "Build",
+    "cc -c main.c": ".o"
+  },
+  "chvt": {
+    "fgconsole": "Check",
+    "sudo chvt 2": "TTY 2"
+  },
+  "cpp": {
+    "cpp main.c": "stdout",
+    "cpp -dM /dev/null": "Macros"
+  },
+  "cupsd": {
+    "cupsd -t": "Check",
+    "systemctl status cups": "systemd"
+  },
+  "dc": {
+    "echo '6 7 * p' | dc": "6 × 7"
+  },
+  "dir": {
+    "dir": "List",
+    "dir -a": "All",
+    "dir -lh": "Readable sizes"
+  },
+  "disable": {
+    "zsh -fc disable": "zsh",
+    "enable -n": "Bash"
+  },
+  "domainname": {
+    "domainname": "NIS"
+  },
+  "dos2unix": {
+    "dos2unix -n in.txt out.txt": "CRLF → LF"
+  },
+  "dosfsck": {
+    "dosfsck -n disk.img": "Read only"
+  },
+  "exec": {
+    "(exec date)": "In a subshell"
+  },
+  "fc": {
+    "fc -l -10": "× 10",
+    "fc -ln -5": "Bash"
+  },
+  "fc-cache": {
+    "fc-cache -v ~/.local/share/fonts": "User"
+  },
+  "fc-list": {
+    "fc-list | head": "List",
+    "fc-list ':lang=zh' family": "zh"
+  },
+  "getent": {
+    "getent passwd \"$USER\"": "User",
+    "getent hosts localhost": "IP",
+    "getent group staff": "Group"
+  },
+  "gs": {
+    "gs -dSAFER -o out.pdf -sDEVICE=pdfwrite in.ps": "PS → PDF"
+  },
+  "hash": {
+    "hash": "Bash",
+    "hash ls && hash -t ls": "Full path"
+  },
+  "hexdump": {
+    "hexdump -C -n 64 file.bin": "64 B"
+  },
+  "hostid": {
+    "hostid": "Hexadecimal"
+  },
+  "iconv": {
+    "iconv -l": "List",
+    "iconv -f LATIN1 -t UTF-8 in.txt > out.txt": "Latin-1 → UTF-8"
+  },
+  "import": {
+    "import window.png": "ImageMagick 6",
+    "magick import window.png": "ImageMagick 7"
+  },
+  "install": {
+    "install -d build/bin": "Directory",
+    "install -m 755 app build/bin/app": "755"
+  },
+  "ipcrm": {
+    "ipcs -m": "Check",
+    "ipcrm --help": "Show options"
+  },
+  "ipcs": {
+    "ipcs -m": "RAM",
+    "ipcs -q": "Message queues",
+    "ipcs -u": "Statistics"
+  },
+  "pinky": {
+    "pinky": "List",
+    "pinky -l \"$USER\"": "User"
+  },
+  "ranlib": {
+    "ranlib libdemo.a": "Update the index",
+    "nm -s libdemo.a": "Check"
+  },
+  "rev": {
+    "echo abc | rev": "abc → cba",
+    "rev file.txt": "One file"
+  }
+}

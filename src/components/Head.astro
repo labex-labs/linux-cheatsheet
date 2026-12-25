@@ -1,0 +1,57 @@
+---
+import { canonical, locales, translations, type Locale, type categories } from '../lib/data'
+import InitialTheme from './InitialTheme.astro'
+
+interface Props { lang: Locale; groups: ReturnType<typeof categories> }
+const { lang, groups } = Astro.props
+const t = translations[lang]
+const url = canonical(lang)
+const image = 'https://cdn.jsdelivr.net/gh/labex-labs/files@master/images/linux-commands-open-graph.png'
+const commands = groups.flatMap(group => group.commands)
+const website = { '@type': 'WebSite', name: t.title, url, inLanguage: lang }
+const structuredData = [
+  {
+    '@context': 'https://schema.org', ...website, description: t.description,
+    publisher: { '@type': 'Organization', name: 'LabEx', url: 'https://labex.io' },
+  },
+  {
+    '@context': 'https://schema.org', '@type': 'CollectionPage',
+    name: t.h1, description: t.description, url, inLanguage: lang,
+    isPartOf: website, about: { '@type': 'Thing', name: 'Linux Commands' },
+    mainEntity: {
+      '@type': 'ItemList', name: t.h1, numberOfItems: commands.length,
+      itemListElement: commands.slice(0, 20).map(({ link, name }, i) => ({
+        '@type': 'ListItem', position: i + 1, url: link, name,
+      })),
+    },
+  },
+]
+---
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=5" />
+<title>{t.title}</title>
+<meta name="description" content={t.description} />
+<meta name="keywords" content={t.keywords} />
+<meta name="robots" content="index, follow" />
+<meta name="googlebot" content="index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1" />
+<link rel="canonical" href={url} />
+{locales.map(locale => <link rel="alternate" hreflang={locale} href={canonical(locale)} />)}
+<link rel="icon" href="/favicon.ico" />
+<meta property="og:type" content="website" />
+<meta property="og:title" content={t.og_title} />
+<meta property="og:description" content={t.og_description} />
+<meta property="og:url" content={url} />
+<meta property="og:site_name" content="LabEx" />
+<meta property="og:locale" content={lang} />
+{locales.filter(l => l !== lang).map(l => <meta property="og:locale:alternate" content={l} />)}
+<meta property="og:image" content={image} />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content={t.og_title} />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content={t.twitter_title} />
+<meta name="twitter:description" content={t.twitter_description} />
+<meta name="twitter:image" content={image} />
+<script type="application/ld+json" set:html={JSON.stringify(structuredData).replaceAll('<', '\\u003c')} />
+<link rel="preload" href="/fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
+<InitialTheme />

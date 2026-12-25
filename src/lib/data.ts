@@ -1,78 +1,35 @@
-import { LinuxCommandsData, CommandsData } from '@/types';
-import data from '@/../public/linux-commands-data.json';
-import dataWithExample from '@/../public/linux-commands-data-with-example.json';
+import { readFileSync } from 'node:fs'
+import type catalog from '../../public/linux-commands-data.json'
+import searchHints from './hints.json'
+import quick from './quick.json'
+import cards from './examples.json'
 
-let cachedData: LinuxCommandsData | null = null;
-let cachedDataWithExample: { commands: CommandsData } | null = null;
+// The page and downloadable sample catalog share the same command lines.
+const examples: Record<string, Record<string, string>> = cards
+export const { meta, commands, translations, language_map }: typeof catalog =
+  JSON.parse(readFileSync('public/linux-commands-data.json', 'utf8'))
 
-export function getLinuxCommandsData(): LinuxCommandsData {
-  if (!cachedData) {
-    cachedData = data as LinuxCommandsData;
-  }
-  return cachedData;
-}
+export type Locale = keyof typeof translations
+export const locales = meta.languages as Locale[]
+export const pathFor = (lang: Locale) => lang === 'en' ? '/' : '/' + lang
+export const collectionUrl = (lang: Locale) => 'https://labex.io/cheatsheets' + pathFor(lang)
+export const canonical = (lang: Locale) => meta.base_url + (lang === 'en' ? '' : '/' + lang)
+export const pdfUrl = (lang: Locale) => lang === 'en' ? meta.pdf_url
+  : new URL(lang + '/linux-cheatsheet.pdf', meta.pdf_url).href
+export const base = meta.base_url
 
-export function getLinuxCommandsDataWithExample(): { commands: CommandsData } {
-  if (!cachedDataWithExample) {
-    cachedDataWithExample = dataWithExample as unknown as { commands: CommandsData };
-  }
-  return cachedDataWithExample;
-}
-
-export function getCommandsByLang(lang: string) {
-  const data = getLinuxCommandsData();
-  const dataWithExample = getLinuxCommandsDataWithExample();
-  const langCommands = data.commands[lang] || data.commands.en;
-
-  const aliasToExampleMap = new Map<string, string[]>();
-  dataWithExample.commands.en.forEach((category) => {
-    category.commands.forEach((cmd) => {
-      if (cmd.example && cmd.example.length > 0) {
-        aliasToExampleMap.set(cmd.alias, cmd.example);
-      }
-    });
-  });
-
-  if (lang === 'en') {
-    return langCommands.map((category) => ({
-      ...category,
-      commands: category.commands.map((cmd) => {
-        const example = aliasToExampleMap.get(cmd.alias);
-        return example ? { ...cmd, example } : cmd;
-      }),
-    }));
-  }
-
-  return langCommands
-    .map((category) => ({
-      ...category,
-      commands: category.commands.map((cmd) => {
-        const example = aliasToExampleMap.get(cmd.alias);
-        return {
-          ...cmd,
-          ...(example ? { example } : {}),
-        };
-      }),
-    }))
-    .filter((category) => category.commands.length > 0);
-}
-
-export function getTranslationsByLang(lang: string) {
-  const data = getLinuxCommandsData();
-  return data.translations[lang] || data.translations.en;
-}
-
-export function getAllLanguages() {
-  const data = getLinuxCommandsData();
-  return data.meta.languages;
-}
-
-export function getBaseUrl() {
-  const data = getLinuxCommandsData();
-  return data.meta.base_url;
-}
-
-export function getPdfUrl() {
-  const data = getLinuxCommandsData();
-  return data.meta.pdf_url;
+export function categories(lang: Locale) {
+  const hints: Record<string, string | undefined> = searchHints[lang]
+  const { summary, actions }: Record<'summary' | 'actions', Record<string, string>> = quick[lang]
+  return commands[lang].map(group => ({
+    title: group.category,
+    commands: group.commands.map(command => ({
+      ...command,
+      hint: hints[command.name],
+      summary: summary[command.name],
+      examples: Object.entries(examples[command.name]).map(([code, label]) => ({
+        code, label: actions[label] ?? label,
+      })),
+    })),
+  }))
 }

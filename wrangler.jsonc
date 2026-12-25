@@ -1,18 +1,11 @@
-/**
- * For more details on how to configure Wrangler, refer to:
- * https://developers.cloudflare.com/workers/wrangler/configuration/
- */ {
+{
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "linux-cheatsheet",
-  "main": ".open-next/worker.js",
   "compatibility_date": "2025-10-08",
-  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
   "assets": {
-    "binding": "ASSETS",
-    "directory": ".open-next/assets"
+    "directory": "./dist",
+    "html_handling": "auto-trailing-slash",
+    "not_found_handling": "404-page"
   },
-  "observability": {
-    "enabled": true
-  },
-  "upload_source_maps": true
+  "observability": { "enabled": true }
 }
