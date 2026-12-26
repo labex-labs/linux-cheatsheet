@@ -1,0 +1,64 @@
+---
+import type { Locale } from '../lib/data'
+import labels from '../lib/challenge-ui.json'
+import ui from '../lib/ui.json'
+import Icon from './Icon.astro'
+
+interface Props { lang: Locale }
+const { lang } = Astro.props
+const t = labels[lang]
+---
+<div id="challenge" hidden data-labels={JSON.stringify(t)}>
+  <button class="pill quiz-toggle" title={t.title} aria-label={t.title} aria-haspopup="dialog" aria-controls="quiz-body">
+    <svg aria-hidden="true" width="24" height="18" viewBox="0 0 24 18" fill="currentColor">
+      <path fill-rule="evenodd" d="M4 1h16v2h2v4h2v10h-6v-2h-2v-2H8v2H6v2H0V7h2V3h2zM6 4v2H4v2h2v2h2V8h2V6H8V4zm12 1v2h2V5zm-4 3v2h2V8z"/>
+    </svg>
+    <span>{t.title}</span>
+  </button>
+  <dialog id="quiz-body" aria-label={t.title}>
+    <div class="quiz-panel">
+      <button class="round quiz-close" aria-label={t.close} title={t.close}><Icon name="close" size={20}/></button>
+      <div class="run-game" hidden>
+        <div class="quiz-heading">
+          <span class="quiz-progress"></span>
+          <span class="quiz-clock"><Icon name="clock" size={18}/><span role="timer"></span></span>
+        </div>
+        <h2 id="quiz-prompt" aria-live="polite"></h2>
+        <code id="quiz-command" aria-live="polite"></code>
+        <div class="quiz-choices" role="group" aria-labelledby="quiz-prompt" aria-describedby="quiz-command">
+          {[1,2,3].map(n => <button aria-keyshortcuts={String(n)}><kbd aria-hidden="true">{n}</kbd><span></span></button>)}
+        </div>
+      </div>
+      <div class="run-end" hidden>
+        <div class="run-summary" aria-live="polite"><strong></strong><span></span></div>
+        <form class="run-form" hidden>
+          <input required autocomplete="nickname" aria-label={t.nick} placeholder={t.nick} maxlength="32" />
+          <button class="pill">{t.submit}</button>
+        </form>
+        <p class="run-message" aria-live="polite"></p>
+      </div>
+      <section class="run-board">
+        <h2><Icon name="cup" size={23}/>{t.board}</h2>
+        <ol></ol>
+        <p></p>
+        <button hidden aria-expanded="false"></button>
+      </section>
+      <div class="run-actions">
+        <button class="pill run-start" autofocus><Icon name="play" size={16}/><span>{t.start}</span><small>{t.count}</small></button>
+        <button class="run-practice" hidden></button>
+      </div>
+      <details class="run-review" hidden>
+        <summary>{t.review}<Icon name="down" size={16}/></summary>
+        <div class="examples"></div>
+        <template>
+          <div class="snippet">
+            <small></small><code></code>
+            <button title={ui[lang].copy} aria-label={ui[lang].copy}></button>
+          </div>
+        </template>
+      </details>
+      <div class="run-error" hidden><span></span><button class="pill">{t.retry}</button></div>
+      <div class="quiz-notice" role="status"></div>
+    </div>
+  </dialog>
+</div>

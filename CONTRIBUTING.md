@@ -12,6 +12,7 @@ Start with the [local setup](README.md#run-locally). Search for the command name
 | Shell examples and their English labels | [Examples](src/lib/examples.json) |
 | Short summaries and translations of example labels | [Card text](src/lib/quick.json) |
 | Extra search terms for the sample catalog | [Search hints](src/lib/hints.json) |
+| Quiz questions and labels | [Question bank](src/lib/challenges.ts) and [quiz interface](src/lib/challenge-ui.json) |
 | Navigation, buttons and messages | [Interface](src/lib/ui.json), [footer](src/lib/footer.json) and [course](src/lib/course.ts) |
 
 To fix a `find` example, edit its command line under `find` in [examples.json](src/lib/examples.json). The change applies to all nine languages. If the label changes, update its key in each language’s `actions` map. Check for other examples that share the old label before removing it. Technical labels such as `IPv4` can stay untranslated.

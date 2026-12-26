@@ -1,3 +1,4 @@
+import { initChallenge } from './challenge'
 import { rank, normalize } from './search'
 
 const root = document.documentElement
@@ -14,7 +15,7 @@ const course = document.querySelector<HTMLElement>('.course')!
 const header = document.querySelector('header')!
 const tools = document.querySelector<HTMLElement>('.tools')!
 
-const compact = matchMedia('(max-width: 540px)')
+const compact = matchMedia('(max-width: 540px), (min-width: 941px) and (max-width: 1250px)')
 function updatePlaceholder() {
   query.placeholder = compact.matches ? query.dataset.short! : query.ariaLabel!
 }
@@ -68,17 +69,25 @@ window.addEventListener('scroll', highlight, { passive: true })
 window.addEventListener('resize', highlight)
 listing.addEventListener('toggle', highlight, true)
 
+const suggest = initChallenge()
+
 function filter() {
   const wasPinned = tools.getBoundingClientRect().top <= header.offsetHeight + 1
   const text = query.value.trim()
   if (location.hash) history.replaceState(null, '', location.pathname + location.search)
   const words = text ? text.split(/\s+/).map(word => word.startsWith('-') ? word : normalize(word)) : []
   let hits = 0
+  let topScore = Infinity
+  let topName = ''
   for (const { section, links, cards, count } of groups) {
     let best = Infinity
     let matches = 0
     for (const item of cards) {
       const score = rank(item, words)
+      if (score < topScore) {
+        topScore = score
+        topName = item.name
+      }
       item.card.hidden = !Number.isFinite(score)
       item.card.style.order = item.card.hidden || !text ? '' : String(score)
       if (!item.card.hidden) matches++
@@ -98,6 +107,7 @@ function filter() {
   clear.hidden = !query.value
   output.textContent = text ? hits + ' / ' + commandCount : initialCount
   empty.hidden = hits > 0
+  suggest(text.length >= 2 ? topName : '')
   if (wasPinned) listing.scrollIntoView()
   highlight()
 }
@@ -114,7 +124,7 @@ if (query.value) filter()
 else highlight()
 
 document.addEventListener('keydown', event => {
-  if (event.isComposing) return
+  if (event.isComposing || (event.target as Element).closest('dialog')) return
   if ((event.key === '/' && event.target !== query && !event.metaKey && !event.ctrlKey)
     || ((event.metaKey || event.ctrlKey) && event.key.toLowerCase() === 'k')) {
     event.preventDefault()
@@ -145,22 +155,26 @@ document.addEventListener('click', event => {
 })
 
 let feedback: number
-listing.addEventListener('click', async event => {
+let lastMessage = notice
+document.querySelector('main')!.addEventListener('click', async event => {
   const button = (event.target as Element).closest<HTMLButtonElement>('.snippet button')
   if (!button) return
   const code = button.previousElementSibling!
+  const message = button.closest('dialog')?.querySelector<HTMLElement>('[role=status]') ?? notice
+  lastMessage.textContent = ''
+  lastMessage = message
   try {
     await navigator.clipboard.writeText(code.textContent!)
-    listing.querySelector('.copied')?.classList.remove('copied')
+    document.querySelector('.snippet .copied')?.classList.remove('copied')
     button.classList.add('copied')
-    notice.textContent = listing.dataset.copied!
+    message.textContent = listing.dataset.copied!
   } catch {
     window.getSelection()?.selectAllChildren(code)
-    notice.textContent = listing.dataset.failed!
+    message.textContent = listing.dataset.failed!
   }
   clearTimeout(feedback)
   feedback = window.setTimeout(() => {
-    listing.querySelector('.copied')?.classList.remove('copied')
-    notice.textContent = ''
+    document.querySelector('.snippet .copied')?.classList.remove('copied')
+    message.textContent = ''
   }, 1500)
 })

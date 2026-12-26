@@ -4,6 +4,7 @@ import { COURSE, COURSE_I18N } from '../lib/course'
 import ui from '../lib/ui.json'
 import Head from '../components/Head.astro'
 import Icon from '../components/Icon.astro'
+import Challenge from '../components/Challenge.astro'
 import Footer from '../components/Footer.astro'
 import '../styles/site.css'
 
@@ -87,6 +88,7 @@ const courseUrl = labex + '/courses/' + COURSE.alias
         <a class="pill download" href={pdfUrl(lang)} target="_blank" rel="noopener">
           <Icon name="download" />{t.download_pdf}
         </a>
+        <Challenge {lang} />
       </div>
       <a class="course" data-course="card" href={courseUrl} target="_blank" rel="noopener" title={course.description}>
         <img src={COURSE.cover} alt="" width="1400" height="720" fetchpriority="high" />

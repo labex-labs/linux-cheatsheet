@@ -6,7 +6,7 @@ Look up **491 Linux commands** across 13 categories in nine languages. Each card
 
 Press `/` or `Ctrl+K` (`⌘K` on macOS) to search. Try a command like `find`, an option like `-mtime`, or a task like `port 8080`. Expand the summary for more detail. Press `Esc` in the search box to clear it.
 
-[![Linux Commands Cheat Sheet homepage with search, the category index and six file command cards](docs/images/homepage.png)](https://linux-commands.labex.io/)
+[![Linux Commands Cheat Sheet homepage with search, Play Quiz, the category index and six file command cards](docs/images/homepage.png)](https://linux-commands.labex.io/)
 
 ## Quick reference
 
@@ -34,7 +34,7 @@ Examples use Bash syntax. Tools and options vary by distribution. Check paths, d
 
 ## Run locally
 
-Use Node.js 24 and the pnpm version pinned in [package.json](package.json). Local development requires no Cloudflare account or environment file.
+Use Node.js 24 and the pnpm version pinned in [package.json](package.json). The reference runs without a Cloudflare account or environment file.
 
 ```sh
 git clone https://github.com/labex-labs/linux-cheatsheet.git
@@ -48,9 +48,33 @@ Open [localhost:4321](http://localhost:4321/). Astro renders the full reference 
 | Command | Purpose |
 | --- | --- |
 | `pnpm check` | Check Astro and TypeScript |
-| `pnpm test` | Build the site and verify all nine languages, search, links and metadata |
+| `pnpm test` | Build and test all nine languages, search, links, metadata and the quiz |
 | `pnpm build` | Write the static site to `dist/` |
-| `pnpm preview --port 8790` | Build and serve a [local Workers preview](http://localhost:8790/) with Wrangler |
+| `pnpm preview` | Build and serve a [local Workers preview](http://localhost:8790/) with Wrangler |
+
+## Linux quiz
+
+Select **Play Quiz** to see the all-time top ten. Press **Start game** to start the clock. Answer ten questions with the buttons or keys 1–3. Each correct answer earns one point. Faster times break ties. All languages share the same questions, which rotate at midnight UTC. A round in progress keeps its original questions.
+
+After finishing, review mistakes and see where your score would place. Posting is optional and displays your nickname and a flag if Cloudflare can estimate your country or region. The leaderboard stores the country code and omits the IP address. Searching for a supported command also offers three practice questions outside the rankings.
+
+### Local preview
+
+For a local game preview, generate a local secret once and start Wrangler. The Astro dev server also forwards game calls to this preview on port 8790.
+
+```sh
+test -f .dev.vars || (umask 077 && node -e "console.log('GAME_SECRET='+require('node:crypto').randomBytes(32).toString('hex'))" > .dev.vars)
+pnpm preview
+```
+
+### Worker configuration
+
+Wrangler simulates `GAME_KV` locally. Production uses `LINUX_COMMANDS_GAME_KV`. Set a separate random `GAME_SECRET` of at least 32 characters on the Worker before the first deployment.
+
+- The Worker signs game tickets, checks answers and measures time between the start and finish requests. Network latency at those two boundaries can affect the result. Tickets expire after 15 minutes. Zero scores and runs under 2.5 seconds are ineligible.
+- An anonymous HttpOnly cookie renews for one year when a game starts. Clearing cookies or switching browsers creates a new identity. This casual game cannot guarantee one entry per person or globally single-use tickets.
+- Only submitted personal bests that qualify for the top ten write to KV. Scores have no expiration. A successful write replaces the superseded personal best or displaced tenth place.
+- Each edge location caches the top ten for five minutes. A miss reads sorted key metadata in pages of 32 until ten distinct players are found or the list ends. Concurrent submissions and propagation delays can temporarily change rankings. Expanding the list requires no additional request.
 
 ## Contributing
 

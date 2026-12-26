@@ -1,0 +1,111 @@
+import type { Locale } from './data'
+
+type Three = [string, string, string]
+type Topic = {
+  pattern: string
+  options: Three
+  prompts: Record<Locale, Three>
+}
+
+// Each option answers the prompt at the same index in every language.
+export const topics: Topic[] = [
+  { pattern: "grep ? 'error' app.log", options: ['-i', '-v', '-n'], prompts: {
+    en: ['Ignore case', 'Show non-matching lines', 'Show line numbers'],
+    zh: ['搜索时忽略大小写', '只显示不匹配的行', '显示行号'],
+    ja: ['大文字と小文字を区別しない', '一致しない行だけを表示', '行番号を表示'],
+    ko: ['대소문자 무시', '일치하지 않는 줄만 표시', '줄 번호 표시'],
+    ru: ['Без учёта регистра', 'Строки без совпадений', 'Показать номера строк'],
+    es: ['Ignorar mayúsculas y minúsculas', 'Líneas sin coincidencias', 'Mostrar números de línea'],
+    fr: ['Ignorer la casse', 'Lignes sans correspondance', 'Afficher les numéros de ligne'],
+    pt: ['Ignorar maiúsculas e minúsculas', 'Linhas sem correspondência', 'Mostrar números de linha'],
+    de: ['Groß- und Kleinschreibung ignorieren', 'Zeilen ohne Treffer', 'Zeilennummern anzeigen'],
+  }},
+  { pattern: 'wc ? file.txt', options: ['-l', '-w', '-c'], prompts: {
+    en: ['Count lines', 'Count words', 'Count bytes'],
+    zh: ['统计行数', '统计单词数', '统计字节数'],
+    ja: ['行数を数える', '単語数を数える', 'バイト数を数える'],
+    ko: ['줄 수 세기', '단어 수 세기', '바이트 수 세기'],
+    ru: ['Подсчитать строки', 'Подсчитать слова', 'Подсчитать байты'],
+    es: ['Contar líneas', 'Contar palabras', 'Contar bytes'],
+    fr: ['Compter les lignes', 'Compter les mots', 'Compter les octets'],
+    pt: ['Contar linhas', 'Contar palavras', 'Contar bytes'],
+    de: ['Zeilen zählen', 'Wörter zählen', 'Bytes zählen'],
+  }},
+  { pattern: 'ls ?', options: ['-a', '-l', '-S'], prompts: {
+    en: ['Include hidden files', 'Show a detailed listing', 'Sort by size, largest first'],
+    zh: ['列出隐藏文件', '显示文件详细信息', '按文件大小降序排列'],
+    ja: ['隠しファイルも表示', '詳細を一覧表示', 'サイズの大きい順に表示'],
+    ko: ['숨김 파일 포함', '파일 상세 정보 표시', '크기 내림차순 정렬'],
+    ru: ['Включить скрытые файлы', 'Подробный список', 'Сначала большие файлы'],
+    es: ['Incluir archivos ocultos', 'Mostrar detalles', 'De mayor a menor tamaño'],
+    fr: ['Inclure les fichiers cachés', 'Afficher les détails', 'Trier par taille décroissante'],
+    pt: ['Incluir arquivos ocultos', 'Mostrar detalhes', 'Do maior para o menor'],
+    de: ['Versteckte Dateien anzeigen', 'Details anzeigen', 'Größte Dateien zuerst'],
+  }},
+  { pattern: 'cd ?', options: ['..', '~', '/'], prompts: {
+    en: ['Go up one directory', 'Go to your home directory', 'Go to the root directory'],
+    zh: ['返回上一级目录', '回到自己的主目录', '进入根目录'],
+    ja: ['1つ上のディレクトリへ移動', 'ホームディレクトリへ移動', 'ルートディレクトリへ移動'],
+    ko: ['상위 디렉터리로 이동', '홈 디렉터리로 이동', '루트 디렉터리로 이동'],
+    ru: ['На уровень выше', 'В домашний каталог', 'В корневой каталог'],
+    es: ['Subir un directorio', 'Ir al directorio personal', 'Ir al directorio raíz'],
+    fr: ['Remonter d’un répertoire', 'Aller au répertoire personnel', 'Aller à la racine'],
+    pt: ['Subir um diretório', 'Ir para a pasta pessoal', 'Ir para a raiz'],
+    de: ['Eine Ebene nach oben', 'Ins eigene Home-Verzeichnis', 'Ins Wurzelverzeichnis'],
+  }},
+  { pattern: '? app.log', options: ['cat', 'head', 'tail'], prompts: {
+    en: ['Print the entire log', 'Show the first 10 lines', 'Show the last 10 lines'],
+    zh: ['输出完整的日志文件', '只查看日志的前 10 行', '只查看日志的最后 10 行'],
+    ja: ['ログ全体を表示', '先頭の10行を表示', '末尾の10行を表示'],
+    ko: ['전체 로그 출력', '처음 10줄 표시', '마지막 10줄 표시'],
+    ru: ['Весь журнал', 'Первые 10 строк', 'Последние 10 строк'],
+    es: ['Mostrar todo el registro', 'Ver las primeras 10 líneas', 'Ver las últimas 10 líneas'],
+    fr: ['Afficher tout le journal', 'Afficher les 10 premières lignes', 'Afficher les 10 dernières lignes'],
+    pt: ['Mostrar o log inteiro', 'Ver as primeiras 10 linhas', 'Ver as últimas 10 linhas'],
+    de: ['Ganzes Protokoll ausgeben', 'Die ersten 10 Zeilen anzeigen', 'Die letzten 10 Zeilen anzeigen'],
+  }},
+  { pattern: 'find . -type ?', options: ['f', 'd', 'l'], prompts: {
+    en: ['Find regular files only', 'Find directories only', 'Find symbolic links only'],
+    zh: ['只查找普通文件', '只查找目录', '只查找符号链接'],
+    ja: ['通常ファイルだけを検索', 'ディレクトリだけを検索', 'シンボリックリンクだけを検索'],
+    ko: ['일반 파일만 찾기', '디렉터리만 찾기', '심볼릭 링크만 찾기'],
+    ru: ['Найти только обычные файлы', 'Найти только каталоги', 'Найти только символьные ссылки'],
+    es: ['Buscar solo archivos normales', 'Buscar solo directorios', 'Buscar solo enlaces simbólicos'],
+    fr: ['Trouver les fichiers ordinaires', 'Trouver les répertoires', 'Trouver les liens symboliques'],
+    pt: ['Buscar apenas arquivos comuns', 'Buscar apenas diretórios', 'Buscar apenas links simbólicos'],
+    de: ['Nur reguläre Dateien finden', 'Nur Verzeichnisse finden', 'Nur symbolische Links finden'],
+  }},
+  { pattern: '? notes.txt draft.txt', options: ['cp', 'mv', 'cat'], prompts: {
+    en: ['Copy notes.txt to draft.txt', 'Rename notes.txt to draft.txt', 'Print both files in order'],
+    zh: ['将 notes.txt 复制为 draft.txt', '把 notes.txt 重命名为 draft.txt', '依次输出两个文件的内容'],
+    ja: ['notes.txt を draft.txt にコピー', 'notes.txt を draft.txt に改名', '両ファイルの内容を順番に表示'],
+    ko: ['notes.txt를 draft.txt로 복사', 'notes.txt를 draft.txt로 이름 변경', '두 파일 내용을 순서대로 출력'],
+    ru: ['Скопировать notes.txt в draft.txt', 'Переименовать notes.txt в draft.txt', 'Вывести оба файла по порядку'],
+    es: ['Copiar notes.txt a draft.txt', 'Renombrar notes.txt a draft.txt', 'Mostrar ambos archivos en orden'],
+    fr: ['Copier notes.txt vers draft.txt', 'Renommer notes.txt en draft.txt', 'Afficher les deux fichiers dans l’ordre'],
+    pt: ['Copiar notes.txt para draft.txt', 'Renomear notes.txt para draft.txt', 'Exibir os arquivos em ordem'],
+    de: ['notes.txt nach draft.txt kopieren', 'notes.txt in draft.txt umbenennen', 'Beide Dateien nacheinander ausgeben'],
+  }},
+  { pattern: '? demo', options: ['mkdir', 'cd', 'touch'], prompts: {
+    en: ['Create a directory called demo', 'Enter the demo directory', 'Create an empty file called demo'],
+    zh: ['新建名为 demo 的目录', '进入 demo 目录', '新建名为 demo 的空文件'],
+    ja: ['demo ディレクトリを作成', 'demo ディレクトリに移動', '空のファイル demo を作成'],
+    ko: ['demo 디렉터리 만들기', 'demo 디렉터리로 이동', 'demo라는 빈 파일 만들기'],
+    ru: ['Создать каталог demo', 'Перейти в каталог demo', 'Создать пустой файл demo'],
+    es: ['Crear el directorio demo', 'Entrar en el directorio demo', 'Crear un archivo vacío llamado demo'],
+    fr: ['Créer le répertoire demo', 'Entrer dans le répertoire demo', 'Créer un fichier vide nommé demo'],
+    pt: ['Criar o diretório demo', 'Entrar no diretório demo', 'Criar um arquivo vazio chamado demo'],
+    de: ['Verzeichnis demo erstellen', 'Ins Verzeichnis demo wechseln', 'Leere Datei demo erstellen'],
+  }},
+  { pattern: '?', options: ['pwd', 'ls', 'whoami'], prompts: {
+    en: ['Print the current directory path', 'List files in this directory', 'Print your username'],
+    zh: ['显示当前目录的完整路径', '列出当前目录的内容', '显示当前用户名'],
+    ja: ['現在のディレクトリのパスを表示', 'ディレクトリの内容を一覧表示', 'ユーザー名を表示'],
+    ko: ['현재 디렉터리 경로 출력', '디렉터리 내용 나열', '사용자 이름 출력'],
+    ru: ['Путь к текущему каталогу', 'Содержимое каталога', 'Имя пользователя'],
+    es: ['Mostrar la ruta actual', 'Listar el contenido del directorio', 'Mostrar tu nombre de usuario'],
+    fr: ['Afficher le chemin courant', 'Lister le contenu du répertoire', 'Afficher votre nom d’utilisateur'],
+    pt: ['Mostrar o caminho atual', 'Listar o conteúdo do diretório', 'Mostrar seu nome de usuário'],
+    de: ['Aktuellen Verzeichnispfad anzeigen', 'Verzeichnisinhalt auflisten', 'Benutzernamen anzeigen'],
+  }},
+]
