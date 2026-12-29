@@ -84,4 +84,4 @@ Found an incorrect flag, a broken link or a translation that could be clearer? [
 
 The source code, documentation and command data are available under the [MIT License](LICENSE). DM Sans is distributed under the [SIL Open Font License 1.1](public/fonts/dm-sans-OFL.txt).
 
-LabEx branding, logos and course artwork are excluded from the MIT license, including where they appear in screenshots. Third-party marks belong to their respective owners.
+LabEx branding, logos and course artwork are excluded from the MIT license, including where they appear in screenshots. Third-party marks belong to their respective owners. The [sharing image](public/linux-commands-open-graph.png) features Tux by Larry Ewing, via [SVG Logos](https://github.com/gilbarbara/logos).

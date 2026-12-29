@@ -1,5 +1,7 @@
 {
   "en": {
+    "pdfHint": "Free PDF. No sign-in required.",
+    "imageAlt": "Linux Commands Cheat Sheet with Tux, the Linux mascot",
     "siteName": "Linux Commands",
     "switchSheets": "Switch cheat sheets",
     "allSheets": "All cheat sheets",
@@ -23,6 +25,8 @@
     "labels": ["Files & directories", "Text processing", "System monitoring", "Users & permissions", "Networking", "Disks & filesystems", "Archives", "Processes", "Configuration", "Packages", "Scripting", "Backups", "Other utilities"]
   },
   "zh": {
+    "pdfHint": "免费下载中文版 PDF，无需登录。",
+    "imageAlt": "Linux 命令速查表英文封面，配有 Linux 吉祥物 Tux",
     "siteName": "Linux 命令",
     "switchSheets": "切换速查表",
     "allSheets": "全部速查表",
@@ -46,6 +50,8 @@
     "labels": ["文件与目录", "文本处理", "系统监控", "用户与权限", "网络通信", "磁盘与文件系统", "压缩与归档", "进程管理", "系统配置", "软件包管理", "脚本与编程", "备份", "其他工具"]
   },
   "ja": {
+    "pdfHint": "日本語版 PDF は無料です。ログインは不要です。",
+    "imageAlt": "Linux コマンドチートシートの英語版表紙とマスコットの Tux",
     "siteName": "Linux コマンド",
     "switchSheets": "チートシートを切り替える",
     "allSheets": "すべてのチートシート",
@@ -69,6 +75,8 @@
     "labels": ["ファイルとディレクトリ", "テキスト処理", "システム監視", "ユーザーと権限", "ネットワーク", "ディスクとファイルシステム", "圧縮とアーカイブ", "プロセス", "システム設定", "パッケージ", "スクリプト", "バックアップ", "その他のツール"]
   },
   "ko": {
+    "pdfHint": "로그인 없이 한국어 PDF를 무료로 다운로드하세요.",
+    "imageAlt": "리눅스 마스코트 Tux가 있는 리눅스 명령어 치트 시트 영문 표지",
     "siteName": "Linux 명령어",
     "switchSheets": "치트 시트 전환",
     "allSheets": "전체 치트 시트",
@@ -92,6 +100,8 @@
     "labels": ["파일 및 디렉터리", "텍스트 처리", "시스템 모니터링", "사용자 및 권한", "네트워크", "디스크 및 파일 시스템", "압축 및 보관", "프로세스", "시스템 설정", "패키지", "스크립트", "백업", "기타 도구"]
   },
   "ru": {
+    "pdfHint": "Бесплатный PDF на русском языке без входа в аккаунт.",
+    "imageAlt": "Английская обложка шпаргалки по командам Linux с пингвином Таксом",
     "siteName": "Команды Linux",
     "switchSheets": "Выбрать шпаргалку",
     "allSheets": "Все шпаргалки",
@@ -115,6 +125,8 @@
     "labels": ["Файлы и каталоги", "Обработка текста", "Мониторинг", "Права доступа", "Сеть", "Диски и ФС", "Архивация", "Процессы", "Настройки", "Пакеты", "Скрипты", "Резервные копии", "Другие утилиты"]
   },
   "es": {
+    "pdfHint": "PDF gratis en español sin iniciar sesión.",
+    "imageAlt": "Portada en inglés de la guía de comandos de Linux con Tux, la mascota de Linux",
     "siteName": "Comandos de Linux",
     "switchSheets": "Cambiar de guía",
     "allSheets": "Todas las guías",
@@ -138,6 +150,8 @@
     "labels": ["Archivos y carpetas", "Texto", "Supervisión", "Usuarios y permisos", "Redes", "Discos y sistemas de archivos", "Compresión", "Procesos", "Configuración", "Paquetes", "Scripts", "Copias de seguridad", "Otras utilidades"]
   },
   "fr": {
+    "pdfHint": "Téléchargez le PDF en français gratuitement sans vous connecter.",
+    "imageAlt": "Couverture en anglais de l’aide-mémoire des commandes Linux avec Tux",
     "siteName": "Commandes Linux",
     "switchSheets": "Changer de fiche",
     "allSheets": "Toutes les fiches",
@@ -161,6 +175,8 @@
     "labels": ["Fichiers et dossiers", "Traitement de texte", "Surveillance", "Utilisateurs et droits", "Réseau", "Disques et fichiers", "Archivage", "Processus", "Configuration", "Paquets", "Scripts", "Sauvegardes", "Autres outils"]
   },
   "pt": {
+    "pdfHint": "PDF grátis em português sem fazer login.",
+    "imageAlt": "Capa em inglês da folha de referência de comandos Linux com o pinguim Tux",
     "siteName": "Comandos do Linux",
     "switchSheets": "Trocar de guia",
     "allSheets": "Todos os guias",
@@ -184,6 +200,8 @@
     "labels": ["Arquivos e pastas", "Texto", "Monitoramento", "Usuários e permissões", "Redes", "Discos e sistemas de arquivos", "Compactação", "Processos", "Configuração", "Pacotes", "Scripts", "Backups", "Outros utilitários"]
   },
   "de": {
+    "pdfHint": "Gratis-PDF auf Deutsch ohne Anmeldung.",
+    "imageAlt": "Englisches Titelbild des Linux-Befehlsblatts mit dem Pinguin Tux",
     "siteName": "Linux-Befehle",
     "switchSheets": "Spickzettel wechseln",
     "allSheets": "Alle Spickzettel",

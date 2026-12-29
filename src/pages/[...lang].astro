@@ -85,7 +85,7 @@ const courseUrl = labex + '/courses/' + COURSE.alias
             </details>
           </div>
         </div>
-        <a class="pill download" href={pdfUrl(lang)} target="_blank" rel="noopener">
+        <a class="pill download" href={pdfUrl(lang)} hreflang={lang} title={labels.pdfHint} target="_blank" rel="noopener">
           <Icon name="download" />{t.download_pdf}
         </a>
         <Challenge {lang} />

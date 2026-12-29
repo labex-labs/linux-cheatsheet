@@ -41,6 +41,20 @@ test('every command has one to three labeled, single-line examples', () => {
 
 const url = lang => meta.base_url + (lang === 'en' ? '' : '/' + lang)
 const alternates = Object.fromEntries(meta.languages.map(lang => [lang, url(lang)]))
+const languageLinks = { ...alternates, 'x-default': url('en') }
+const image = meta.base_url + '/linux-commands-open-graph.png'
+const ogLocales = {
+  en: 'en_US', zh: 'zh_CN', ja: 'ja_JP', ko: 'ko_KR', ru: 'ru_RU',
+  es: 'es_ES', fr: 'fr_FR', pt: 'pt_BR', de: 'de_DE',
+}
+
+test('the shared cover is a locally served 1200 × 630 PNG', () => {
+  const png = readFileSync('dist/linux-commands-open-graph.png')
+  assert.ok(png.equals(readFileSync('public/linux-commands-open-graph.png')))
+  assert.equal(png.subarray(0, 8).toString('hex'), '89504e470d0a1a0a')
+  assert.deepEqual([png.readUInt32BE(16), png.readUInt32BE(20)], [1200, 630])
+  assert.equal(png.subarray(-8, -4).toString(), 'IEND')
+})
 
 test('the README links to each category and uses an example from that section', () => {
   const { document } = parseHTML(read('dist/index.html'))
@@ -58,8 +72,13 @@ test('the sitemap lists every canonical locale once and /en remains equivalent t
   assert.equal(read('dist/index.html'), read('dist/en.html'))
   const xml = read('dist/sitemap.xml')
   assert.deepEqual([...xml.matchAll(/<loc>(.*?)<\/loc>/g)].map(m => m[1]), Object.values(alternates))
+  assert.doesNotMatch(xml, /<(changefreq|priority)>/)
+  const dates = [...xml.matchAll(/<lastmod>(.*?)<\/lastmod>/g)].map(m => m[1])
+  assert.ok(dates.length === 0 || dates.length === meta.languages.length)
+  for (const date of dates) assert.ok(Number.isFinite(Date.parse(date)))
   for (const block of xml.split('<url>').slice(1)) {
-    for (const [lang, href] of Object.entries(alternates)) {
+    assert.equal(block.match(/<xhtml:link /g).length, Object.keys(languageLinks).length)
+    for (const [lang, href] of Object.entries(languageLinks)) {
       assert.ok(block.includes('hreflang="' + lang + '" href="' + href + '"'))
     }
   }
@@ -90,10 +109,20 @@ for (const lang of meta.languages) {
     assert.match(ui[lang].siteName, /Linux/)
     assert.equal(one('header .site-name').href, '#top')
     assert.equal(one('link[rel=canonical]').href, url(lang))
-    assert.deepEqual(Object.fromEntries(all('link[hreflang]').map(el => [el.getAttribute('hreflang'), el.href])), alternates)
+    assert.deepEqual(Object.fromEntries(all('link[hreflang]').map(el => [el.getAttribute('hreflang'), el.href])), languageLinks)
+    assert.equal(all('link[hreflang]').length, Object.keys(languageLinks).length)
+    assert.match(document.title, /2027/)
+    assert.equal(t.og_title, document.title)
+    assert.equal(t.twitter_title, document.title)
+    assert.deepEqual(all('meta[property="og:locale:alternate"]').map(el => el.content),
+      meta.languages.filter(l => l !== lang).map(l => ogLocales[l]))
+    const alt = ui[lang].imageAlt
+    assert.ok(alt && !alt.includes('2027'))
     for (const [key, expected] of Object.entries({
       description: t.description, keywords: t.keywords, robots: 'index, follow',
-      'og:url': url(lang), 'og:locale': lang, 'og:title': t.og_title, 'og:description': t.og_description,
+      'og:url': url(lang), 'og:locale': ogLocales[lang], 'og:title': t.og_title, 'og:description': t.og_description,
+      'og:image': image, 'og:image:type': 'image/png', 'og:image:width': '1200', 'og:image:height': '630',
+      'og:image:alt': alt, 'twitter:image': image, 'twitter:image:alt': alt,
       'twitter:card': 'summary_large_image', 'twitter:title': t.twitter_title, 'twitter:description': t.twitter_description,
     })) assert.equal(one('meta[name="' + key + '"],meta[property="' + key + '"]').content, expected, key)
 
@@ -102,6 +131,13 @@ for (const lang of meta.languages) {
     assert.equal(page['@type'], 'CollectionPage')
     assert.equal(page.inLanguage, lang)
     assert.equal(page.url, url(lang))
+    assert.equal(page.description, t.description)
+    assert.equal(site.description, t.description)
+    assert.equal(page.isAccessibleForFree, true)
+    assert.deepEqual(page.primaryImageOfPage, {
+      '@type': 'ImageObject', '@id': page.url + '#image', url: image, contentUrl: image,
+      width: 1200, height: 630, caption: alt, inLanguage: 'en',
+    })
     assert.equal(page.mainEntity.numberOfItems, items.length)
     assert.deepEqual(page.mainEntity.itemListElement, items.slice(0, 20).map(({ link, name }, i) => ({
       '@type': 'ListItem', position: i + 1, url: link, name,
@@ -121,7 +157,14 @@ for (const lang of meta.languages) {
     assert.equal(login.href, 'https://labex.io/register')
     assert.equal(login.textContent.trim(), ui[lang].login)
     assert.ok(one('footer a[href="https://labex.io/learn/linux"]'))
-    assert.equal(one('.hero-actions a.download').textContent.trim(), t.download_pdf)
+    const download = one('.hero-actions a.download')
+    assert.equal(download.textContent.trim(), t.download_pdf)
+    assert.equal(download.getAttribute('hreflang'), lang)
+    assert.equal(download.title, ui[lang].pdfHint)
+    assert.deepEqual(page.encoding, {
+      '@type': 'MediaObject', encodingFormat: 'application/pdf', contentUrl: download.href,
+      inLanguage: lang, isAccessibleForFree: true,
+    })
     const card = one('main a.course')
     assert.equal(all('.course').length, 1)
     assert.equal(card.querySelector('img').getAttribute('src'), '/course-covers/linux-basic-commands-practice-online.png')

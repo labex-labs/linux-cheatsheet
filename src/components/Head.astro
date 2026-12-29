@@ -1,12 +1,18 @@
 ---
-import { canonical, locales, translations, type Locale, type categories } from '../lib/data'
+import { alternates, base, canonical, locales, ogLocales, pdfUrl, translations, type Locale, type categories } from '../lib/data'
+import ui from '../lib/ui.json'
 import InitialTheme from './InitialTheme.astro'
 
 interface Props { lang: Locale; groups: ReturnType<typeof categories> }
 const { lang, groups } = Astro.props
 const t = translations[lang]
 const url = canonical(lang)
-const image = 'https://cdn.jsdelivr.net/gh/labex-labs/files@master/images/linux-commands-open-graph.png'
+const image = base + '/linux-commands-open-graph.png'
+const alt = ui[lang].imageAlt
+const primaryImageOfPage = {
+  '@type': 'ImageObject', '@id': url + '#image', url: image, contentUrl: image,
+  width: 1200, height: 630, caption: alt, inLanguage: 'en',
+}
 const commands = groups.flatMap(group => group.commands)
 const website = { '@type': 'WebSite', name: t.title, url, inLanguage: lang }
 const structuredData = [
@@ -17,6 +23,11 @@ const structuredData = [
   {
     '@context': 'https://schema.org', '@type': 'CollectionPage',
     name: t.h1, description: t.description, url, inLanguage: lang,
+    primaryImageOfPage, isAccessibleForFree: true,
+    encoding: {
+      '@type': 'MediaObject', encodingFormat: 'application/pdf', contentUrl: pdfUrl(lang),
+      inLanguage: lang, isAccessibleForFree: true,
+    },
     isPartOf: website, about: { '@type': 'Thing', name: 'Linux Commands' },
     mainEntity: {
       '@type': 'ItemList', name: t.h1, numberOfItems: commands.length,
@@ -35,23 +46,25 @@ const structuredData = [
 <meta name="robots" content="index, follow" />
 <meta name="googlebot" content="index, follow, max-video-preview:-1, max-image-preview:large, max-snippet:-1" />
 <link rel="canonical" href={url} />
-{locales.map(locale => <link rel="alternate" hreflang={locale} href={canonical(locale)} />)}
+{alternates.map(link => <link rel="alternate" hreflang={link.lang} href={link.href} />)}
 <link rel="icon" href="/favicon.ico" />
 <meta property="og:type" content="website" />
 <meta property="og:title" content={t.og_title} />
 <meta property="og:description" content={t.og_description} />
 <meta property="og:url" content={url} />
 <meta property="og:site_name" content="LabEx" />
-<meta property="og:locale" content={lang} />
-{locales.filter(l => l !== lang).map(l => <meta property="og:locale:alternate" content={l} />)}
+<meta property="og:locale" content={ogLocales[lang]} />
+{locales.filter(l => l !== lang).map(l => <meta property="og:locale:alternate" content={ogLocales[l]} />)}
 <meta property="og:image" content={image} />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
-<meta property="og:image:alt" content={t.og_title} />
+<meta property="og:image:type" content="image/png" />
+<meta property="og:image:width" content={String(primaryImageOfPage.width)} />
+<meta property="og:image:height" content={String(primaryImageOfPage.height)} />
+<meta property="og:image:alt" content={alt} />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content={t.twitter_title} />
 <meta name="twitter:description" content={t.twitter_description} />
 <meta name="twitter:image" content={image} />
+<meta name="twitter:image:alt" content={alt} />
 <script type="application/ld+json" set:html={JSON.stringify(structuredData).replaceAll('<', '\\u003c')} />
 <link rel="preload" href="/fonts/dm-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin />
 <InitialTheme />

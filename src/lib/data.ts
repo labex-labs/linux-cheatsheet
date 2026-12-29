@@ -17,6 +17,12 @@ export const canonical = (lang: Locale) => meta.base_url + (lang === 'en' ? '' :
 export const pdfUrl = (lang: Locale) => lang === 'en' ? meta.pdf_url
   : new URL(lang + '/linux-cheatsheet.pdf', meta.pdf_url).href
 export const base = meta.base_url
+export const alternates = [...locales.map(lang => ({ lang, href: canonical(lang) })),
+  { lang: 'x-default', href: canonical('en') }]
+export const ogLocales: Record<Locale, string> = {
+  en: 'en_US', zh: 'zh_CN', ja: 'ja_JP', ko: 'ko_KR', ru: 'ru_RU',
+  es: 'es_ES', fr: 'fr_FR', pt: 'pt_BR', de: 'de_DE',
+}
 
 export function categories(lang: Locale) {
   const hints: Record<string, string | undefined> = searchHints[lang]
