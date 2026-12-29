@@ -1,5 +1,8 @@
 import { initChallenge } from './challenge'
 import { rank, normalize } from './search'
+import { initFooter } from './footer'
+
+initFooter(document)
 
 const root = document.documentElement
 const theme = document.querySelector<HTMLButtonElement>('#theme')!

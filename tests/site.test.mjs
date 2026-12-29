@@ -2,6 +2,7 @@ import assert from 'node:assert/strict'
 import { readFileSync } from 'node:fs'
 import test from 'node:test'
 import { parseHTML } from 'linkedom'
+import { initFooter } from '../src/client/footer.ts'
 import { normalize, rank } from '../src/client/search.ts'
 
 const read = file => readFileSync(file, 'utf8')
@@ -146,7 +147,6 @@ for (const lang of meta.languages) {
     assert.equal(one('.hero-actions a.download').href, 'https://labex.io/cheatsheets/pdf/' + prefix + 'linux-cheatsheet.pdf')
     assert.ok(one('footer a[href="https://labex.io/cheatsheets/' + prefix + 'ubuntu"]')?.textContent.includes('Ubuntu'))
     const collection = 'https://labex.io/cheatsheets/' + (lang === 'en' ? '' : lang)
-    assert.equal(one('footer a[href="' + collection + '"]').textContent, t.more_cheatsheets)
     assert.deepEqual(all('#sites nav a').map(a => a.href), [
       collection, '#top', 'https://labex.io/pythoncheatsheet/' + (lang === 'en' ? '' : lang),
     ])
@@ -156,7 +156,7 @@ for (const lang of meta.languages) {
     const login = one('header a.login')
     assert.equal(login.href, 'https://labex.io/register')
     assert.equal(login.textContent.trim(), ui[lang].login)
-    assert.ok(one('footer a[href="https://labex.io/learn/linux"]'))
+    assert.ok(one('footer a[href="' + labex + '/learn/linux"]'))
     const download = one('.hero-actions a.download')
     assert.equal(download.textContent.trim(), t.download_pdf)
     assert.equal(download.getAttribute('hreflang'), lang)
@@ -172,9 +172,31 @@ for (const lang of meta.languages) {
     assert.equal(card.href, labex + '/courses/linux-basic-commands-practice-online')
     assert.deepEqual(all('[data-course]').map(a => a.dataset.course), ['header', 'card'])
     for (const link of all('[data-course]')) assert.equal(link.href, card.href)
-    assert.equal(all('.footer-links a').length, 25)
-    for (const group of all('.footer-links > div')) {
-      assert.equal(group.style.gridRow, 'span ' + (1 + group.querySelectorAll('li').length))
+    const footerLinks = all('#footer a')
+    assert.equal(footerLinks.length, 201)
+    const roadmapRoot = lang === 'zh' ? 'https://labex.io/zh/roadmaps' : 'https://labex.io/roadmaps'
+    assert.equal(footerLinks.filter(a => a.href.startsWith(roadmapRoot + '/')).length, 12)
+    assert.equal(new Set(footerLinks.map(a => a.href)).size, footerLinks.length)
+    assert.ok(footerLinks.every(a => a.textContent.trim()))
+    assert.deepEqual(all('.footer-column').map(c => c.children.length), [1, 2, 2, 2])
+    assert.equal(one('.footer-shortcuts'), null)
+    const directory = new Set(all('.footer-columns a').map(a => a.href))
+    for (const url of [
+      lang === 'en' ? '/' : '/' + lang, 'https://labex.io/pythoncheatsheet/' + (lang === 'en' ? '' : lang),
+      labex + '/playgrounds/linux', labex + '/free-labs',
+    ]) assert.ok(directory.has(url), url)
+    for (const url of [collection, roadmapRoot, labex + '/skilltrees', labex + '/learn',
+      labex + '/linuxjourney', labex + '/playgrounds']) assert.ok(!directory.has(url), url)
+    assert.equal(one('#footer [aria-current="page"]').href, lang === 'en' ? '/' : '/' + lang)
+    for (const [category, count] of Object.entries({ learn: 43, courses: 24, 'linuxjourney/courses': 34, playgrounds: 18 })) {
+      assert.equal(footerLinks.filter(a => a.href.startsWith(labex + '/' + category + '/')).length, count)
+    }
+    assert.equal(all('.footer-columns h2').length, 7)
+    for (const heading of all('.footer-columns h2')) {
+      const button = heading.querySelector('button')
+      assert.ok(button.hidden)
+      assert.equal(button.getAttribute('aria-label'), heading.textContent.trim())
+      assert.equal(button.getAttribute('aria-controls'), heading.nextElementSibling.id)
     }
     assert.equal(one('#viewOnGithub').href, 'https://github.com/labex-labs/linux-cheatsheet')
     assert.ok(one('.signoff h2').textContent)
@@ -237,4 +259,17 @@ test('task labels and flags find the corresponding published cards', () => {
     const matches = cards.filter(card => Number.isFinite(rank(card, query.split(' '))))
     assert.ok(matches.some(card => card.name === expected), query)
   }
+})
+
+test('footer groups open and close independently on mobile', () => {
+  const { document } = parseHTML(read('dist/zh.html'))
+  initFooter(document)
+  const buttons = Array.from(document.querySelectorAll('.footer-columns button'))
+  assert.equal(buttons.length, 7)
+  assert.ok(buttons.every(b => !b.hidden && b.getAttribute('aria-expanded') === 'false'))
+  buttons[0].click()
+  assert.equal(buttons[0].getAttribute('aria-expanded'), 'true')
+  assert.equal(buttons[1].getAttribute('aria-expanded'), 'false')
+  buttons[0].click()
+  assert.equal(buttons[0].getAttribute('aria-expanded'), 'false')
 })
